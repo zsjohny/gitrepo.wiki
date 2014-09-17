@@ -1,7 +1,7 @@
 # Development/Testing Checklist
 
 * [Valid HTML5](http://validator.w3.org/)
-* [Valid CSS3 / LESS](http://jigsaw.w3.org/css-validator/validator?profile=css3)
+* [Valid CSS3 / LESS](http://jigsaw.w3.org/css-validator/)
 * Follow our [Visual Guideline](https://github.com/360youlun/ui/wiki/Visual-Guideline)
 * Run the [Screenshots Tool](http://www.browserstack.com/screenshots/) (access in PassPack)
 * Run a performance tool like [WebPageSpeed](http://www.webpagetest.org/)
