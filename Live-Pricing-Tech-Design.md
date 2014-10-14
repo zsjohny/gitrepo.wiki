@@ -27,6 +27,9 @@ TBD...
 * http://django-jstemplate.readthedocs.org/en/latest/
 * https://github.com/carljm/django-icanhaz
 
+
+***
+
 Just leave it here although Evgeny is not agree with this :)
 * https://angularjs.org (as REST API consumer and front-end template engine)
 * http://django-angular.readthedocs.org/en/latest/index.html (Django integration)
