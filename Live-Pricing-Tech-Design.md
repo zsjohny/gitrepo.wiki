@@ -7,6 +7,7 @@ https://youlun.tpondemand.com/entity/2322
 * Cruise sailings: https://youlun.tpondemand.com/entity/2324
 * Cruise cabin grades: https://youlun.tpondemand.com/entity/2325
 * Cruise cabins: https://youlun.tpondemand.com/entity/2326
+* Live parameter: https://youlun.tpondemand.com/entity/2343
 
 # AJAX framework
 
