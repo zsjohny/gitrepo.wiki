@@ -1,3 +1,3 @@
-# Tech Designs
+# Technical Design
 
 * [[Live Pricing Tech Design]]
