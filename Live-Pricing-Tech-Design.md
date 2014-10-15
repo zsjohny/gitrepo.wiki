@@ -32,9 +32,9 @@ https://youlun.tpondemand.com/entity/2322
 
 * http://appendto.com/2010/07/mock-your-ajax-requests-with-mockjax-for-rapid-development/
 
-# Front-end templates [#2346](https://youlun.tpondemand.com/entity/2346)
+# Front-end templates
 
-## JS library
+## JS library [#2346](https://youlun.tpondemand.com/entity/2346)
 
 * http://handlebarsjs.com/
 * http://mustache.github.io/
@@ -51,3 +51,9 @@ https://youlun.tpondemand.com/entity/2322
 Just leave it here although Evgeny is not agree with this :)
 * https://angularjs.org (as REST API consumer and front-end template engine)
 * http://django-angular.readthedocs.org/en/latest/index.html (Django integration)
+
+When was Evgeny against AngularJS? :)
+* http://blog.kevinastone.com/getting-started-with-django-rest-framework-and-angularjs.html
+* https://www.youtube.com/watch?v=Q8FRBGTJ020
+* http://blog.mourafiq.com/post/55034504632/end-to-end-web-app-with-django-rest-framework
+* https://github.com/blacklocus/angular-django-rest-resource
