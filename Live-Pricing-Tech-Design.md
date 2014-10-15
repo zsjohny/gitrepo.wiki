@@ -57,3 +57,4 @@ When was Evgeny against AngularJS? :)
 * https://www.youtube.com/watch?v=Q8FRBGTJ020
 * http://blog.mourafiq.com/post/55034504632/end-to-end-web-app-with-django-rest-framework
 * https://github.com/blacklocus/angular-django-rest-resource
+* https://www.youtube.com/watch?v=i9MHigUZKEM - AngularJS Fundamentals In 60-ish Minutes (MUST SEE)
