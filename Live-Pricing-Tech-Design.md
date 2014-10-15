@@ -4,24 +4,35 @@ https://youlun.tpondemand.com/entity/2322
 
 # Resftul API Endpoints
 
-* Cruise sailings: https://youlun.tpondemand.com/entity/2324
-* Cruise cabin grades: https://youlun.tpondemand.com/entity/2325
-* Cruise cabins: https://youlun.tpondemand.com/entity/2326
-* Live parameter: https://youlun.tpondemand.com/entity/2343
+## Cruise sailings [#2324](https://youlun.tpondemand.com/entity/2324)
+
+...
+
+## Cruise cabin grades [#2325](https://youlun.tpondemand.com/entity/2325)
+
+...
+
+## Cruise cabins [#2326](https://youlun.tpondemand.com/entity/2326)
+
+...
+
+## Live parameter for all above APIs [#2343](https://youlun.tpondemand.com/entity/2343)
+
+...
 
 # AJAX framework
 
-## RESTFul API consumers
+## RESTFul API consumers [#2344](https://youlun.tpondemand.com/entity/2344)
 
 * jQuery + [jquery.rest](https://github.com/jpillora/jquery.rest/)
 * http://abaaso.com/
 * https://github.com/natevw/fermata
 
-## Mocking API responses:
+## Mocking API responses [#2345](https://youlun.tpondemand.com/entity/2345)
 
 * http://appendto.com/2010/07/mock-your-ajax-requests-with-mockjax-for-rapid-development/
 
-# Front-end templates
+# Front-end templates [#2346](https://youlun.tpondemand.com/entity/2346)
 
 ## JS library
 
