@@ -16,28 +16,28 @@ returned data example (not accurate for now, to be completed...):
 ```json
 [
   {
-    "id": 1231,
+    "id":1231,
     "no_rules":true,
     "agequalifier":"...",
     "military":"...",
     "gratuity":"...",
-    "cabin_code": "A",
-"price":{
-        "id": 13123,
-        "amount":123,
-        "currency":"USD",
-        "rmb":860
-      },
-    "cabin": {
+    "cabin_code":"A",
+    "price":{
+      "id":13123,
+      "amount":123,
+      "currency":"USD",
+      "rmb":860
+    },
+    "cabin":{
       "id":1123,
       "name":"...",
       "description":"...",
       "image_url":"...",
       "code":"...",
       "color":"123123",
-      "type": "balcony",
+      "type":"balcony",
       "deck":{
-        "id": 213213,
+        "id":213213,
         "name":"asdasd",
         "plan_image_url":"..."
       }
