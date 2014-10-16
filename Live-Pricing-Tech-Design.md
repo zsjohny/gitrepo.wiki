@@ -12,7 +12,8 @@ url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/
 
 url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/
 
-returned data example (not accurate for now, to be completed...):
+### List view example
+
 ```json
 [
   {
@@ -42,17 +43,52 @@ returned data example (not accurate for now, to be completed...):
         "plan_image_url":"..."
       }
     },
-    "rooms":[
-      {
-        "id":12,
-        "cabinno":123,
-        "maxguests":23,
-        "minguests":1,
-        "guaranteed":true
-      }
-    ]
+    "rooms_count": 3
   }
 ]
+```
+
+### Detail view example
+
+```json
+{
+  "id":1231,
+  "no_rules":true,
+  "agequalifier":"...",
+  "military":"...",
+  "gratuity":"...",
+  "cabin_code":"A",
+  "price":{
+    "id":13123,
+    "amount":123,
+    "currency":"USD",
+    "rmb":860
+  },
+  "cabin":{
+    "id":1123,
+    "name":"...",
+    "description":"...",
+    "image_url":"...",
+    "code":"...",
+    "color":"123123",
+    "type":"balcony",
+    "deck":{
+      "id":213213,
+      "name":"asdasd",
+      "plan_image_url":"..."
+    }
+  },
+  "rooms":[
+    {
+      "id":12,
+      "cabinno":123,
+      "maxguests":23,
+      "minguests":1,
+      "guaranteed":true
+    }
+  ]
+}
+
 ```
 ## Cruise cabins [#2326](https://youlun.tpondemand.com/entity/2326)
 
