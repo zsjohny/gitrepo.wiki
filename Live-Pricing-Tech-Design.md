@@ -16,6 +16,7 @@ returned data example (not accurate for now, to be completed...):
 ```json
 [
   {
+    "id": 1231,
     "no_rules":true,
     "agequalifier":"...",
     "military":"...",
@@ -31,10 +32,12 @@ returned data example (not accurate for now, to be completed...):
       "color":"123123",
       "type": "balcony",
       "deck":{
+        "id": 213213,
         "name":"asdasd",
         "plan_image_url":"..."
       },
       "price":{
+        "id": 13123,
         "amount":123,
         "currency":"USD",
         "rmb":860
@@ -48,6 +51,7 @@ returned data example (not accurate for now, to be completed...):
         "minguests":1,
         "guaranteed":true,
         "deck":{
+          "id": 123123
           "name":"..."
         }
       }
