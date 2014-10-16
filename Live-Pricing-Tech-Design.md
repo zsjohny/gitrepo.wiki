@@ -28,6 +28,7 @@ url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/cabins/
 
 ## RESTFul API consumers [#2344](https://youlun.tpondemand.com/entity/2344)
 
+* https://angularjs.org (as REST API consumer and front-end template engine)
 * jQuery + [jquery.rest](https://github.com/jpillora/jquery.rest/)
 * http://abaaso.com/
 * https://github.com/natevw/fermata
@@ -48,6 +49,7 @@ url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/cabins/
 
 * http://django-jstemplate.readthedocs.org/en/latest/
 * https://github.com/carljm/django-icanhaz
+* http://django-angular.readthedocs.org/en/latest/index.html
 
 
 ***
