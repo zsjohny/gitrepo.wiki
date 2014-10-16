@@ -16,14 +16,17 @@ returned data example (not accurate for now, to be completed...):
 ```json
 [{
   "id": 1123,
+  "name": "...",
+  "description": "...",
   "image_url": "...",
   "code": "...",
   "deck": {
-    "plan": "..."
+    "plan_image_url": "..."
   },
   "price": {
-    
-  }
+    "value": 123,
+  },
+  "room_count": 3, 
 },]
 ```
 ## Cruise cabins [#2326](https://youlun.tpondemand.com/entity/2326)
