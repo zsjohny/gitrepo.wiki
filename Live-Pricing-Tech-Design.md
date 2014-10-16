@@ -22,7 +22,12 @@ returned data example (not accurate for now, to be completed...):
     "military":"...",
     "gratuity":"...",
     "cabin_code": "A",
-
+"price":{
+        "id": 13123,
+        "amount":123,
+        "currency":"USD",
+        "rmb":860
+      },
     "cabin": {
       "id":1123,
       "name":"...",
@@ -35,12 +40,6 @@ returned data example (not accurate for now, to be completed...):
         "id": 213213,
         "name":"asdasd",
         "plan_image_url":"..."
-      },
-      "price":{
-        "id": 13123,
-        "amount":123,
-        "currency":"USD",
-        "rmb":860
       }
     },
     "rooms":[
@@ -49,7 +48,7 @@ returned data example (not accurate for now, to be completed...):
         "cabinno":123,
         "maxguests":23,
         "minguests":1,
-        "guaranteed":true,
+        "guaranteed":true
       }
     ]
   }
