@@ -12,8 +12,20 @@ url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/
 
 url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/
 
-...
-
+returned data example (not accurate for now, to be completed...):
+```json
+[{
+  "id": 1123,
+  "image_url": "...",
+  "code": "...",
+  "deck": {
+    "plan": "..."
+  },
+  "price": {
+    
+  }
+},]
+```
 ## Cruise cabins [#2326](https://youlun.tpondemand.com/entity/2326)
 
 url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/cabins/
