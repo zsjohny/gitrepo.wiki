@@ -6,13 +6,13 @@ https://youlun.tpondemand.com/entity/2322
 
 ## Cruise sailings [#2324](https://youlun.tpondemand.com/entity/2324)
 
-url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/
+list view url: `/api/v1/cruises/:cruise_pk/sailings/`
+detail view url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/`
 
 ## Cruise cabin grades [#2325](https://youlun.tpondemand.com/entity/2325)
 
-url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/
-
 ### List view example
+url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/`
 
 ```json
 [
@@ -49,6 +49,7 @@ url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/
 ```
 
 ### Detail view example
+url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/:grade_pk`
 
 ```json
 {
@@ -88,12 +89,12 @@ url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/
     }
   ]
 }
-
 ```
+
 ## Cruise cabins [#2326](https://youlun.tpondemand.com/entity/2326)
 
 nested object inside grades (see above)
-...
+
 
 ## Live parameter for all above APIs [#2343](https://youlun.tpondemand.com/entity/2343)
 
