@@ -14,20 +14,45 @@ url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/
 
 returned data example (not accurate for now, to be completed...):
 ```json
-[{
-  "id": 1123,
-  "name": "...",
-  "description": "...",
-  "image_url": "...",
-  "code": "...",
-  "deck": {
-    "plan_image_url": "..."
-  },
-  "price": {
-    "value": 123,
-  },
-  "room_count": 3, 
-},]
+[
+  {
+    "no_rules":true,
+    "agequalifier":"...",
+    "military":"...",
+    "gratuity":"...",
+    "cabins":[
+      {
+        "id":1123,
+        "name":"...",
+        "description":"...",
+        "image_url":"...",
+        "code":"...",
+        "color":"123123",
+        "deck":{
+          "name":"asdasd",
+          "plan_image_url":"..."
+        },
+        "price":{
+          "amount":123,
+          "currency":"USD",
+          "rmb":860
+        }
+      }
+    ],
+    "rooms":[
+      {
+        "id":12,
+        "cabinno":123,
+        "maxguests":23,
+        "minguests":1,
+        "guaranteed":true,
+        "deck":{
+          "name":"..."
+        }
+      }
+    ]
+  }
+]
 ```
 ## Cruise cabins [#2326](https://youlun.tpondemand.com/entity/2326)
 
