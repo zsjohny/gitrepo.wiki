@@ -66,6 +66,12 @@ url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/cabins/
 * https://github.com/carljm/django-icanhaz
 * http://django-angular.readthedocs.org/en/latest/index.html
 
+## Localization
+
+* angular-gettext (independent Grunt tool -> .po)
+* angular-translate (similar to angular-gettext but looks like a pain in the ass)
+* Define our angular templates within django templates (need to make sure we can pre-compile them)
+* Integrate angular support into django-jstemplate
 
 ***
 
