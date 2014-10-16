@@ -20,25 +20,26 @@ returned data example (not accurate for now, to be completed...):
     "agequalifier":"...",
     "military":"...",
     "gratuity":"...",
-    "cabins":[
-      {
-        "id":1123,
-        "name":"...",
-        "description":"...",
-        "image_url":"...",
-        "code":"...",
-        "color":"123123",
-        "deck":{
-          "name":"asdasd",
-          "plan_image_url":"..."
-        },
-        "price":{
-          "amount":123,
-          "currency":"USD",
-          "rmb":860
-        }
+    "cabin_code": "A",
+
+    "cabin": {
+      "id":1123,
+      "name":"...",
+      "description":"...",
+      "image_url":"...",
+      "code":"...",
+      "color":"123123",
+      "type": "balcony"
+      "deck":{
+        "name":"asdasd",
+        "plan_image_url":"..."
+      },
+      "price":{
+        "amount":123,
+        "currency":"USD",
+        "rmb":860
       }
-    ],
+    },
     "rooms":[
       {
         "id":12,
