@@ -7,6 +7,7 @@ https://youlun.tpondemand.com/entity/2322
 ## Cruise sailings [#2324](https://youlun.tpondemand.com/entity/2324)
 
 list view url: `/api/v1/cruises/:cruise_pk/sailings/`
+
 detail view url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/`
 
 ## Cruise cabin grades [#2325](https://youlun.tpondemand.com/entity/2325)
