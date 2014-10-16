@@ -130,6 +130,7 @@ nested object inside grades (see above)
 
 Some discussions about this subject:
 * http://www.reddit.com/r/django/comments/1ueyaz/how_to_integrate_angularjs_into_a_single_page_of/
+
 ```The search feature of http://base.crcal.org is a small angular app. I found piggy backing on Django templates useful mainly for internationalization and showing/hiding stuff depending on login status.```
 
 ## Localization
