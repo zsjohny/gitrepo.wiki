@@ -50,10 +50,6 @@ returned data example (not accurate for now, to be completed...):
         "maxguests":23,
         "minguests":1,
         "guaranteed":true,
-        "deck":{
-          "id": 123123
-          "name":"..."
-        }
       }
     ]
   }
