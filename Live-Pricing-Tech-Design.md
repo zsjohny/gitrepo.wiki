@@ -29,7 +29,7 @@ returned data example (not accurate for now, to be completed...):
       "image_url":"...",
       "code":"...",
       "color":"123123",
-      "type": "balcony"
+      "type": "balcony",
       "deck":{
         "name":"asdasd",
         "plan_image_url":"..."
