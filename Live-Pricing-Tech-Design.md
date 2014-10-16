@@ -56,8 +56,7 @@ returned data example (not accurate for now, to be completed...):
 ```
 ## Cruise cabins [#2326](https://youlun.tpondemand.com/entity/2326)
 
-url: /api/v1/cruises/:cruise_pk/sailings/:sailing_pk/cabins/
-
+nested object inside grades (see above)
 ...
 
 ## Live parameter for all above APIs [#2343](https://youlun.tpondemand.com/entity/2343)
