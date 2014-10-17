@@ -113,6 +113,7 @@ nested object inside grades (see above)
 ## Mocking API responses [#2345](https://youlun.tpondemand.com/entity/2345)
 
 * http://appendto.com/2010/07/mock-your-ajax-requests-with-mockjax-for-rapid-development/
+* AngularJS natively support mocking HTTP request through ngMockE2E module: https://docs.angularjs.org/api/ngMockE2E/service/$httpBackend
 
 # Front-end templates
 
