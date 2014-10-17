@@ -99,7 +99,13 @@ nested object inside grades (see above)
 
 ## Live parameter for all above APIs [#2343](https://youlun.tpondemand.com/entity/2343)
 
-...
+Workflow:
+
+1. To get live result we're going to match sailing `is_live` attribute. 
+2. If `is_live` true Traveltek API call should be triggered inside view.
+3. Web model instance will be updated with traveltek data without saving to db.
+4. we schedule celery task to save traveltek and web model instances. 
+5. updated instances are passed to serializer and live data returned by REST view to client
 
 # AJAX framework
 
