@@ -30,10 +30,21 @@
 
 # The releationship between our css and less
 
+* Our css files located in `youlun/cruise2/assets/css`
+* In order to improve out css developing flow, we decided to write css in LESS, so, any new styles should be in LESS format, not in raw css.
+* We have converted almost all css files into LESS, except for the one `style.css`, since it includes too many rules that can't be converted into LESS correctly, so, for now we use both `style.css` and LESS at the same time.
+* Since `style.css` is too bloated, hard to control and some kind of messy, we decided not to touch it, not add any new styles into it but put all of them into LESS, everytime we redesign some parts of our site, we use LESS to override the styles come from `style.css`, in some situation if we are pretty sure we can handle the styles, we can completely remove the old styles from `style.css` and write LESS instead, in this way, piece by piece, until one day we completely remove `style.css` and only have our LESS leave behind.
+
 
 # LESS Code Structure
 
-* add lang-xx class to body element for identifying language in css
+* Our less files located in `youlun/cruise2/assets/less`.
+* All less files have prefixs for explaining their specific purpose.
+* Prefix `youlun-` represents the application entrance, typically all less should be imported into `youlun-base.less`.
+* Prefix `page-` represents one or many specific pages.
+* Prefix `include-` represents one specific module or any single part to be included. While `include-import.less` defines global LESS vars and mixins.
+* Prefix `section-` represents one specific section, generally in this section there can be one or many pages which share some common style rules.
+* Add lang-xx class to body element for identifying language in css.
 
 
 # JS Code Structure
