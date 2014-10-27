@@ -28,7 +28,7 @@
 * We are using font-awesome as our basic icon library(current version is 4.1.0), generally our UI/UX will give priority to it in design, for those icons that not exist in font-awesome lib, we will generate our own web-font through fontello service, besides, since Bootstrap has it's own icon module, some old part of our site are still using it, we should always consider migrating those icons into font-awesome when we are redesigning those parts since font-awesome is more flexible and scaleable.
 
 
-# The releationship between our css and less
+# The relationship between our css and less
 
 * Our css files located in `youlun/cruise2/assets/css`
 * In order to improve out css developing flow, we decided to write css in LESS, so, any new styles should be in LESS format, not in raw css.
