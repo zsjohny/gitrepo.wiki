@@ -7,7 +7,7 @@ https://youlun.tpondemand.com/entity/2322
 ## Cruise sailings [#2324](https://youlun.tpondemand.com/entity/2324)
 
 list view url: `/api/v1/cruises/:cruise_pk/sailings/`
-```
+```json
 {
     "count": 7, 
     "next": null, 
