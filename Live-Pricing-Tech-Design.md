@@ -19,7 +19,6 @@ list view url: `/api/v1/cruises/:cruise_pk/sailings/`
       "arrival": "2015-12-16", 
       "departure": "2015-12-05", 
       "cruise": "...", 
-      "is_live": false, 
       "dates": "05 Dec - 16 Dec 2015", 
       "has_prices": true, 
       "prices": [
