@@ -15,10 +15,10 @@ list view url: `/api/v1/cruises/:cruise_pk/sailings/`
     "results": [
         {
             "id": 50728, 
-            "url": "http://lucianovici.360yln.com/api/v1/sailings/50728/", 
+            "url": "...", 
             "arrival": "2015-12-16", 
             "departure": "2015-12-05", 
-            "cruise": "http://lucianovici.360yln.com/api/v1/cruises/22600/", 
+            "cruise": "...", 
             "is_live": false, 
             "dates": "05 Dec - 16 Dec 2015", 
             "has_prices": true, 
