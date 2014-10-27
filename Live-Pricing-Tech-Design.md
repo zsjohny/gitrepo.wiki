@@ -9,57 +9,57 @@ https://youlun.tpondemand.com/entity/2322
 list view url: `/api/v1/cruises/:cruise_pk/sailings/`
 ```json
 {
-    "count": 7, 
-    "next": null, 
-    "previous": null, 
-    "results": [
+  "count": 7, 
+  "next": null, 
+  "previous": null, 
+  "results": [
+    {
+      "id": 50728, 
+      "url": "...", 
+      "arrival": "2015-12-16", 
+      "departure": "2015-12-05", 
+      "cruise": "...", 
+      "is_live": false, 
+      "dates": "05 Dec - 16 Dec 2015", 
+      "has_prices": true, 
+      "prices": [
         {
-            "id": 50728, 
-            "url": "...", 
-            "arrival": "2015-12-16", 
-            "departure": "2015-12-05", 
-            "cruise": "...", 
-            "is_live": false, 
-            "dates": "05 Dec - 16 Dec 2015", 
-            "has_prices": true, 
-            "prices": [
-                {
-                    "status": "sold", 
-                    "type": "inside", 
-                    "value_formatted": "\u552e\u7f44", 
-                    "value": 0.0, 
-                    "type_formatted": "\u5185\u8231\u623f"
-                }, 
-                {
-                    "status": "available", 
-                    "type": "oceanview", 
-                    "value_formatted": "\u00a568340", 
-                    "value": 68340.0, 
-                    "type_formatted": "\u6d77\u666f\u623f"
-                }, 
-                {
-                    "status": "available", 
-                    "type": "balcony", 
-                    "value_formatted": "\u00a588140", 
-                    "value": 88140.0, 
-                    "type_formatted": "\u9633\u53f0\u623f"
-                }, 
-                {
-                    "status": "available", 
-                    "type": "suite", 
-                    "value_formatted": "\u00a5135540", 
-                    "value": 135540.0, 
-                    "type_formatted": "\u5957\u623f"
-                }
-            ]
+            "status": "sold", 
+            "type": "inside", 
+            "value_formatted": "\u552e\u7f44", 
+            "value": 0.0, 
+            "type_formatted": "\u5185\u8231\u623f"
         }, 
-        { ... },
-        { ... },
-        { ... },
-        { ... },
-        { ... },
-        { ... },
-    ]
+        {
+            "status": "available", 
+            "type": "oceanview", 
+            "value_formatted": "\u00a568340", 
+            "value": 68340.0, 
+            "type_formatted": "\u6d77\u666f\u623f"
+        }, 
+        {
+            "status": "available", 
+            "type": "balcony", 
+            "value_formatted": "\u00a588140", 
+            "value": 88140.0, 
+            "type_formatted": "\u9633\u53f0\u623f"
+        }, 
+        {
+            "status": "available", 
+            "type": "suite", 
+            "value_formatted": "\u00a5135540", 
+            "value": 135540.0, 
+            "type_formatted": "\u5957\u623f"
+        }
+      ]
+    }, 
+    { ... },
+    { ... },
+    { ... },
+    { ... },
+    { ... },
+    { ... },
+  ]
 }
 ```
 
