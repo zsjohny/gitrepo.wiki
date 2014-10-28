@@ -18,3 +18,5 @@ This team is primarily remote collaborating from Ukraine, Kazakhstan and Romania
 * Kazakhstan:   	UTC+6	        1:00 - 1:15 pm
 * India         	UTC+4:30	11:30 - 11:45 am
 * Ukraine/Romania	UTC+2    	9:00 - 9:15 am
+
+More info in [[Meetings Schedule]]
