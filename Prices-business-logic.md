@@ -14,16 +14,23 @@ Price from Cruiseline Before 360youlun discount:
 1000
 ```
 
-Cabin, Price (This is price that affiliate pays to 360youlun):
+Cabin Price (This is price that affiliate pays to 360youlun):
 ```python
 >>> affiliate_discount = 0.05
 >>> raw_price / (1 - youlun_discount) * (1 - affiliate_discount)
 950
 ```
 
-“Amount” field = $1045 (This is the price that is initially generated in the editable “Amount” field):
+Final price for customer:
 ```python
 >>> affiliate_margin = 0.10
 >>> raw_price / (1 - youlun_discount) * (1 - affiliate_discount) * (1 + affiliate_margin)
 1045
 ```
+`Affiliate.get_booking_amount`  method is responsible to calculate final value
+
+### Minimal prices
+
+1. Minimal (final customer price and price per day) prices are shown for every cruise (in cruise-list page) grouped by cabin type (`inside`, `balcony`, etc.)
+
+... TBD
