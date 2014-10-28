@@ -35,7 +35,7 @@ Final price for customer:
 2. There are many methods for calculating minimum prices:
  * Method `Sailing.get_live_minimal_price_for_type` for a sailing. Returns minimal raw price for selected cabin type.
  * Method `Cruise.get_min_raw_prices` for sailings of specific cruise, filtered by date from today and within a selected month. Returns minimal raw prices of sailings grouped by cabin type (`inside`, `balcony`, `oceanview`, `suite`.).
- * Method `Cruise.get_min_prices` for sailings of specific cruise, filtered by date from today and within a selected month. Returns minimal final prices of sailings grouped by cabin type.
+ * Method `Cruise.get_min_prices` for sailings of specific cruise and selected affiliate, filtered by date from today and within a selected month. Returns minimal final prices of sailings grouped by cabin type.
  * Method `Cruise.get_min_price`.
  * Method `Cruise.get_minimal_prices_for_affiliate`.
  * Method `Cruise.get_minimal_prices_for_affiliate`.
