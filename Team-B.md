@@ -17,3 +17,5 @@ This team is on-site in China.
 # Daily Scrum Schedule
 
 * China:        	UTC+8   	10:30 - 10:45 pm
+
+More info in [[Meetings Schedule]]
