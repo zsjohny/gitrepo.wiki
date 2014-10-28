@@ -8,6 +8,8 @@
 
 ## Team practices
 
+* [[Team A]]
+* [[Team B]]
 * [[Meetings schedule]]
 
 ## Technical Design
