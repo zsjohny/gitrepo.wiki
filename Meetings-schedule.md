@@ -17,6 +17,10 @@ We’re going to have 15 minutes daily standup meetings with each team so each t
 
 * China:	UTC+8   	10:30 - 10:45 am
 
+## Product (PMs, Stakeholders)
+
+* China:	UTC+8   	11:00 - 11:15 am
+
 # Weekly Retrospective Meeting
 
 Every Tuesday we'll have a 1 hour private Retrospective meeting to review:
