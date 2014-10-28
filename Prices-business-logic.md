@@ -27,10 +27,11 @@ Final price for customer:
 >>> raw_price / (1 - youlun_discount) * (1 - affiliate_discount) * (1 + affiliate_margin)
 1045
 ```
-`Affiliate.get_booking_amount`  method is responsible to calculate final value
+`Affiliate.get_booking_amount` method is responsible to calculate final value
 
 ### Minimal prices
 
-1. Minimal prices (raw, final customer price and price per day) are shown for every cruise (in cruise-list page) grouped by cabin type (`inside`, `balcony`, etc.)
+1. Minimal prices (raw, final customer price and price per day) are shown for every cruise (in cruise-list page) grouped by cabin type (`inside`, `balcony`, etc.).
+2. `Sailing.get_live_minimal_price_for_type` method returns minimal raw price for selected cabin type.
 
 ... TBD
