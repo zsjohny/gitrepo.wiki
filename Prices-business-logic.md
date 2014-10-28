@@ -31,6 +31,6 @@ Final price for customer:
 
 ### Minimal prices
 
-1. Minimal (final customer price and price per day) prices are shown for every cruise (in cruise-list page) grouped by cabin type (`inside`, `balcony`, etc.)
+1. Minimal prices (final customer price and price per day) are shown for every cruise (in cruise-list page) grouped by cabin type (`inside`, `balcony`, etc.)
 
 ... TBD
