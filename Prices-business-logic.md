@@ -32,7 +32,7 @@ Final price for customer:
 ### Minimal prices
 
 1. Minimal prices (raw, final customer price and price per day) are shown for every cruise (in cruise-list page) grouped by cabin type (`inside`, `balcony`, etc.):
-
+2. There are many methods for calculating minimum prices:
 * Method `Sailing.get_live_minimal_price_for_type` for a sailing. Returns minimal raw price for selected cabin type.
 * Method `Cruise.get_min_raw_prices` for sailings of specific cruise, filtered by date from today and within a selected month. Returns minimal raw prices of sailings grouped by cabin type (`inside`, `balcony`, etc.).
 
