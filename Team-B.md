@@ -1,0 +1,19 @@
+# Overview
+
+This team is on-site in China.
+
+**Working hours:** Mon - Fri, 10am - 7pm
+
+# Team Members (5)
+
+* Evgeny (Team Lead, temporarily)
+* Feng (PM)
+* Miho (QA)
+* TBD... (FE)
+* Yan (FE)
+* Matt (BE)
+* TBD.. (BE)
+
+# Daily Scrum Schedule
+
+* China:        	UTC+8   	10:30 - 10:45 pm
