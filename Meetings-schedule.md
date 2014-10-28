@@ -8,11 +8,10 @@ We’re going to have 15 minutes daily standup meetings with each team so each t
 
 ## Team A
 
-* China:	UTC+8   	3:00 - 3:15 pm
-* Kazakhstan:	UTC+6	        1:00 - 1:15 pm
-* India 	UTC+4:30	11:30 - 11:45 am
-* Ukraine	UTC+2    	9:00 - 9:15 am
-* Romania	UTC+2    	9:00 - 9:15 am
+* China:        	UTC+8   	3:00 - 3:15 pm
+* Kazakhstan:   	UTC+6	        1:00 - 1:15 pm
+* India         	UTC+4:30	11:30 - 11:45 am
+* Ukraine/Romania	UTC+2    	9:00 - 9:15 am
 
 ## Team B
 
@@ -27,8 +26,7 @@ Every Tuesday we'll have a 1 hour private Retrospective meeting to review:
 
 ## Schedule
 
-* China 	UTC+8   	3:00 - 4:00 pm
-* Kazakhstan	UTC+6   	1:00 - 2:00 pm
-* India 	UTC+4:30	11:30 am - 12:30 pm
-* Ukraine 	UTC+2   	9:00 - 10:00 am
-* Romania 	UTC+2   	9:00 - 10:00 am
+* China         	UTC+8   	3:00 - 4:00 pm
+* Kazakhstan    	UTC+6   	1:00 - 2:00 pm
+* India         	UTC+4:30	11:30 am - 12:30 pm
+* Ukraine/Romania 	UTC+2   	9:00 - 10:00 am
