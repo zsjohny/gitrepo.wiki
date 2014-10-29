@@ -29,6 +29,8 @@ Final price for customer:
 ```
 `Affiliate.get_booking_amount` method is responsible to calculate final value
 
+More details about pricing structure is [here](https://docs.google.com/document/d/1t1rrB1U9AqB2Nj-FinDJkpqf8C-1LwaUQVQBzHoSKn8/edit#heading=h.cu25qqsoqnue)
+
 ### Minimal prices
 
 1. Minimal prices (raw, final customer price and price per day) are shown for every cruise (in cruise-list page) grouped by cabin type (`inside`, `balcony`, etc.):
@@ -40,5 +42,4 @@ Final price for customer:
  * Method `Cruise.get_minimal_prices_for_affiliate` for sailings of specific cruise and selected affiliate, filtered by date from today and within a selected month. Returns minimal final prices of sailings grouped by cabin type and formatted for website presentation.
 
 ... TBD
-
 
