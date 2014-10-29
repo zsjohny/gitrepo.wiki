@@ -49,10 +49,27 @@
 
 # JS Code Structure
 
+* Our javascript files located in `youlun/cruise2/assets/js`.
+* So far, we don't have too much heavy javascript logic in use globally, our custom code mainly located in `site.js`, basically, it is used for some initialization tasks, like the sticky header, responsive tabs, carousel and some Bootstrap scripts like dropdown and tooltips.
+
 
 # Django Templates Structure (HTML)
 
-* our templates follow the standard Django template extending mechanism, all templates should extend the `base.html` template.
-* our template framework composed by 3 basic parts, the header, the content section and the footer.
-* for the content section, it's a two column layout, left for sidebar and right for main content. 
-* typically way to compose a new page is to override the "content" block extended from `base.html`.
+* Our templates follow the standard Django template extending mechanism, all templates should extend the `base.html` template.
+* Our template framework composed by 3 basic parts, the header, the content section and the footer.
+* For the content section, it's a two column layout, left for sidebar and right for main content. 
+* Typically way to create a new page is to override the "content" block extended from `base.html`.
+* When creating a new page, make sure following two block are declared:
+    
+    {% block body_id %}youlun-homepage{% endblock %}
+    {% block body_class %}youlun-homepage{% endblock %}
+
+here, `body_id` will finally generate a HTML id attr on <body> element. It doesn't really need to be `youlun-homepage` literally, replace it to any page name you are going to use with a prefix `youlun-`, the same as `body_class`, their only difference is that we use `id` for referencing a single page, here is the homepage, but we use `body_class` for a series of pages which share the same layout or styles, for example: confirm email page and email confirmed page can be simply share the same `body_class` `youlun-confirm-process`. When you have some requirements that need to modify an existing page without those two blocks declared, declare them first and put the specific styles into it's corresponding LESS file.
+
+
+# i18n
+
+* Our site supports multilanguage inherently, current supported languages are `en`(English) and `zh-cn`(Chinese).
+* Specific to templates, we use `trans` and `blocktrans` from Django to translate every literal text into current user's language. Basically, all text should be translated if it's translatable.
+* Specific to css, we use the `lang-xx` class attached to <body> element in LESS to differentiate the language. here `xx` can be one of the supported languages, and this class can be found in `base.html` template, on <body> element.
+* Specific to javascript, we have two ways to get current language, one is to query the `lang` attribute attached to the <html> root element, the other is to simply detect by something like `$("body").hasClass("lang-xx")`, either is ok, but suggest to use `lang` attr since the `lang-xx` is prepared for LESS.
