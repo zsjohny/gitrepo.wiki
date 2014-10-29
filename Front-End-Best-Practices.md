@@ -19,7 +19,6 @@
 # Code style
 
 * Use 4 spaces indents (don't use tabs)
-* TBD...
 
 
 # Third-party plugins
@@ -44,7 +43,7 @@
 * Prefix `page-` represents one or many specific pages.
 * Prefix `include-` represents one specific module or any single part to be included. While `include-import.less` defines global LESS vars and mixins.
 * Prefix `section-` represents one specific section, generally in this section there can be one or many pages which share some common style rules.
-* Add lang-xx class to body element for identifying language in css.
+* Identifying language by the `lang-xx` class on `<body>` element.
 
 
 # JS Code Structure
@@ -64,12 +63,12 @@
     {% block body_id %}youlun-homepage{% endblock %}
     {% block body_class %}youlun-homepage{% endblock %}
 
-here, `body_id` will finally generate a HTML id attr on <body> element. It doesn't really need to be `youlun-homepage` literally, replace it to any page name you are going to use with a prefix `youlun-`, the same as `body_class`, their only difference is that we use `id` for referencing a single page, here is the homepage, but we use `body_class` for a series of pages which share the same layout or styles, for example: confirm email page and email confirmed page can be simply share the same `body_class` `youlun-confirm-process`. When you have some requirements that need to modify an existing page without those two blocks declared, declare them first and put the specific styles into it's corresponding LESS file.
+    Here, `body_id` will finally generate a HTML id attr on `<body>` element. It doesn't really need to be `youlun-homepage` literally, replace it to any page name you are going to use with a prefix `youlun-`, the same as `body_class`, their only difference is that we use `id` for referencing a single page, here is the homepage, but we use `body_class` for a series of pages which share the same layout or styles, for example: confirm email page and email confirmed page can be simply share the same `body_class` `youlun-confirm-process`. When you have some requirements that need to modify an existing page without those two blocks declared, declare them first and put the specific styles into it's corresponding LESS file.
 
 
 # i18n
 
 * Our site supports multilanguage inherently, current supported languages are `en`(English) and `zh-cn`(Chinese).
-* Specific to templates, we use `trans` and `blocktrans` from Django to translate every literal text into current user's language. Basically, all text should be translated if it's translatable.
-* Specific to css, we use the `lang-xx` class attached to <body> element in LESS to differentiate the language. here `xx` can be one of the supported languages, and this class can be found in `base.html` template, on <body> element.
-* Specific to javascript, we have two ways to get current language, one is to query the `lang` attribute attached to the <html> root element, the other is to simply detect by something like `$("body").hasClass("lang-xx")`, either is ok, but suggest to use `lang` attr since the `lang-xx` is prepared for LESS.
+* Specific to templates, we use `trans` and `blocktrans` from Django to translate every literal text into current user's language. Basically, all text should be translated if they are translatable.
+* Specific to css, we use the `lang-xx` class attached to `<body>` element in LESS to identify the language. here `xx` can be one of the supported languages, and this class can be found in `base.html` template, on `<body>` element.
+* Specific to javascript, we have two ways to get current language, one is to query the `lang` attribute attached to the `<html>` root element, the other is to simply detect by something like `$("body").hasClass("lang-xx")`, either is ok, but suggest to use `lang` attr since the `lang-xx` is prepared for LESS.
