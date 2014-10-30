@@ -44,7 +44,7 @@ More details about pricing structure is [here](https://docs.google.com/document/
 ... TBD
 
 ### Naming conventions (proposal)
-Fact: So far it's a mess. I can't really tell if the method is returning me the USD price or RBM. Price to display to the end-client (b2c customer) or raw price (from traveltek).
+Fact: So far it's a mess. I can't really tell if the method is returning me the USD price or RMB. Price to display to the end-client (b2c customer) or raw price (from traveltek).
 
 Suggestion: Let's keep things cleaner and decide upon a set of identifiers/names for each case:
 * Raw price
@@ -60,7 +60,7 @@ My suggestion is to make sure we add a piece of every concept into our methods/v
 
 E.g. `get_raw_live_min_usd_price_for_type` - So it's clear that I get the raw live minimal price in USD, for a particular cabin type.
 
-E.g. `get_booking_min_usd_price_for_suite` - So it's clear that I get the booking minimal price in USD for suite. Notice `live` is missing from the name => we don't provide live price.
+E.g. `get_booking_min_rmb_price_for_suite` - So it's clear that I get the booking minimal price in RMB for suite. Notice `live` is missing from the name => we don't provide live price.
 
 And so on, I think you got the idea. Since Ruslan is working to refactor this and move the logic into another place, I think it's a good time to actually decide and have consistent names for this important important business logic, right?
 
