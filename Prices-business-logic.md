@@ -47,13 +47,13 @@ More details about pricing structure is [here](https://docs.google.com/document/
 Fact: So far it's a mess. I can't really tell if the method is returning me the USD price or RBM. Price to display to the end-client (b2c customer) or raw price (from traveltek).
 
 Suggestion: Let's keep things cleaner and decide upon a set of identifiers/names for each case:
-1. Raw price
-2. Booking price
+* Raw price
+* Booking price
 Of course we need to mix this up with the other concepts:
-1. Minimum price
-2. Live price
-3. Price currency
-4. Price type
+* Minimum price
+* Live price
+* Price currency
+* Price type
 
 My suggestion is to make sure we add a piece of every concept into our methods/variables/fields names.
 
