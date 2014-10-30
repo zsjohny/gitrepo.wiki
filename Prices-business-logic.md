@@ -47,9 +47,9 @@ More details about pricing structure is [here](https://docs.google.com/document/
 Fact: So far it's a mess. I can't really tell if the method is returning me the USD price or RMB. Price to display to the end-client (b2c customer) or raw price (from traveltek).
 
 Suggestion: Let's keep things cleaner and decide upon a set of identifiers/names for each case:
-* Raw price - The price from Traveltek that has discounts already applied as negotiated with each cruise line.
-* Affiliate price - The price affiliate gets after the affiliate's discount has been applied to raw price.
-* Booking price - The price available for end-customers after affiliate's margin has been applied to affiliate price.
+* **Raw price** - The price from Traveltek that has discounts already applied as negotiated with each cruise line.
+* **Affiliate price** - The price affiliate gets after the affiliate's discount has been applied to raw price.
+* **Booking price** - The price available for end-customers after affiliate's margin has been applied to affiliate price.
 
 Of course we need to mix this up with the other concepts:
 * Minimum price
@@ -65,5 +65,5 @@ E.g. `get_booking_min_rmb_price_for_suite` - So it's clear that I get the bookin
 
 E.g. `get_affiliate_rmb_price` - So it's clear that I get the affiliate price in RMB. Where affiliate's discount and youlun discount (CruiseLine.discount) were applied.
 
-And so on, I think you got the idea. Since Ruslan is working to refactor this and move the logic into another place https://github.com/360youlun/youlun/pull/722, I think it's a good time to actually decide and have consistent names for this important business logic, right?
+And so on, I think you got the idea. Since Ruslan is working to refactor this and move the logic into another place [PR#722](https://github.com/360youlun/youlun/pull/722), I think it's a good time to actually decide and have consistent names for this important business logic, right?
 
