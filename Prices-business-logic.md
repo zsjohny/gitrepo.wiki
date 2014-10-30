@@ -49,6 +49,7 @@ Fact: So far it's a mess. I can't really tell if the method is returning me the 
 Suggestion: Let's keep things cleaner and decide upon a set of identifiers/names for each case:
 * Raw price
 * Booking price
+
 Of course we need to mix this up with the other concepts:
 * Minimum price
 * Live price
