@@ -59,6 +59,7 @@ Of course we need to mix this up with the other concepts:
 My suggestion is to make sure we add a piece of every concept into our methods/variables/fields names.
 
 E.g. `get_raw_live_min_usd_price_for_type` - So it's clear that I get the raw live minimal price in USD, for a particular cabin type.
+
 E.g. `get_booking_min_usd_price_for_suite` - So it's clear that I get the booking minimal price in USD for suite. Notice `live` is missing from the name => we don't provide live price.
 
 And so on, I think you got the idea. Since Ruslan is working to refactor this and move the logic into another place, I think it's a good time to actually decide and have consistent names for this important important business logic, right?
