@@ -1,4 +1,13 @@
-### AFFILIATE PRICE AMOUNT DISCOUNT EXAMPLE
+### Introduction
+
+These are the prices we're handling in our business logic:
+
+* **Raw price** - The price taken from Traveltek that has cruise line's discount already applied as negotiated with each cruise line.
+* **Vendor price** - The Raw price without cruise line's discount. Computed on our side.
+* **Affiliate price** - The Vendor price with affiliate's discount applied. Computed on our side.
+* **Customer price** - The Affiliate price with affiliate's margin applied. Computed on our side.
+
+### Affiliate price example
 
 Initial data:
 * Raw Price from Traveltek: $900
@@ -47,8 +56,8 @@ More details about pricing structure is [here](https://docs.google.com/document/
 _Fact_: So far it's a mess. I can't really tell if the method is returning me the USD price or RMB. Price is to be displayed to the end-client (b2c customer) or raw price (from traveltek) available only for staff.
 
 _Suggestion_: Let's keep things cleaner and decide upon a set of identifiers/names for each case:
-* **Vendor price** - TODO.
 * **Raw price** - The price from Traveltek that has discounts already applied as negotiated with each cruise line.
+* **Vendor price** - The raw price without cruise line's discount, computed on our side.
 * **Affiliate price** - The price affiliate gets after the affiliate's discount has been applied to raw price.
 * **Customer price** - The price available for end-customers after affiliate's margin has been applied to affiliate price.
 
