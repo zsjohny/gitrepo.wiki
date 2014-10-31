@@ -41,7 +41,7 @@ Settings>Options>Playback
 
 ## Rooms and Chat
 
-* Our Teamspeak server is setup with a list of rooms. Select the room you wish to join from the list on the left side of your screen:
+Our TeamSpeak server is setup with a list of rooms. Select the room you wish to join from the list on the left side of your screen:
 
 * Default Channel
 * Dev
