@@ -23,7 +23,7 @@ Initial data:
 1000
 ```
 
-**Affiliate Price** - This is price that affiliate pays to 360youlun:
+**Affiliate Price** - This is the price that affiliate pays to 360youlun:
 ```python
 >>> affiliate_discount = 0.05
 >>> raw_price / (1 - vendor_discount) * (1 - affiliate_discount)
