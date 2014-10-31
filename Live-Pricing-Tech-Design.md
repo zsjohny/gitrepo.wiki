@@ -80,10 +80,8 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/`
     "gratuity":"...",
     "cabin_code":"A",
     "price":{
-      "id":13123,
-      "amount":123,
-      "currency":"USD",
-      "rmb":860
+      "value": 1232,
+      "value_formatted": "¥1232"
     },
     "cabin":{
       "id":1123,
@@ -105,6 +103,8 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/`
 ```
 
 ### Detail view example
+The problem here that we have to make multiple [getcabins](http://fusionapi.traveltek.net/?viewpage=getcabins&version=0.9) requests: for every grade (we have several grades with the same name for linked with different decks)
+
 url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/:grade_pk`
 
 ```json
@@ -116,10 +116,8 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/:grade_pk`
   "gratuity":"...",
   "cabin_code":"A",
   "price":{
-    "id":13123,
-    "amount":123,
-    "currency":"USD",
-    "rmb":860
+    "value": 1232,
+    "value_formatted": "¥1232"
   },
   "cabin":{
     "id":1123,
