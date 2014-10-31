@@ -6,6 +6,11 @@
 * [[Quality Assurance]]
 * [[Product Management]]
 
+## Guidelines
+
+* [Visual Guideline](https://github.com/360youlun/ui/wiki/Visual-Guideline)
+* [[Security Guidelines]]
+
 ## Team practices
 
 * [[Team A]]
