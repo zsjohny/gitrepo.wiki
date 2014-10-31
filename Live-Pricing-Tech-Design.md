@@ -103,7 +103,7 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/`
 ```
 
 ### Detail view example
-The problem here that we have to make multiple [getcabins](http://fusionapi.traveltek.net/?viewpage=getcabins&version=0.9) requests: for every grade (we have several grades with the same name for linked with different decks)
+The problem here that we have to make multiple [getcabins](http://fusionapi.traveltek.net/?viewpage=getcabins&version=0.9) requests: for every grade (we have multiple grades with the same name and linked with different decks)
 
 **Room step UI reference**: https://projects.invisionapp.com/share/YU1M3IOPW#/screens/44747890
 
