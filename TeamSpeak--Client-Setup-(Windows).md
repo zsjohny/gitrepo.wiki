@@ -47,9 +47,7 @@ Our TeamSpeak server is setup with a list of rooms. Select the room you wish to 
 * Dev
 * Team-A
 * Product
-* Meeting Room 1
-* Meeting Room 2
-* Meeting Room 3
+* Meeting Rooms 1/2/3
 
 * Users can only communicate with voice chat when they are both in the same room
 
