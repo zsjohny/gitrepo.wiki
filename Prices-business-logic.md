@@ -11,7 +11,7 @@ These are the prices we're handling in our business logic:
 
 Initial data:
 * **Raw Price** from Traveltek: $900
-* Cruise line's Discount for 360youlun: 10%
+* Cruise Line's Discount for 360youlun: 10%
 * Affiliate Margin for Customers: 10%
 * Affiliate Discount from 360youlun: 5%
 
