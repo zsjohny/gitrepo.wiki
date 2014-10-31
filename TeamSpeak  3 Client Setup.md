@@ -1,6 +1,6 @@
-# TeamSpeak--Client Setup for Windows based OS
+# TeamSpeak 3 Client Setup
 
-## Setting up TeamSpeak Client
+## Setting up TeamSpeak 3 Client
 
 Download the TeamSpeak client here:
 https://www.typefrag.com/teamspeak/download/
