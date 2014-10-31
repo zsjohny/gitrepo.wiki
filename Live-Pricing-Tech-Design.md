@@ -103,7 +103,7 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/`
 ```
 
 ### Detail view example
-The problem here that we have to make multiple [getcabins](http://fusionapi.traveltek.net/?viewpage=getcabins&version=0.9) requests: for every grade (we have multiple grades with the same name and linked with different decks)
+The problem here that we have to make multiple [getcabins](http://fusionapi.traveltek.net/?viewpage=getcabins&version=0.9) requests: for every grade (we have multiple grades with the same name and linked with different decks). We can consider to use url like `grades/?name=mid-ship inside` to get these at one shot
 
 **Room step UI reference**: https://projects.invisionapp.com/share/YU1M3IOPW#/screens/44747890
 
