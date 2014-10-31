@@ -7,35 +7,41 @@ These are the prices we're handling in our business logic:
 * **Affiliate price** - The Vendor price with affiliate's discount applied. Computed on our side.
 * **Customer price** - The Affiliate price with affiliate's margin applied. Computed on our side.
 
-### Affiliate price example
+### Example
 
 Initial data:
-* Raw Price from Traveltek: $900
-* 360youlun Discount from Cruiseline: 10%
+* **Raw Price** from Traveltek: $900
+* Cruise line's Discount for 360youlun: 10%
 * Affiliate Margin for Customers: 10%
-* Affiliate Discount: 5%
+* Affiliate Discount from 360youlun: 5%
 
-Price from Cruiseline Before 360youlun discount:
+**Vendor Price** - Price from Cruise Line before applying its discount:
 ```python
 >>> raw_price = 900
->>> youlun_discount = 0.10
->>> raw_price / (1 - youlun_discount)
+>>> vendor_discount = 0.10
+>>> raw_price / (1 - vendor_discount)
 1000
 ```
 
-Cabin Price (This is price that affiliate pays to 360youlun):
+**Affiliate Price** - This is price that affiliate pays to 360youlun:
 ```python
 >>> affiliate_discount = 0.05
->>> raw_price / (1 - youlun_discount) * (1 - affiliate_discount)
+>>> raw_price / (1 - vendor_discount) * (1 - affiliate_discount)
 950
 ```
 
-Final price for customer:
+**Customer Price** - Final price for Customer:
 ```python
 >>> affiliate_margin = 0.10
->>> raw_price / (1 - youlun_discount) * (1 - affiliate_discount) * (1 + affiliate_margin)
+>>> raw_price / (1 - vendor_discount) * (1 - affiliate_discount) * (1 + affiliate_margin)
 1045
 ```
+
+
+***
+
+**(below temp space for suggestions and proposals)**
+
 `Affiliate.get_booking_amount` method is responsible to calculate final value
 
 More details about pricing structure is [here](https://docs.google.com/document/d/1t1rrB1U9AqB2Nj-FinDJkpqf8C-1LwaUQVQBzHoSKn8/edit#heading=h.cu25qqsoqnue)
