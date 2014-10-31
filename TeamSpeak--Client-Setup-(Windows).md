@@ -35,7 +35,7 @@ Settings>Options>Capture
 
 Settings>Options>Playback
 
-1. The "Playback Device" field should be set to the speaker/device you wish to use for communications.
+1. The "Playback Device" field should be set to the speaker/device you wish to use to playback communications.
 
 1. Global Voice Volume Adjustments can be made here.
 
