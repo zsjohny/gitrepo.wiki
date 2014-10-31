@@ -53,5 +53,5 @@ Settings>Options>Playback
 * In addition to voice chat, each room has a text chat where text discussions can take place and links can be shared, etc. (See the tabs on the bottom of the Chat Panel)
 
 ## Additional Tutorials/Docs
-[Quickstart Guide](http://www.webprosinc.net/pdfs/teamspeak_3_quickstart_guide_for_windows.pdf)
-[Video Tutorial](http://www.teamspeak.com/?page=tutorials)http://www.teamspeak.com/?page=tutorials
+* [Quickstart Guide](http://www.webprosinc.net/pdfs/teamspeak_3_quickstart_guide_for_windows.pdf)
+* [Video Tutorial](http://www.teamspeak.com/?page=tutorials)http://www.teamspeak.com/?page=tutorials
