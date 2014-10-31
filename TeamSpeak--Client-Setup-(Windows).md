@@ -33,13 +33,13 @@ Settings>Options>Playback
 
 * Our Teamspeak server is setup with a list of rooms. Select the room you wish to join from the list on the left side of your screen:
 
-Default Channel
-Dev
-Team-A
-Product
-Meeting Room 1
-Meeting Room 2
-Meeting Room 3
+* Default Channel
+* Dev
+* Team-A
+* Product
+* Meeting Room 1
+* Meeting Room 2
+* Meeting Room 3
 
 * In addition to voice chat, each room has a text chat where text discussions can take place and links can be shared, etc. (See the tabs on the bottom of the Chat Panel)
 
