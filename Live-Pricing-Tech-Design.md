@@ -139,9 +139,15 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/:grade_pk`
     {
       "id":12,
       "cabinno":123,
-      "maxguests":23,
+      "location": "Forward",
       "minguests":1,
-      "guaranteed":true
+      "maxguests":4,
+      "guaranteed":true,
+      "coordinate_x1": "...",
+      "coordinate_x2": "...",
+      "coordinate_y1": "...",
+      "coordinate_y2": "...",
+      "beddescription", "2 Lower Twin Beds - Converted to Queen",
     }
   ]
 }
