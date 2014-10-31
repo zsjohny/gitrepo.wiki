@@ -71,7 +71,7 @@ Of course we need to mix this up with the other concepts:
 * Minimum price
 * Live price
 * Price currency
-* Price type (inside/oceanview/balcony/suite).
+* Cabin type (inside/oceanview/balcony/suite).
 
 My suggestion is to make sure we add a piece of every concept into our methods/variables/fields names.
 
