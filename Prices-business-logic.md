@@ -47,9 +47,10 @@ More details about pricing structure is [here](https://docs.google.com/document/
 _Fact_: So far it's a mess. I can't really tell if the method is returning me the USD price or RMB. Price is to be displayed to the end-client (b2c customer) or raw price (from traveltek) available only for staff.
 
 _Suggestion_: Let's keep things cleaner and decide upon a set of identifiers/names for each case:
+* **Vendor price** - TODO.
 * **Raw price** - The price from Traveltek that has discounts already applied as negotiated with each cruise line.
 * **Affiliate price** - The price affiliate gets after the affiliate's discount has been applied to raw price.
-* **Booking price** - The price available for end-customers after affiliate's margin has been applied to affiliate price.
+* **Customer price** - The price available for end-customers after affiliate's margin has been applied to affiliate price.
 
 Of course we need to mix this up with the other concepts:
 * Minimum price
