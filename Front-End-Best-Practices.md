@@ -19,6 +19,21 @@
 # Code style
 
 * Use 4 spaces indents (don't use tabs)
+* As a convention, we comment a function in javascript like below:
+
+        /**
+         * Returns the sum of a and b
+         * @param {Number} a
+         * @param {Number} b
+         * @param {Boolean} retArr If set to true, the function will return an array
+         * @returns {Number|Array} Sum of a and b or an array that contains a, b and the sum of a and b.
+         */
+        function sum(a, b, retArr) {
+            if (retArr) {
+                return [a, b, a + b];
+            }
+            return a + b;
+        }
 
 
 # Third-party plugins
@@ -41,8 +56,9 @@
 * All less files have prefixs for explaining their specific purpose.
 * Prefix `youlun-` represents the application entrance, typically all less should be imported into `youlun-base.less`.
 * Prefix `page-` represents one or many specific pages.
-* Prefix `include-` represents one specific module or any single part to be included. While `include-import.less` defines global LESS vars and mixins.
+* Prefix `include-` represents one specific module or any single part to be included, while `include-import.less` defines global LESS vars and mixins. If it represents a module, it's code should be wrapped up using the namespace `.youlun` to restrict it's scope to our `youlun` site(`youlun` also is a class of the `<body>` element).
 * Prefix `section-` represents one specific section, generally in this section there can be one or many pages which share some common style rules.
+* As we already mentioned in previous section, those styles in `style.css` sometimes will conflict with our new design, then we'll put our custom styles into `include-custom.less` to override the old styles, `include-custom` is dedicated for this kind of siturations, any cohesive code pieces that act like single modules should be placed into more specific LESS files.
 * Identifying language by the `lang-xx` class on `<body>` element.
 
 
@@ -72,3 +88,11 @@
 * Specific to templates, we use `trans` and `blocktrans` from Django to translate every literal text into current user's language. Basically, all text should be translated if they are translatable.
 * Specific to css, we use the `lang-xx` class attached to `<body>` element in LESS to identify the language. here `xx` can be one of the supported languages, and this class can be found in `base.html` template, on `<body>` element.
 * Specific to javascript, we have two ways to get current language, one is to query the `lang` attribute attached to the `<html>` root element, the other is to simply detect by something like `$("body").hasClass("lang-xx")`, either is ok, but suggest to use `lang` attr since the `lang-xx` is prepared for LESS.
+
+
+# Backward Compatibility
+
+* Our site support IE8+, firefox and webkit based browsers like chrome and safari.
+
+
+# Angular Part
