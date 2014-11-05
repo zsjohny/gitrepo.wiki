@@ -53,6 +53,8 @@ After UX Phase and a review with the Dev team (or CTO) a feature is considered D
 
 # Feature Development
 
+![Feature Development](http://www.websequencediagrams.com/files/render?link=cSvbCUreWUeme0Wh59-N)
+
 When a team is ready to start a new feature they take the one on top of the feature backlog (roadmap) and start developing the stories from that feature.
 Once a team starts working on the feature they focus on that feature only (or two features maximum at the same time) to deliver the stories as soon as possible and switch to the next feature.
 When all user stories from the feature are Done and no must-fix defects left the feature should be demoed to stakeholders and considered Done.
