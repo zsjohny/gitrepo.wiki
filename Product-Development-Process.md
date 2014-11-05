@@ -15,6 +15,8 @@ ROI is a good universal metric for prioritization but other factors can affect t
 
 # Feature Planning
 
+![Feature Planning Workflow](http://www.websequencediagrams.com/files/render?link=amQKU89QDIpsLf7uGBCo)
+
 Before features development starts we need to "groom" them to make sure they are ready. Features go through the following stages of planning:
 
 * New (Todo)
