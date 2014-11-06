@@ -1,5 +1,9 @@
 ### Introduction
 
+`Per Stakeholders:  ALL PRICES SHOULD ROUND-UP TO INTEGER (2014/11/6)`
+`E.g:  The actual price is 3248.6666`
+`Expected Results showing up on website is 3249`
+
 These are the prices we're handling in our business logic:
 
 * **Raw price** - The price taken from Traveltek that has cruise line's discount already applied as negotiated with each cruise line.
@@ -83,4 +87,3 @@ E.g. `get_affiliate_rmb_price` - So it's clear that I get the affiliate price in
 
 And so on, I think you guys got the idea. 
 Since Ruslan is working to refactor this and move the logic into another place [PR#722](https://github.com/360youlun/youlun/pull/722), I think it's a good time to actually decide and have consistent names for this important business logic, right?
-
