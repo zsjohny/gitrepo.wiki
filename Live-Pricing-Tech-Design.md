@@ -80,8 +80,8 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/`
     "cabin_code":"A",
     "price":{
       "value": 1232,
-      "value_formatted": "¥1232"
-      "gratuity": 342,
+      "value_formatted": "¥1232",
+      "gratuity": 342
     },
     "cabin":{
       "id":1123,
@@ -122,7 +122,7 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/:grade_pk`
   "price":{
     "value": 1232,
     "value_formatted": "¥1232",
-    "gratuity": 342,
+    "gratuity": 342
   },
   "cabin":{
     "id":1123,
