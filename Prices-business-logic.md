@@ -1,8 +1,10 @@
 ### Introduction
 
-`Per Stakeholders:  ALL PRICES SHOULD ROUND-UP TO INTEGER (2014/11/6)`
-`E.g:  The actual price is 3248.6666`
+`Per Stakeholders:  ALL PRICES SHOULD ROUNDED TO INTEGER (2014/11/6)`
+`E.g: If the actual price is 3248.6666`
 `Expected Results showing up on website is 3249`
+`E.g: If the actual price is 3248.1111`
+`Expected Results showing up on website is 3248`
 
 These are the prices we're handling in our business logic:
 
