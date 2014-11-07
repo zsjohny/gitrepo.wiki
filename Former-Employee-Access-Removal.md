@@ -15,7 +15,10 @@
 * Drop mysql database
 * Drop user's home directory
 
-# Drop system account on bastion and remove user's public ssh key from github 
+# Drop system account on bastion
+
+* Drop system account of user on bastio.ylly.com
+* Remove user's public ssh key from github 
 
 # Change passwords:
 
