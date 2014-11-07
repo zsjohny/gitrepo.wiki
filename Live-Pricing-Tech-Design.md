@@ -91,14 +91,17 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/`
       "code":"...",
       "color":"123123",
       "type":"balcony",
-      "deck":{
+    },
+    "decks":[
+      {
         "id":213213,
         "name":"asdasd",
         "plan_image_url":"..."
-      }
-    },
+      },
+      { ... }
+    ],
     "rooms_count": 3
-  }
+  },
 ]
 ```
 
@@ -129,25 +132,27 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/:grade_pk`
     "code":"...",
     "color":"123123",
     "type":"balcony",
-    "deck":{
+  },
+  "decks":[{
       "id":213213,
       "name":"asdasd",
-      "plan_image_url":"..."
-    }
-  },
-  "rooms":[
-    {
-      "id":12,
-      "cabinno":123,
-      "location": "Forward",
-      "minguests":1,
-      "maxguests":4,
-      "guaranteed":true,
-      "coordinate_x1": "...",
-      "coordinate_x2": "...",
-      "coordinate_y1": "...",
-      "coordinate_y2": "...",
-      "beddescription", "2 Lower Twin Beds - Converted to Queen",
+      "plan_image_url":"...",
+      "rooms":[
+        {
+          "id":12,
+          "cabinno":123,
+          "location": "Forward",
+          "minguests":1,
+          "maxguests":4,
+          "guaranteed":true,
+          "coordinate_x1": "...",
+          "coordinate_x2": "...",
+          "coordinate_y1": "...",
+          "coordinate_y2": "...",
+          "beddescription", "2 Lower Twin Beds - Converted to Queen",
+        },
+        { ... }
+      ]
     }
   ]
 }
