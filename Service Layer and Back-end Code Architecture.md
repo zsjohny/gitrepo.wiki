@@ -26,3 +26,5 @@ The idea behind Services is that we know their API (methods and arguments) and w
 
 These are things that represent the View layer and are working with the request/response and contexts.
 
+They should only process request parameters and call the service and business logic modules to prepare the context.
+Just like models they should be as simple as possible.
