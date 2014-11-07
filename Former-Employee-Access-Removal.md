@@ -12,6 +12,9 @@
 # Drop staging account(for developers)
 
 * Stop staging service if running
+1. Login to staging server 
+2. Run:
+`# service _accountname_ stop` 
 * Drop mysql database
 * Drop user's home directory
 
