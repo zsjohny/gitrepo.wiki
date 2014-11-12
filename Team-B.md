@@ -9,7 +9,7 @@ This team is on-site in China.
 * Evgeny (Team Lead, temporarily)
 * Feng (PM)
 * Miho (QA)
-* TBD... (FE)
+* Vita (FE)
 * Yan (FE)
 * Matt (BE)
 * Winton (BE)
