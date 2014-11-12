@@ -1,3 +1,8 @@
+# Introduction
+
+* This wiki is dedicated for frontend documentation of `youlun` project, but most of the ideas also can be used in the other projects as well(for example: agency project).
+
+
 # Development/Testing Checklist
 
 * [Valid HTML5](http://validator.w3.org/)
@@ -8,6 +13,7 @@
 * [Optimize Images](http://www.smushit.com/ysmush.it/)
 * Responsive
 
+
 # Performance checklist
 
 * [Google Page Speed](https://developers.google.com/speed/pagespeed/) score of 90+
@@ -15,6 +21,7 @@
 * Optimize HTTP headers
 * Optimize images
 * Overall page size with images is <1Mb (1.5Mb for Retina)
+
 
 # Code style
 
@@ -56,10 +63,12 @@
 * All less files have prefixs for explaining their specific purpose.
 * Prefix `youlun-` represents the application entrance, typically all less should be imported into `youlun-base.less`.
 * Prefix `page-` represents one or many specific pages.
-* Prefix `include-` represents one specific module or any single part to be included, while `include-import.less` defines global LESS vars and mixins. If it represents a module, it's code should be wrapped up using the namespace `.youlun` to restrict it's scope to our `youlun` site(`youlun` also is a class of the `<body>` element).
+* Prefix `include-` represents one specific module or any single part to be included.
+    * `include-import.less` defines global LESS vars and mixins.
+    * Global color and font variables are generated through the `Visual Guideline` [https://github.com/360youlun/ui/wiki/Visual-Guideline](https://github.com/360youlun/ui/wiki/Visual-Guideline), any colors or styles that might be used also in some other parts should be defined as LESS variables, and anytime someone is going to change the styles, please check first if these variables exist or not, confirm with our UX and define new variables if necessary.
+    * If it represents a module, it's code should be wrapped up using the namespace `.youlun` to restrict it's scope to our `youlun` site(`youlun` also is a class of the `<body>` element).
 * Prefix `section-` represents one specific section, generally in this section there can be one or many pages which share some common style rules.
 * As we already mentioned in previous section, those styles in `style.css` sometimes will conflict with our new design, then we'll put our custom styles into `include-custom.less` to override the old styles, `include-custom` is dedicated for this kind of siturations, any cohesive code pieces that act like single modules should be placed into more specific LESS files.
-* Identifying language by the `lang-xx` class on `<body>` element.
 
 
 # JS Code Structure
@@ -70,6 +79,7 @@
 
 # Django Templates Structure (HTML)
 
+* Our django templates located in `youlun/cruise2/templates`.
 * Our templates follow the standard Django template extending mechanism, all templates should extend the `base.html` template.
 * Our template framework composed by 3 basic parts, the header, the content section and the footer.
 * For the content section, it's a two column layout, left for sidebar and right for main content. 
@@ -96,3 +106,11 @@
 
 
 # Angular Part
+
+
+# Functional Tests
+
+* Functional tests here means the tests in python format which are created by backend developers.
+* Functional tests will test the items based on our acceptance criteria in the project management system(TP now).
+* Frontend developers don't need to write functional tests currently, but they need to maintain them to keep them up-to-date with the latest frontend changes(often only html structure changes).
+* Frontend developers should always consider not to break the already existing backend functional tests, after one feature(or hotfix, etc.) has been finished developing, try to run tests on your local dev environment and make sure the tests are not affected by the changes to the html structure, try to fix them if they are failed, ask the test author for help if necessary.
