@@ -26,6 +26,7 @@
 # Code style
 
 * Use 4 spaces indents (don't use tabs)
+
 * As a convention, we comment a function in javascript like below:
 
         /**
@@ -46,44 +47,71 @@
 # Third-party plugins
 
 * Currently we are using Bootstrap 2.3.2(http://getbootstrap.com/2.3.2) as our basic css framework, while for agency site, we use Bootstrap 3.
+
 * We are using font-awesome as our basic icon library(current version is 4.1.0), generally our UI/UX will give priority to it in design, for those icons that not exist in font-awesome lib, we will generate our own web-font through fontello service, besides, since Bootstrap has it's own icon module, some old part of our site are still using it, we should always consider migrating those icons into font-awesome when we are redesigning those parts since font-awesome is more flexible and scaleable.
 
 
 # The relationship between our css and less
 
-* Our css files located in `youlun/cruise2/assets/css`
+* Our css files located in `youlun/cruise2/assets/css`.
+
 * In order to improve out css developing flow, we decided to write css in LESS, so, any new styles should be in LESS format, not in raw css.
+
 * We have converted almost all css files into LESS, except for the one `style.css`, since it includes too many rules that can't be converted into LESS correctly, so, for now we use both `style.css` and LESS at the same time.
+
 * Since `style.css` is too bloated, hard to control and some kind of messy, we decided not to touch it, not add any new styles into it but put all of them into LESS, everytime we redesign some parts of our site, we use LESS to override the styles come from `style.css`, in some situation if we are pretty sure we can handle the styles, we can completely remove the old styles from `style.css` and write LESS instead, in this way, piece by piece, until one day we completely remove `style.css` and only have our LESS leave behind.
 
 
 # LESS Code Structure
 
 * Our less files located in `youlun/cruise2/assets/less`.
+
 * All less files have prefixs for explaining their specific purpose.
+
 * Prefix `youlun-` represents the application entrance, typically all less should be imported into `youlun-base.less`.
+
 * Prefix `page-` represents one or many specific pages.
+
 * Prefix `include-` represents one specific module or any single part to be included.
+
     * `include-import.less` defines global LESS vars and mixins.
-    * Global color and font variables are generated through the `Visual Guideline` [https://github.com/360youlun/ui/wiki/Visual-Guideline](https://github.com/360youlun/ui/wiki/Visual-Guideline), any colors or styles that might be used also in some other parts should be defined as LESS variables, and anytime someone is going to change the styles, please check first if these variables exist or not, confirm with our UX and define new variables if necessary.
+
+        * Global color and font variables are generated through the `Visual Guideline` [https://github.com/360youlun/ui/wiki/Visual-Guideline](https://github.com/360youlun/ui/wiki/Visual-Guideline), any colors or styles that might be used also in some other parts should be defined as LESS variables, and anytime someone is going to change the styles, please check first if these variables exist or not, confirm with our UX and define new variables if necessary.
+
+        * When we come across with some code pieces that can be reused later during developing, we should always considering creating a LESS mixin for them, for example, the mixin to generate border-radius styles looks like this:
+
+                // box shadow
+                .box-shadow (@shadow) {
+                    -webkit-box-shadow: @shadow;
+                       -moz-box-shadow: @shadow;
+                            box-shadow: @shadow;
+                }
+
     * If it represents a module, it's code should be wrapped up using the namespace `.youlun` to restrict it's scope to our `youlun` site(`youlun` also is a class of the `<body>` element).
 * Prefix `section-` represents one specific section, generally in this section there can be one or many pages which share some common style rules.
+
 * As we already mentioned in previous section, those styles in `style.css` sometimes will conflict with our new design, then we'll put our custom styles into `include-custom.less` to override the old styles, `include-custom` is dedicated for this kind of siturations, any cohesive code pieces that act like single modules should be placed into more specific LESS files.
 
 
 # JS Code Structure
 
 * Our javascript files located in `youlun/cruise2/assets/js`.
+
 * So far, we don't have too much heavy javascript logic in use globally, our custom code mainly located in `site.js`, basically, it is used for some initialization tasks, like the sticky header, responsive tabs, carousel and some Bootstrap scripts like dropdown and tooltips.
 
 
 # Django Templates Structure (HTML)
 
 * Our django templates located in `youlun/cruise2/templates`.
+
 * Our templates follow the standard Django template extending mechanism, all templates should extend the `base.html` template.
+
 * Our template framework composed by 3 basic parts, the header, the content section and the footer.
+
 * For the content section, it's a two column layout, left for sidebar and right for main content. 
+
 * Typically way to create a new page is to override the "content" block extended from `base.html`.
+
 * When creating a new page, make sure following two block are declared:
     
         {% block body_id %}youlun-homepage{% endblock %}
@@ -95,8 +123,11 @@
 # i18n
 
 * Our site supports multilanguage inherently, current supported languages are `en`(English) and `zh-cn`(Chinese).
+
 * Specific to templates, we use `trans` and `blocktrans` from Django to translate every literal text into current user's language. Basically, all text should be translated if they are translatable.
+
 * Specific to css, we use the `lang-xx` class attached to `<body>` element in LESS to identify the language. here `xx` can be one of the supported languages, and this class can be found in `base.html` template, on `<body>` element.
+
 * Specific to javascript, we have two ways to get current language, one is to query the `lang` attribute attached to the `<html>` root element, the other is to simply detect by something like `$("body").hasClass("lang-xx")`, either is ok, but suggest to use `lang` attr since the `lang-xx` is prepared for LESS.
 
 
@@ -111,6 +142,9 @@
 # Functional Tests
 
 * Functional tests here means the tests in python format which are created by backend developers.
+
 * Functional tests will test the items based on our acceptance criteria in the project management system(TP now).
+
 * Frontend developers don't need to write functional tests currently, but they need to maintain them to keep them up-to-date with the latest frontend changes(often only html structure changes).
+
 * Frontend developers should always consider not to break the already existing backend functional tests, after one feature(or hotfix, etc.) has been finished developing, try to run tests on your local dev environment and make sure the tests are not affected by the changes to the html structure, try to fix them if they are failed, ask the test author for help if necessary.
