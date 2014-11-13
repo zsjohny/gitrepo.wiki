@@ -1,4 +1,4 @@
-### Introduction
+# Introduction
 
 `Per Stakeholders:  ALL PRICES SHOULD ROUNDED TO INTEGER (2014/11/6)`
 `E.g: If the actual price is 3248.6666`
@@ -13,7 +13,7 @@ These are the prices we're handling in our business logic:
 * **Affiliate price** - The Vendor price with affiliate's discount applied. Computed on our side.
 * **Customer price** - The Affiliate price with affiliate's margin applied. Computed on our side.
 
-### Example
+# Example
 
 Initial data:
 * **Raw Price** from Traveltek: $900
