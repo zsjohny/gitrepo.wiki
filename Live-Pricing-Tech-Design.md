@@ -63,9 +63,9 @@ list view url: `/api/v1/cruises/:cruise_pk/sailings/`
 ```
 
 ### Price status options
-* "available" - The price `value` is available and `value_formatted` is displayed to the end-user. (i.e. the price amount with currency).
-* "call" - The price `value` is not available and `value_formatted` is displayed to the end-user. (i.e. "Call")
-* "sold" - The price `value` is not available and `value_formatted` is displayed to the end-user. (i.e. "Sold out")
+* **"available"** - The price `value` is available and `value_formatted` is displayed to the end-user. (i.e. the price amount with currency).
+* **"call"** - The price `value` is not available and `value_formatted` is displayed to the end-user. (i.e. "Call")
+* **"sold"** - The price `value` is not available and `value_formatted` is displayed to the end-user. (i.e. "Sold out")
 
 detail view url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/`
 
