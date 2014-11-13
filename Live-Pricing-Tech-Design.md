@@ -64,8 +64,9 @@ list view url: `/api/v1/cruises/:cruise_pk/sailings/`
 
 ### Price status options
 * **"available"** - The price `value` is available and `value_formatted` is displayed to the end-user. (i.e. the price amount with currency).
-* **"call"** - The price `value` is not available and `value_formatted` is displayed to the end-user. (i.e. "Call")
-* **"sold"** - The price `value` is not available and `value_formatted` is displayed to the end-user. (i.e. "Sold out")
+* **"sold"** - The price is not available (`value=0` or there is no price object) and `value_formatted` is displayed to the end-user. (i.e. "Sold out")
+* **"call"** - The Cruise Line for which the price is for has no pricing source i.e. `pricing_source="no_price"` so `value_formatted` is displayed to the end-user. (i.e. "Call" as a link to Online Booking form)
+
 
 detail view url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/`
 
