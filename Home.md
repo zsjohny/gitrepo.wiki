@@ -22,3 +22,15 @@
 * [[Live Pricing Tech Design]]
 * [[Prices business logic]]
 * [[Service Layer and Back end Code Architecture]]
+
+## External APIs
+
+### General
+
+* [[Traveltek]]
+* [[Triptelligent]]
+
+### Per Cruise Line
+
+* [[MSC Cruises]]
+* [[NCL/Star]]
