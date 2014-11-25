@@ -1,5 +1,7 @@
 # Error codes
 
+related feature: https://youlun.tpondemand.com/entity/3215
+
 List of Django Rest exceptions:
 
 | Exception | HTTP Code |
