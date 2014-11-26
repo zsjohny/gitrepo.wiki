@@ -9,8 +9,8 @@ List of Django Rest exceptions:
 APIException | 500 | Something wrong with a server
 Http404 | 404 | Object does not exist (detail view)
 ParseError | 400 | Request data can't be parsed (i.e json) 
-AuthenticationFailed | 401 | Invalid login/password, token or user inactive
-NotAuthenticated | 401 | View requires authentication
+AuthenticationFailed | 401 | Invalid login/password, token or user inactive (many other cases depend on Auth method used)
+NotAuthenticated | 401 | View has permission policy that requires authentication
 PermissionDenied | 403 | View/object requires permission, user doesn't have one
 MethodNotAllowed | 405 | View has restriction what HTTP methods can be used
 NotAcceptable | 406 | Check the acceptable media types (Accept header)
