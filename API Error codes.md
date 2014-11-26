@@ -1,10 +1,11 @@
 # Error format
 ```json
 {
-   "error": {
+  "error": 
+    {
       "code": 123, 
       "message": "Detailed error description"
-   }
+    }
 }
 ```
 
