@@ -1,4 +1,13 @@
-# Err
+# Error format
+```json
+{
+   "error": {
+      "code": ..., 
+      "message": "..."
+   }
+}
+```
+
 # Error codes
 
 related feature: https://youlun.tpondemand.com/entity/3215
