@@ -19,7 +19,7 @@ We’re going to have 15 minutes daily standup meetings with each team so each t
 
 ## Product (PMs, Stakeholders)
 
-* China:	UTC+8   	11:00 - 11:15 am
+* China:	UTC+8   	1:30 - 1:45 pm
 
 # Weekly Retrospective Meeting
 
