@@ -36,3 +36,6 @@ Our custom exceptions:
 |-----------|-----------|-------------|-----------------------------------|
 LiveDataError | 200 | Something wrong with getting live prices
 AjaxRequiredError | 400 | View has restriction, request must be XHR
+
+Additional info to read:
+* http://www.django-rest-framework.org/api-guide/exceptions/
