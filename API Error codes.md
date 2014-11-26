@@ -2,8 +2,8 @@
 ```json
 {
    "error": {
-      "code": ..., 
-      "message": "..."
+      "code": 123, 
+      "message": "Detailed error description"
    }
 }
 ```
