@@ -3,8 +3,10 @@
 {
   "error": 
     {
-      "code": 123, 
-      "message": "Detailed error description"
+      "code": "APIException", 
+      "description": "Something wrong with a server",
+      "message": "User-friendly i18n message external developers can display to their users",
+      "info": "any additional info or URL..."
     }
 }
 ```
