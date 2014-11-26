@@ -17,8 +17,8 @@ related feature: https://youlun.tpondemand.com/entity/3215
 
 List of Django Rest exceptions:
 
-| Exception | HTTP Code | Description                       |
-|-----------|-----------|-----------------------------------|
+| Exception | HTTP Code | Description                       | Message                           |
+|-----------|-----------|-----------------------------------|-----------------------------------|
 APIException | 500 | Something wrong with a server
 Http404 | 404 | Object does not exist (detail view)
 ParseError | 400 | Request data can't be parsed (i.e json) 
