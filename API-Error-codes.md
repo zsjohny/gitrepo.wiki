@@ -19,7 +19,7 @@ Throttled | HTTP_429_TOO_MANY_REQUESTS | View has throttle policy and user excee
 
 Our custom exceptions:
 
-| Exception | HTTP Code |
-|-----------|-----------|
+| Exception | HTTP Code | Description |
+|-----------|-----------|-------------|
 LiveDataError | HTTP_200_OK | Something wrong with getting live prices
 AjaxRequiredError | HTTP_400_BAD_REQUEST | View has restriction, request must be XHR
