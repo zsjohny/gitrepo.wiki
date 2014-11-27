@@ -2,7 +2,7 @@
 
 * WEB: [Website](http://production.ylly.com/)
 * BS:  [Booking System](http://production.ylly.com/agency/)
-* WWS: [Website Booking](http://production.ylly.com/)
+* CBW: [Cruise Booking Website](http://production.ylly.com/)
 * PMS: [Package Management System](http://production.ylly.com/agency/)
 * API: [Application Programming Interface](http://production.ylly.com/api/v1/docs/)
 * TMS: [Translation Management System](http://production.ylly.com/admin/translate/)
