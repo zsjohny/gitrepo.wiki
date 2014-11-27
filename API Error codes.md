@@ -19,23 +19,23 @@ List of Django Rest exceptions:
 
 | Exception | HTTP Code | Description | Message                           |
 |-----------|-----------|-------------|-----------------------------------|
-APIException | 500 | Something wrong with a server
-Http404 | 404 | Object does not exist (detail view)
-ParseError | 400 | Request data can't be parsed (i.e json) 
-AuthenticationFailed | 401 | Invalid login/password, token or user inactive (many other cases depend on Auth method used)
-NotAuthenticated | 401 | View has permission policy that requires authentication
-PermissionDenied | 403 | View/object requires permission, user doesn't have one
-MethodNotAllowed | 405 | View has restriction what HTTP methods can be used
-NotAcceptable | 406 | Check the acceptable media types (Accept header)
-UnsupportedMediaType | 415 | request data can't be parsed due to invalid media type
-Throttled | 429 | View has throttle policy and user exceeded the limit
+APIException | 500 | Something wrong with a server | 服务器错误，请稍后再试。
+Http404 | 404 | Object does not exist (detail view) | 您请求的内容并不存在。
+ParseError | 400 | Request data can't be parsed (i.e json) | 无效的数据。
+AuthenticationFailed | 401 | Invalid login/password, token or user inactive (many other cases depend on Auth method used) | 登录验证失败。
+NotAuthenticated | 401 | View has permission policy that requires authentication | 请登录后重试。
+PermissionDenied | 403 | View/object requires permission, user doesn't have one | 无访问权限。
+MethodNotAllowed | 405 | View has restriction what HTTP methods can be used | 请求方法无效。
+NotAcceptable | 406 | Check the acceptable media types (Accept header) | 请求的数据类型无效。
+UnsupportedMediaType | 415 | request data can't be parsed due to invalid media type | 不支持的数据类型。
+Throttled | 429 | View has throttle policy and user exceeded the limit | 访问人数过多，请稍后再试。
 
 Our custom exceptions:
 
 | Exception | HTTP Code | Description | Message                           |
 |-----------|-----------|-------------|-----------------------------------|
-LiveDataError | 200 | Something wrong with getting live prices
-AjaxRequiredError | 400 | View has restriction, request must be XHR
+LiveDataError | 200 | Something wrong with getting live prices | 无法获取实时数据。
+AjaxRequiredError | 400 | View has restriction, request must be XHR | 请使用XHR请求。
 
 Additional info to read:
 * http://www.django-rest-framework.org/api-guide/exceptions/
