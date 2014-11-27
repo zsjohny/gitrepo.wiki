@@ -8,7 +8,7 @@
 
 ## Product documentation
 
-* [[Product Structure Nov 2014]]
+* [[Ongoing Product Structure Nov 2014]]
 
 ## Guidelines
 
