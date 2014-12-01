@@ -22,7 +22,7 @@ List of Django Rest exceptions:
 APIException | 500 | Something wrong with a server | 服务器错误，请稍后再试。
 Http404 | 404 | Object does not exist (detail view) | 您请求的内容并不存在。
 ParseError | 400 | Request data can't be parsed (i.e json) | 无效的数据。
-AuthenticationFailed | 401 | Invalid login/password, token or user inactive (many other cases depend on Auth method used) | 登录验证失败。
+AuthenticationFailed | 401 | Invalid login/password, token or user inactive (many other cases depend on Auth method used) | 授权验证失败。
 NotAuthenticated | 401 | View has permission policy that requires authentication | 请登录后重试。
 PermissionDenied | 403 | View/object requires permission, user doesn't have one | 无访问权限。
 MethodNotAllowed | 405 | View has restriction what HTTP methods can be used | 请求方法无效。
