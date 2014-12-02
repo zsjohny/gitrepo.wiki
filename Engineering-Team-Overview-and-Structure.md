@@ -35,6 +35,8 @@
 
 ![fit](diagrams/team.png)
 
+^ [Full image](diagrams/team.png)
+
 ---
 
 # PRODUCTS
@@ -50,6 +52,8 @@
 ---
 
 ![fit](diagrams/products.png)
+
+^ [Full image](diagrams/products.png)
 
 ---
 
