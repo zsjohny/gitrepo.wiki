@@ -2,6 +2,8 @@
 
 # Process and Practices
 
+^ The full presentation is in [this PDF](pdf/Engineering-Team-Overview-and-Structure.pdf)
+
 ![inline fill](http://www.continuousagile.com/unblock/content-img/Beyond_Scrum_Roadmap_2012.jpg)
 
 ---
