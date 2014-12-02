@@ -36,6 +36,7 @@
 ![fit](diagrams/team.png)
 
 ^ [Full image](diagrams/team.png)
+^ [Original diagram](https://docs.google.com/drawings/d/16bgaZ6FEJC74g_0kM0R11c4hAgZ_zFzXrfm5ScMbAoc/edit)
 
 ---
 
@@ -54,6 +55,7 @@
 ![fit](diagrams/products.png)
 
 ^ [Full image](diagrams/products.png)
+^ [Original diagram](https://docs.google.com/drawings/d/1LjfMmM8_N6FvsljG14E_OIpOAqxpyRkzuZAqb3wespo/edit)
 
 ---
 
