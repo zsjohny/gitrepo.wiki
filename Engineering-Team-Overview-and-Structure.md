@@ -31,7 +31,7 @@
 
 ---
 
-![fit](diagrams/team.jpg)
+![fit](diagrams/team.png)
 
 ---
 
@@ -47,7 +47,7 @@
 
 ---
 
-![fit](diagrams/products.jpg)
+![fit](diagrams/products.png)
 
 ---
 
