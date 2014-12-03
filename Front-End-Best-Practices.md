@@ -162,21 +162,33 @@
 
         * Module(APP)
             
-            * Module decleration separately placed in a file named "module.js", take `cruise2/assets/js/angular/cruiseDetailApp/module.js` as an example.
+            * Module is declared in "module.js", take `youlun/cruise2/assets/js/angular/cruiseDetailApp/module.js` as an example.
                 
             * One module only serves one specific business feature, "cruiseDetailApp" is used for our live pricing feature(TP: #2039).
 
         * Controller
+        
+            * Controllers are declared in "controllers.js", take `youlun/cruise2/assets/js/angular/cruiseDetailApp/controllers.js` as an example.
             
             * One business feature may include several more specified logic parts, one controller serves one part.
 
-            * Always break down heavy logic controllers into light ones, so that later they can be easily tested and troubleshooted, for common logic parts, convert them into services.
+            * Always break down heavy logic controllers into light ones, so that later they can be easily tested and troubleshooted, for common logic parts, consider converting them into services.
 
         * Directive
 
+            * Directives are declared in "directives.js", take `youlun/cruise2/assets/js/angular/cruiseDetailApp/directives.js` as an example.
+        
+            * We are using directives for scenarios that when we need to dynamically alter one element in the views, like adding events or changing element attributes.
+
         * Filter
 
+            * Filters are declared in "filters.js", take `youlun/cruise2/assets/js/angular/cruiseDetailApp/filters.js` as an example.
+
         * Service
+
+            * Services are declared in "services.js", take `youlun/cruise2/assets/js/angular/cruiseDetailApp/services.js` as an example.
+
+            * We use angular service feature to produce common reusable parts, like helper functions or RESTful API consumers(i.e. Model layer).
 
 
 # Functional Tests
