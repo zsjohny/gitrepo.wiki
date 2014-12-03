@@ -142,7 +142,7 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/:grade_pk`
           "coordinate_x2": "...",
           "coordinate_y1": "...",
           "coordinate_y2": "...",
-          "beddescription", "2 Lower Twin Beds - Converted to Queen",
+          "beddescription": "2 Lower Twin Beds - Converted to Queen",
           "deck": {         
             "url": "http://ylly.dev/api/v1/decks/11546/",
             "plan_image_url": "http://static0.traveltek.net/cruisepics/local_shipimages/1385732175.jpg",
