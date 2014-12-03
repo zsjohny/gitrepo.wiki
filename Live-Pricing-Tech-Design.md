@@ -90,15 +90,13 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/`
       "code":"...",
       "color":"123123",
       "type":"balcony",
-    },
-    "decks":[
-      {
-        "id":213213,
-        "name":"asdasd",
-        "plan_image_url":"..."
+      "deck": {
+         "url": "http://ylly.dev/api/v1/decks/11546/",
+         "plan_image_url": "http://static0.traveltek.net/cruisepics/local_shipimages/1385732175.jpg",
+         "id": 11546,
+         "name": "Emerald Deck"
       },
-      { ... }
-    ],
+    },
     "rooms_count": 3
   },
 ]
@@ -132,12 +130,8 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/:grade_pk`
     "color":"123123",
     "type":"balcony",
   },
-  "decks":[{
-      "id":213213,
-      "name":"asdasd",
-      "plan_image_url":"...",
-      "rooms":[
-        {
+  "rooms":[
+     {
           "id":12,
           "cabinno":123,
           "location": "Forward",
@@ -149,6 +143,12 @@ url: `/api/v1/cruises/:cruise_pk/sailings/:sailing_pk/grades/:grade_pk`
           "coordinate_y1": "...",
           "coordinate_y2": "...",
           "beddescription", "2 Lower Twin Beds - Converted to Queen",
+          "deck": {         
+            "url": "http://ylly.dev/api/v1/decks/11546/",
+            "plan_image_url": "http://static0.traveltek.net/cruisepics/local_shipimages/1385732175.jpg",
+            "id": 11546,
+            "name": "Emerald Deck"
+          }
         },
         { ... }
       ]
