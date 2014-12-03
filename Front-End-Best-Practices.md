@@ -138,6 +138,46 @@
 
 # Angular Part
 
+* Background
+
+    * In order to meet our growing front-end business logic, we decided to start using a front-end MVC framework, thus we can focus on our business logic rather than the integration process of RESTful API consumer engine and front-end template engine and other stuffs.
+
+* We are using AngularJS as our front-end MVC framework because it has a prosperous community and relatively easier to find answers and solutions.
+
+* We are using AngularJS 1.3.0. Like what the other front-end MVC frameworks do, Angular changes day by day, we need to keep in mind not to mix the versions up when finding solutions on the internet.
+
+* We are using Angular like below:
+
+    * Separate different business features into different "module"s, or APPs.
+
+    * Integrate angular APPs with Django and let them communicate between each other.
+
+    * Share the same logic between B2B and B2C projects(that is, apply one angular APP to both B2B and B2C projects, so be careful when changing critical logic parts).
+
+* How do we organize our angular APPs?
+
+    * Currently we have one relatively stable APP - "cruiseDetailApp" and one on-going APP for our new PMS feature.
+
+    * Follow the common community conventions and separate angular files into specific parts:
+
+        * Module(APP)
+            
+            * Module decleration separately placed in a file named "module.js", take `cruise2/assets/js/angular/cruiseDetailApp/module.js` as an example.
+                
+            * One module only serves one specific business feature, "cruiseDetailApp" is used for our live pricing feature(TP: #2039).
+
+        * Controller
+            
+            * One business feature may include several more specified logic parts, one controller serves one part.
+
+            * Always break down heavy logic controllers into light ones, so that later they can be easily tested and troubleshooted, for common logic parts, convert them into services.
+
+        * Directive
+
+        * Filter
+
+        * Service
+
 
 # Functional Tests
 
