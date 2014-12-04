@@ -17,6 +17,7 @@ Basic search XML (http://fusionapi.traveltek.net/?viewpage=testharness&version=0
 </request> 
 ```
 
+**[[Traveltek Error Codes]]**
 
 ## Workflow
 ### Search
