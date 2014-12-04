@@ -16,3 +16,6 @@ Basic search XML (http://fusionapi.traveltek.net/?viewpage=testharness&version=0
   </method>
 </request>```
 
+
+## Current Workflow
+![](https://youlun.tpondemand.com/Attachment.aspx?AttachmentID=186)
