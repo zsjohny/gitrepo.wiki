@@ -32,13 +32,13 @@
             
             * Module is declared in "module.js", take `youlun/cruise2/assets/js/angular/cruiseDetailApp/module.js` as an example.
                 
-            * One module only serves one specific business feature, "cruiseDetailApp" is used for our live pricing feature(TP: #2039).
+            * One module only serves one specific component (page or set of pages), "cruiseDetailApp" is used for our [Cruise Detail Page](http://en.ylly.com/cruises/4-nights-bahamas-round-trip-miami-20559/).
 
         * Controller
         
             * Controllers are declared in "controllers.js", take `youlun/cruise2/assets/js/angular/cruiseDetailApp/controllers.js` as an example.
             
-            * One business feature may include several more specified logic parts, one controller serves one part.
+            * One Angular App may include several more specified logic parts, one controller serves one part.
 
             * Always break down heavy logic controllers into light ones, so that later they can be easily tested and troubleshooted, for common logic parts, consider converting them into services.
 
@@ -51,6 +51,8 @@
         * Filter
 
             * Filters are declared in "filters.js", take `youlun/cruise2/assets/js/angular/cruiseDetailApp/filters.js` as an example.
+
+            * Filters are used to take a set of data as input, apply any filtering logic and return filtered data.
 
         * Service
 
