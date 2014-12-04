@@ -6,7 +6,8 @@ Traveltek support site: https://support.traveltek.net/index.pl
 ## Traveltek API
 Basic search XML (http://fusionapi.traveltek.net/?viewpage=testharness&version=0.9):
 
-```<?xml version="1.0"?>
+```xml
+<?xml version="1.0"?>
 <request>
   <auth username="bestours" password="cs71ds28" />
   <method action="simplesearch" sitename="360youlun.site.traveltek.net" currency="USD" status="Live" type="cruise">
