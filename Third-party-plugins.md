@@ -1,0 +1,3 @@
+* Currently we are using Bootstrap 2.3.2(http://getbootstrap.com/2.3.2) as our basic css framework, while for agency site, we use Bootstrap 3.
+
+* We are using font-awesome as our basic icon library(current version is 4.1.0), generally our UI/UX will give priority to it in design, for those icons that not exist in font-awesome lib, we will generate our own web-font through fontello service, besides, since Bootstrap has it's own icon module, some old part of our site are still using it, we should always consider migrating those icons into font-awesome when we are redesigning those parts since font-awesome is more flexible and scaleable.
