@@ -3,11 +3,12 @@ Traveltek documentation site: http://fusionapi.traveltek.net/
 Traveltek support site: https://support.traveltek.net/index.pl
 
 Basic search XML (http://fusionapi.traveltek.net/?viewpage=testharness&version=0.9):
-`<?xml version="1.0"?>`
-`<request>`
-  `<auth username="bestours" password="cs71ds28" />`
-  `<method action="simplesearch" sitename="360youlun.site.traveltek.net" currency="USD" status="Live" type="cruise">`
-    `<searchdetail type="cruise" sid="20851" resultkey="default" adults="2" children="0" startdate="2015-12-01" enddate="2015-12-31"  sitename="360youlun.site.traveltek.net">     `
-    `</searchdetail>`
-  `</method>`
-`</request>`
+```<?xml version="1.0"?>
+<request>
+  <auth username="bestours" password="cs71ds28" />
+  <method action="simplesearch" sitename="360youlun.site.traveltek.net" currency="USD" status="Live" type="cruise">
+    <searchdetail type="cruise" sid="20851" resultkey="default" adults="2" children="0" startdate="2015-12-01" enddate="2015-12-31"  sitename="360youlun.site.traveltek.net">     
+    </searchdetail>
+  </method>
+</request>```
+
