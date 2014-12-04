@@ -14,8 +14,9 @@ Basic search XML (http://fusionapi.traveltek.net/?viewpage=testharness&version=0
     <searchdetail type="cruise" sid="20851" resultkey="default" adults="2" children="0" startdate="2015-12-01" enddate="2015-12-31"  sitename="360youlun.site.traveltek.net">     
     </searchdetail>
   </method>
-</request>```
+</request> 
+```
 
 
 ## Current Workflow
-![](https://youlun.tpondemand.com/Attachment.aspx?AttachmentID=186)
+![search workflow](https://youlun.tpondemand.com/Attachment.aspx?AttachmentID=186)
