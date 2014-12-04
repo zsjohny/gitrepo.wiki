@@ -19,4 +19,4 @@ Basic search XML (http://fusionapi.traveltek.net/?viewpage=testharness&version=0
 
 
 ## Current Workflow
-![search workflow](https://youlun.tpondemand.com/Attachment.aspx?AttachmentID=186)
+![search workflow](https://www.dropbox.com/s/sur3tsx8cxl8xob/cdraw.png?dl=1)
