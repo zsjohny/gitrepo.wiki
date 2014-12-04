@@ -18,5 +18,8 @@ Basic search XML (http://fusionapi.traveltek.net/?viewpage=testharness&version=0
 ```
 
 
-## Current Workflow
+## Workflow
+### Search
 ![search workflow](https://www.dropbox.com/s/sur3tsx8cxl8xob/cdraw.png?dl=1)
+### Worker
+![worker workflow](https://www.dropbox.com/s/xaiaj5nosvso0ig/search%20workflow.png?dl=1)
