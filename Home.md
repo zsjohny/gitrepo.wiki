@@ -27,10 +27,22 @@
 
 ## Technical Design
 
+### Back-end (Django/Python)
+
 * [[Live Pricing Tech Design]]
 * [[Prices business logic]]
 * [[Service Layer and Back end Code Architecture]]
 * [[SignUP and SignIN Flow]]
+
+### Front-end
+
+* [[Front End Best Practices]]
+* [[Third-party plugins]]
+* [[HTML Templates]]
+* [[CSS/LESS Code Structure]]
+* [[JS Code Structure]]
+* [[Localization]]
+* [[Functional Tests]]
 
 ## External APIs
 
