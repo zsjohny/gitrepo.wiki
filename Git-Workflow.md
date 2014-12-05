@@ -8,7 +8,7 @@ We're using the gitflow workflow, but please be sure to read and understand the 
 All our branches except **develop** and **master** should respect the following pattern:
 `{TYPE}/{TP_PROJECT_ID}/{TP_ID}-{NAME}`
 
-- TYPE: Branch type can be, but not limited to the following: feature, story, fix and hotfix.
+- TYPE: Branch type can be, but not limited to the following: feature, story, bug and hotfix.
 - TP_PROJECT_ID: [TargetProcess](https://youlun.tpondemand.com) Project ID (abbreviation).
 - TP_ID: TargetProcess Issue (Card) ID.
 - NAME: A short and meaningful name describing branch's purpose.
@@ -50,4 +50,4 @@ These are used when we want to create a quick patch or fix for the current produ
 6. Merge **develop** into **your** branch, resolving conflicts on **your** branch, if any.
 7. Merge **your** branch into **develop** manually.
 
-NOTE: For bug fixes that aren't urgent (hot) or are not related to the production code, use the flow described on `Feature or User Story branches`, but use a different branch name prefix: `fix/`.
+**NOTE**: For bug fixes that aren't urgent (hot) or are not related to the production code, use the flow described on `Feature or User Story branches`, but use a different branch name prefix: `bug/`.
