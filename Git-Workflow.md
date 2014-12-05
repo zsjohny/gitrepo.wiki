@@ -4,6 +4,21 @@ We're using the gitflow workflow, but please be sure to read and understand the 
 - https://www.atlassian.com/git/tutorials/comparing-workflows/
 - http://nvie.com/posts/a-successful-git-branching-model/
 
+# Naming conventions
+All our branches except **develop** and **master** should respect the following pattern:
+`{TYPE}/{TP_PROJECT_ID}/{TP_ID}-{NAME}`
+
+- TYPE: Branch type can be, but not limited to the following: feature, story, hotfix.
+- TP_PROJECT_ID: [TargetProcess](https://youlun.tpondemand.com) Project ID (abbreviation).
+- TP_ID: TargetProcess Issue (Card) ID.
+- NAME: A short and meaningful name describing branch's purpose.
+
+**Examples**:
+* feature/WEB/2990-basic-package-info
+* hotfix/API/3409-alternate-value-in-cruise-search
+* feature/ENG/712-web-models-refactoring
+* story/ENG/2683-field-description
+
 # Develop branch
 This is our default integration branch.
 Each push on this branch triggers a [staging](http://staging.ylly.io) deploy with [jenkins](http://ci.ylly.io/).
@@ -35,17 +50,4 @@ These are used when we want to create a quick patch or fix for the current produ
 6. Merge **develop** into **your** branch, resolving conflicts on **your** branch, if any.
 7. Merge **your** branch into **develop** manually.
 
-# Naming conventions
-All our branches except develop and master should respect the following pattern:
-`{TYPE}/{TP_PROJECT_ID}/{TP_ID}-{NAME}`
-
-- TYPE: Branch type can be, but not limited to the following: feature, story, hotfix.
-- TP_PROJECT_ID: [TargetProcess](https://youlun.tpondemand.com) Project ID (abbreviation).
-- TP_ID: TargetProcess Issue (Card) ID.
-- NAME: A short and meaningful name describing branch's purpose.
-
-**Examples**:
-* feature/WEB/2990-basic-package-info
-* hotfix/API/3409-alternate-value-in-cruise-search
-* feature/ENG/712-web-models-refactoring
-* story/ENG/2683-field-description
+NOTE: For bug fixes that aren't urgent (hot) or are not related to the production code, use the flow described on `Feature or User Story branches`, but use a different branch name prefix: `fix/`.
