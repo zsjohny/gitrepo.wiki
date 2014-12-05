@@ -8,7 +8,7 @@ We're using the gitflow workflow, but please be sure to read and understand the 
 All our branches except **develop** and **master** should respect the following pattern:
 `{TYPE}/{TP_PROJECT_ID}/{TP_ID}-{NAME}`
 
-- TYPE: Branch type can be, but not limited to the following: feature, story, hotfix.
+- TYPE: Branch type can be, but not limited to the following: feature, story, fix and hotfix.
 - TP_PROJECT_ID: [TargetProcess](https://youlun.tpondemand.com) Project ID (abbreviation).
 - TP_ID: TargetProcess Issue (Card) ID.
 - NAME: A short and meaningful name describing branch's purpose.
