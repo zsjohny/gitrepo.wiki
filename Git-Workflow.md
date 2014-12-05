@@ -6,7 +6,7 @@ We're using the gitflow workflow, but please be sure to read and understand the 
 
 # Develop branch
 This is our default integration branch.
-Each push on this branch triggers a [staging](staging.ylly.io) deploy with[jenkins](http://ci.ylly.io/).
+Each push on this branch triggers a [staging](http://staging.ylly.io) deploy with [jenkins](http://ci.ylly.io/).
 
 # Master branch
 Our _production ready_ state code by convention is kept in this master branch.
@@ -14,8 +14,8 @@ Each iteration, once a week, we release and merge develop into master, then depl
 
 # Feature or User Story branches
 These are commonly used for normal development purposes.
-## Naming conventions (TODO)
-## How to use?
+
+### How to use?
 1. Create a new branch from **develop**.
 2. Implement the Story, commit your work to **your** new branch.
 3. Push **your** branch to origin (remote).
@@ -25,9 +25,8 @@ These are commonly used for normal development purposes.
 
 # Hotfix branches
 These are used when we want to create a quick patch or fix for the current production code, that lives on **master** branch.
- 
-## Naming conventions (TODO)
-## How to use?
+
+### How to use?
 1. Create a new branch from **master**.
 2. Fix the bug and commit your work to **your** new branch.
 3. Push **your** branch to origin (remote).
@@ -35,3 +34,17 @@ These are used when we want to create a quick patch or fix for the current produ
 5. Merge **your** branch back into **master** from github, once it passes the code review.
 6. Merge **develop** into **your** branch, resolving conflicts on **your** branch, if any.
 7. Merge **your** branch into **develop** manually.
+
+# Naming conventions
+All our branches except develop and master should respect the following patter:
+`{TYPE}/{TP_PROJECT_ID}/{TP_ID}-{NAME}`
+- TYPE: Branch type can be, but not limited to the following: feature, story, hotfix.
+- TP_PROJECT_ID: [TargetProcess](https://youlun.tpondemand.com) Project ID (abbreviation).
+- TP_ID: TargetProcess Issue (Card) ID.
+- NAME: A short and meaningful name describing branch's purpose.
+
+**Examples**:
+feature/WEB/2990-basic-package-info
+hotfix/API/3409-alternate-value-in-cruise-search
+feature/ENG/712-web-models-refactoring
+story/ENG/2683-field-description
