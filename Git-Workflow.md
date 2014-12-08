@@ -47,7 +47,7 @@ These are used when we want to create a quick patch or fix for the current produ
 3. Push **your** branch to origin (remote).
 4. Create a pull request using github, with the intention of merging into **master**, so that other developers can review your code.
 5. Merge **your** branch back into **master** from github, once it passes the code review.
-6. Merge **develop** into **your** branch, resolving conflicts on **your** branch, if any. Then push *your* branch.
-7. Checkout *develop*, then merge **your** branch into **develop** manually and push *develop*.
+6. Merge **develop** into **your** branch, resolving conflicts on **your** branch, if any. Then push **your** branch.
+7. Checkout **develop**, then merge **your** branch into **develop** manually and push **develop**.
 
 **NOTE**: For bug fixes that aren't urgent (hot) or are not related to the production code, follow the steps described on `Feature or User Story branches`, but use a different branch name prefix: `bug/`.
