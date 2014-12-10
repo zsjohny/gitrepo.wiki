@@ -8,10 +8,11 @@
 
 * [[Engineering Process]]
 * [[Quality Assurance]]
-* [[Product Management]]
+* [[Git Workflow]]
 
 ## Product documentation
 
+* [[Product Management]]
 * [[Ongoing Product Structure (Nov 2014)]]
 
 ## Guidelines
