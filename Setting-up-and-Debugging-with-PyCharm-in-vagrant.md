@@ -32,7 +32,7 @@ PyCharm is a great tool and we'd like to leverage all of its power. In this docu
 
 ### Configuring Run Target
 
-* Run > Edit Configurations.
+* Run > Edit Configurations...
 * Add new Django Server config by clicking the *top left* plus icon.
 * Give it whatever name you’d like. Let's call it ‘Youlun Debug Server’.
 * Host: `0.0.0.0` - yes it's a wildcard IP.
@@ -75,4 +75,8 @@ Happy debugging!
 
 ### Create a Django test run target
 
-TBD
+We'd like to create our default configuration, so that when we add new Django test run targets we don't have to configure this over and over again, so for changing the default we need to follow these steps:
+
+* Run > Edit Configurations...
+* Select Defaults > Django tests from the left side and configure it similar to how we did for the debug server. 
+* 
