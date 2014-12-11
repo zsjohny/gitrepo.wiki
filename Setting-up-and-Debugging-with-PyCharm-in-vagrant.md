@@ -30,7 +30,7 @@ PyCharm is a great tool and we'd like to leverage all of its power. In this docu
 * Now the remote virtualenv is proper configured and you can see the versions of every package, similar to how `pip freeze` would show them.
 * PyCharm is now recognizing all the packages/libs used in the project.
 
-### Configuring Run Target
+### Configuring Django Server Run Target
 
 * Run > Edit Configurations...
 * Add new Django Server config by clicking the *top left* plus icon.
