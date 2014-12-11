@@ -34,7 +34,7 @@ PyCharm is a great tool and we'd like to leverage all of its power. In this docu
 
 * Run > Edit Configurations...
 * Add new Django Server config by clicking the *top left* plus icon.
-* Give it whatever name you’d like. Let's call it ‘Youlun Debug Server’.
+* Give it a meaningful name. Let's call it ‘Youlun Debug Server’.
 * Host: `0.0.0.0` - yes it's a wildcard IP.
 * Port: `8888`.
 * Environment Variables, click `...` button and in that table enter the following:
@@ -50,7 +50,7 @@ PyCharm is a great tool and we'd like to leverage all of its power. In this docu
 
 ## Run/Debug it
 
-* Go to Run > Run ..., then select `Youlun Debug Server` or whatever you named it. This will run the server without debugging capability. It can be accessed at http://yl.dev:8888 or by IP at `192.168.33.20:8888`.
+* Go to Run > Run ..., then select `Youlun Debug Server` or however you named it. This will run the server without debugging capability. It can be accessed at http://yl.dev:8888 or by IP at `192.168.33.20:8888`.
 * Similarly go to Run > Debug ..., and run a debugging session for your server. You can test that it works by adding a breakpoint for example inside `applications/web/context_processors.py:web` then refresh home page from http://yl.dev:8888
 
 If everything is well configured you should hit that breakpoint and be able to debug with PyCharm.
@@ -78,5 +78,69 @@ Happy debugging!
 We'd like to create our default configuration, so that when we add new Django test run targets we don't have to configure this over and over again, so for changing the default we need to follow these steps:
 
 * Run > Edit Configurations...
-* Select Defaults > Django tests from the left side and configure it similar to how we did for the debug server. 
-* 
+* Select Defaults > **Django tests** from the left side and configure it similar to how we did for the [Django server run target](https://github.com/360youlun/youlun/wiki/Setting-up-and-Debugging-with-PyCharm-in-vagrant#configuring-django-server-run-target). 
+* We'd like to add an additional *Environment Variable*. Open that table and add `REUSE_DB` : `1` in order to ensure the existing test database is reused every time.
+* Click OK, to set these configuration for default Django tests, but stay in *Run/Debug Configurations* window.
+
+Now let's create an actual Django test run target that can be run/debug within PyCharm
+
+* Add new Django test config by clicking the *top left* plus icon.
+* Give it a meaningful target name to reflect the test suite you want to run. For example let's use "B2C Login Tests"
+* Target: `ft/b2c/tests_login.py` - notice this is the path to the test python file, but down below there are a couple of other examples.
+* Click OK, to save the django test run target.
+
+NOTE: You'd like to have many Django test run targets for the relevant tests you are interested to debug.
+
+Running/Debugging it is similar to how we did with Django server. However you'll notice in the top right corner there is a dropdown shortcut with run targets. You should have the last created already selected.
+
+Go to `ft/b2c/tests_login.py:B2CTestLogin.test_login` and add a breakpoint, now click the *bug* shortcut icon near the run targets dropdown (top right corner).
+
+Other examples of targets that can be used:
+* `ft/b2c/tests_login.py:B2CTestLogin.test_login` - to run only the `test_login` method of `py:B2CTestLogin` test class.
+* `ft/generic/b2c/*` - to run a batch of tests.
+
+That's it you now have a well configured PyCharm - a great tool that visually helps you to debug our project.
+
+# Coming up
+
+* How to actually see the browser in action when tests are running, while still debugging in PyCharm?
+* Alternatives to how can we use --pdb CLI debugging.
+
+# Known issues
+
+Some tests are working properly inside vagrant directly, but when ran from PyCharm the through this:
+
+```
+Error
+Traceback (most recent call last):
+  File "/usr/lib/python2.7/unittest/case.py", line 331, in run
+    testMethod()
+  File "/home/vagrant/workspace/youlun/ft/generic/b2c/tests_generic.py", line 48, in test_destination_detail
+    reverse("destinations")
+  File "/home/vagrant/virtualenv/local/lib/python2.7/site-packages/selenium/webdriver/remote/webdriver.py", line 185, in get
+    self.execute(Command.GET, {'url': url})
+  File "/home/vagrant/virtualenv/local/lib/python2.7/site-packages/selenium/webdriver/remote/webdriver.py", line 171, in execute
+    response = self.command_executor.execute(driver_command, params)
+  File "/home/vagrant/virtualenv/local/lib/python2.7/site-packages/selenium/webdriver/remote/remote_connection.py", line 349, in execute
+    return self._request(command_info[0], url, body=data)
+  File "/home/vagrant/virtualenv/local/lib/python2.7/site-packages/selenium/webdriver/remote/remote_connection.py", line 379, in _request
+    self._conn.request(method, parsed_url.path, body, headers)
+  File "/usr/lib/python2.7/httplib.py", line 973, in request
+    self._send_request(method, url, body, headers)
+  File "/usr/lib/python2.7/httplib.py", line 1007, in _send_request
+    self.endheaders(body)
+  File "/usr/lib/python2.7/httplib.py", line 969, in endheaders
+    self._send_output(message_body)
+  File "/usr/lib/python2.7/httplib.py", line 829, in _send_output
+    self.send(msg)
+  File "/usr/lib/python2.7/httplib.py", line 791, in send
+    self.connect()
+  File "/usr/lib/python2.7/httplib.py", line 772, in connect
+    self.timeout, self.source_address)
+  File "/usr/lib/python2.7/socket.py", line 571, in create_connection
+    raise err
+error: [Errno 111] Connection refused
+-------------------- >> begin captured logging << --------------------
+pyvirtualdisplay.abstractdisplay: DEBUG: DISPLAY=:0
+--------------------- >> end captured logging << ---------------------
+```
