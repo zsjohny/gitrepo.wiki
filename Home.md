@@ -45,6 +45,10 @@
 * [[Localization]]
 * [[Functional Tests]]
 
+## Internal APIs
+
+* [[API-Error-codes]]
+
 ## External APIs
 
 ### General
