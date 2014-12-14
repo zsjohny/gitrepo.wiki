@@ -108,7 +108,7 @@ That's it you now have a well configured PyCharm - a great tool that visually he
 
 # Known issues
 
-Some tests are working properly inside vagrant directly, but when ran from PyCharm the through this:
+Some tests are working properly inside vagrant directly, but when ran from PyCharm we get this:
 
 ```
 Error
