@@ -34,7 +34,9 @@ Our custom exceptions:
 
 | Exception | HTTP Code | Description | Message                           |
 |-----------|-----------|-------------|-----------------------------------|
-LiveDataError | 200 | Something wrong with getting live prices | 无法获取实时数据。
+LiveDataError | 500 | Something wrong with getting live prices | 无法获取实时数据。
+VendorUnavailableError | 500 | Couldn't connect to the vendor API |
+VendorTimeoutError | 500 | Vendor API request timeout |
 AjaxRequiredError | 400 | View has restriction, request must be XHR | 请使用XHR请求。
 
 Additional info to read:
