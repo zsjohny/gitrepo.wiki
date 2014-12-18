@@ -86,7 +86,7 @@ Now let's create an actual Django test run target that can be run/debug within P
 
 * Add new Django test config by clicking the *top left* plus icon.
 * Give it a meaningful target name to reflect the test suite you want to run. For example let's use "B2C Login Tests"
-* Target: `ft/b2c/tests_login.py` - notice this is the path to the test python file, but down below there are a couple of other examples.
+* Target: `ft.b2c.tests_login` - notice this is the path to the test python file, but down below there are a couple of other examples.
 * Click OK, to save the django test run target.
 
 NOTE: You'd like to have many Django test run targets for the relevant tests you are interested to debug.
@@ -96,8 +96,7 @@ Running/Debugging it is similar to how we did with Django server. However you'll
 Go to `ft/b2c/tests_login.py:B2CTestLogin.test_login` and add a breakpoint, now click the *bug* shortcut icon near the run targets dropdown (top right corner).
 
 Other examples of targets that can be used:
-* `ft/b2c/tests_login.py:B2CTestLogin.test_login` - to run only the `test_login` method of `py:B2CTestLogin` test class.
-* `ft/generic/b2c/*` - to run a batch of tests.
+* `ft.b2c.tests_login:B2CTestLogin.test_login` - to run only the `test_login` method of `py:B2CTestLogin` test class.
 
 That's it you now have a well configured PyCharm - a great tool that visually helps you to debug our project.
 
