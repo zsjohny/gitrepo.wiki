@@ -19,6 +19,7 @@
 
 * [Visual Guideline](https://github.com/360youlun/ui/wiki/Visual-Guideline)
 * [[Security Guidelines]]
+* [[Mobile App Installation Guideline (For Internal User)]]
 
 ## Team practices
 
