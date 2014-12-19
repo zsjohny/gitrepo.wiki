@@ -14,6 +14,7 @@ PyCharm is a great tool and we'd like to leverage all of its power. In this docu
 ### Configuring Django Support
 * File > Settings/Preferences > Languages & Frameworks > Django.
 * Check *Enable Django Support*.
+* Django project root: Browse and select your `youlun` folder.
 * Settings: `cruise2/settings/common.py`
 * Manage script: `manage.py`
 * Click OK.
