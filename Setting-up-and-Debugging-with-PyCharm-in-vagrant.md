@@ -44,8 +44,8 @@ PyCharm is a great tool and we'd like to leverage all of its power. In this docu
 * Check `Include parent environment variables` checkbox from below, if not already checked.
 * Click OK, to set the env vars.
 * Python Interpreter should be already set. It's the one you already setup earlier as remote interpreter.
-* Working directory (Optional): Browse and choose the **youlun** folder.
-* Path mappings, click `...` button and on that table map your absolute path to your **youlun** folder with vagrant's workspace like this `[absoulte-path]/youlun` : `/home/vagrant/workspace/youlun`
+* Working directory: Browse and choose the **youlun** folder.
+* Path mappings, click `...` button and on that table map your absolute path to your **youlun** to vagrant path `/home/vagrant/workspace/youlun`. For the first column, just copy the path from previous step.
 * Click OK, to set the mapping.
 * Click OK, and you are now ready to run/debug it.
 
