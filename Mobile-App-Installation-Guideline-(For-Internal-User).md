@@ -21,7 +21,7 @@
        2. Send your Apple ID to chin@360youlun.com, or through Slack @chin.
 
        3. 之后您会收到一封邀请测试的邮件，使用苹果手机点击邮件里的确认链接（在安装了TestFlight之后）即可安装。
-       3. Few minutes later, you'll receive a invitation, use your iPhone click the link in it. And then you can install the app.
+       3. Few minutes later, you'll receive an invitation, use your iPhone click the link in it. And then you can install the app.
 ## 方法二
 ## Methods 2
        1. 使用苹果设备打开链接 http://www.pgyer.com/d0K4, 或者扫描二维码下载
