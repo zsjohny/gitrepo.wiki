@@ -14,7 +14,8 @@
 
 ## 苹果手机安装程序
 ## For iOS Device
-
+## 方法一
+## Methods 1
        1. 从AppStore搜索TestFlight并下载安装，TestFlight只支持IOS8以及以上的机型
        1. Download TestFlight through AppStore. Only support IOS8 or upper.
 
@@ -22,4 +23,12 @@
        2. Send your Apple ID to chin@360youlun.com, or through Slack @chin.
 
        3. 之后您会收到一封邀请测试的邮件，使用苹果手机点击邮件里的确认链接（在安装了TestFlight之后）即可安装。
-       3. Few minutes later, you'll recieve a invitation, use your iPhone click the link in it. And then you can install the app.
+       3. Few minutes later, you'll receive a invitation, use your iPhone click the link in it. And then you can install the app.
+## 方法二
+## Methods 2
+       1. 打开链接 http://www.pgyer.com/d0K4,或者扫描二维码下载
+       1. Open the link http://www.pgyer.com/d0K4, and scan the QR.
+![](http://www.pgyer.com/app/qrcode/efbc720425d50c831cce00075d14beb0)
+
+       2. 输入密码123456
+       2. Type the password 123456
