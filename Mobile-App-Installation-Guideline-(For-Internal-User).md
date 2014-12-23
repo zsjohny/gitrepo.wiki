@@ -26,8 +26,8 @@
        3. Few minutes later, you'll receive a invitation, use your iPhone click the link in it. And then you can install the app.
 ## 方法二
 ## Methods 2
-       1. 打开链接 http://www.pgyer.com/d0K4,或者扫描二维码下载
-       1. Open the link http://www.pgyer.com/d0K4, and scan the QR.
+       1. 打开链接 http://www.pgyer.com/d0K4, 或者扫描二维码下载
+       1. Open the link http://www.pgyer.com/d0K4, or scan the QR.
 ![](http://www.pgyer.com/app/qrcode/efbc720425d50c831cce00075d14beb0)
 
        2. 输入密码123456
