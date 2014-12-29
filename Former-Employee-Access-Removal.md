@@ -8,6 +8,7 @@
 * Google Drive
 * AtMail
 * Jenkins
+* InVision
 
 # Drop staging account(for developers)
 
