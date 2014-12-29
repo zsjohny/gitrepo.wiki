@@ -38,6 +38,7 @@ LiveDataError | 500 | Something wrong with getting live prices | 无法获取实
 VendorUnavailableError | 500 | Couldn't connect to the vendor API | 网络异常，请稍后重试。
 VendorTimeoutError | 500 | Vendor API request timeout | 请求超时，请稍后重试。
 AjaxRequiredError | 400 | View has restriction, request must be XHR | 请使用XHR请求。
+VendorHTTPError | 500 | Vendor server fails with HTTP Error 500 | 外部数据错误。
 
 Additional info to read:
 * http://www.django-rest-framework.org/api-guide/exceptions/
