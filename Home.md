@@ -14,6 +14,7 @@
 
 * [[Product Management]]
 * [[Ongoing Product Structure (Nov 2014)]]
+* [[All About PRICE]]
 
 ## Guidelines
 
