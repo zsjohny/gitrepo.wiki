@@ -26,8 +26,8 @@ Each push on this branch triggers a [staging](http://staging.ylly.io) deploy wit
 Our _production ready_ state code by convention is kept in this master branch.
 Each iteration, once a week, we release and merge develop into master, then deploy master to our production server. 
 
-# Feature branches
-These are commonly used for normal development purposes to create new features.
+# Feature and Bug branches
+These are commonly used for normal development purposes to create new features or to fix some bug(s) that aren't urgent to be deploy into production.
 
 ### How to use?
 1. Create a new branch from **develop**.
