@@ -1,9 +1,9 @@
-## Product Design
+### Product Design
 
 * [[Price Presenting]]
 * [[Price Structure]]
 
-## Technical Design
+### Technical Design
 
 * [[Live Pricing Tech Design]]
 * [[Prices business logic]]
