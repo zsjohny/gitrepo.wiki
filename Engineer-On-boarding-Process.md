@@ -4,6 +4,8 @@ Each new developer will be assigned a mentor who will help him to get familiar w
 
 ## First Day
 
+Must read: [[First day on-boarding process]]
+
 * HR activities
 * Setup the work laptop
 * Setup all accounts and services
