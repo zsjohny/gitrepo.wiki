@@ -8,14 +8,13 @@ Each new developer will be assigned a mentor who will help him to get familiar w
 * Setup the work laptop
 * Setup all accounts and services
 * Setup dev environment
-* Team lunch :spaghetti: 
+* On-boarding kick-off meeting with the "mentor"
 
 ## First Week
 
 * Read all team and project documentation
 * Participate in daily scrum meetings
-* Deliver the first story/bug to production (with the help of the mentor)
-* Team social activity at the end of the week (lunch/dinner/drinks/board game/etc)
+* Deliver the first story/bug to production (with the help of the "mentor")
 
 ## First month
 
@@ -25,4 +24,14 @@ Each new developer will be assigned a mentor who will help him to get familiar w
 
 # First day on-boarding process
 
-TBD...
+1. Setup computer, accounts
+2. Setup dev environment
+3. Read project and technical documentation
+
+## To Read
+
+* [Vagrant Development Environment Guide](https://github.com/360youlun/devops/blob/master/docs/source/vagrant.rst)
+* [Engineering Team Overview and Structure](https://github.com/360youlun/youlun/wiki/pdf/Engineering-Team-Overview-and-Structure.pdf)
+* [Engineering Process](https://docs.google.com/a/ylly.com/document/d/1Uu8wHI8oGZ6S9CkaXP8EjFYE30cZoVsb88sBNmPFTFM/edit)
+* [Git Workflow](https://github.com/360youlun/youlun/wiki/Git-Workflow)
+* [Project Wiki](https://github.com/360youlun/youlun/wiki)
