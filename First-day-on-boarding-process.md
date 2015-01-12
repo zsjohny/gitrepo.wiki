@@ -1,7 +1,13 @@
+# On-boarding process
+
 1. Setup computer, accounts
 2. Setup dev environment
 3. Read project and technical documentation
 4. Meet the "mentor"
+
+# After On-boarding
+
+* Add your SSH key to [devops repository](https://github.com/360youlun/devops/tree/master/bastion/users/devs) for [Bastion security](https://github.com/360youlun/devops/blob/master/bastion/README.md) access.
 
 ## To Read
 
