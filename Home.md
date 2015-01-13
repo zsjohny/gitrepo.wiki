@@ -15,6 +15,7 @@
 * [[Product Management]]
 * [[Ongoing Product Structure (Nov 2014)]]
 * [[All About PRICE]]
+* [[SignUP and SignIN Flow]]
 
 ## Guidelines
 
@@ -36,7 +37,6 @@
 * [[Live Pricing Tech Design]]
 * [[Prices business logic]]
 * [[Service Layer and Back end Code Architecture]]
-* [[SignUP and SignIN Flow]]
 
 ### Front-end
 
