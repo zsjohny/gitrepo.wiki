@@ -47,6 +47,7 @@
 * [[JS Code Structure]]
 * [[Localization]]
 * [[Functional Tests]]
+* [[Event tracking system]]
 
 ## Internal APIs
 
