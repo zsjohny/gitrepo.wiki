@@ -17,7 +17,7 @@ Every one must listen to the [Episode 66 – Standups](http://www.thisagilelife.
 
 * China:        	UTC+8   	3:00 - 3:15 pm
 * Kazakhstan:   	UTC+6	        1:00 - 1:15 pm
-* India         	UTC+4:30	11:30 - 11:45 am
+* India         	UTC+5:30	12:30 - 12:45 pm
 * Ukraine/Romania	UTC+2    	9:00 - 9:15 am
 
 ## Team B
@@ -39,5 +39,5 @@ Every Tuesday we'll have a 1 hour private Retrospective meeting to review:
 
 * China         	UTC+8   	3:00 - 4:00 pm
 * Kazakhstan    	UTC+6   	1:00 - 2:00 pm
-* India         	UTC+4:30	11:30 am - 12:30 pm
+* India         	UTC+5:30	12:30 - 1:30 pm
 * Ukraine/Romania 	UTC+2   	9:00 - 10:00 am
