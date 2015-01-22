@@ -32,9 +32,46 @@
 
 # Adding Events
 
+* In theory, tracing events can happen on elements which users may trigger event on, like "click", "mouseenter", "hover", "keypress" or any recognizable events, event custom events that can be captured.
+
 * To simplify the procedure of adding tracing events, we wrote a wrapper in `analytics-event-tracking.js` under `youlun/cruise2/assets/js`, once the document is ready, it'll automatically seek for elements with
 an attribute named `data-ga-category`, and attach tracing event for it.
 
-    * 
+    * Attach attribute `data-ga-event` to an DOM element to clarify which DOM event will be involved once a tracing event happened, this is an optional attribute, the default value "click" will be used as the DOM event if not defined.
+        
+        * If `data-ga-event` got a value of `gaauto`, the wrapper will simply regard it as an tracing event that will be automatically triggered withour any user interactions involved. This often happens when the successfully loading of a page needs to be traced as an event.
 
-# Checking Reports 
+    * Attach attribute `data-ga-category` to a DOM element to represents for **Category** mentioned above, this is a required attribute.
+
+    * Attach attribute `data-ga-action` to a DOM element to represents for **Action** mentioned above, this is a required attribute.
+
+    * Attach attribute `data-ga-label` to a DOM element to represents for **Label** mentioned above, this is an optional attribute, but better have it.
+
+    * Attach attribute `data-ga-value` to a DOM element to represents for **Value** mentioned above, this is an optional attribute.
+
+    * Special configuration for Baidu
+
+        * Baidu requires the DOM element to have an id defined, for some special elements they might already have ids, but for those ones not have ids, you'll need to add ids for them, to avoid from having a lot of meaningless ids, better follow some regular patterns(it's an optional suggestion). for example:
+
+            `baidu_tracing_LPCPN1` represents for category 'LandingPage' plus action 'Click' plus label 'PageNav1', only use fullname when there are conflicts.
+
+        * Besides adding ids, you also need to go to Baidu Analytics control panel(account already included in passpack), and go to "网站中心(website center)" -> "事件转化目标(target events)" -> "新增事件转化目标(add target events)", from there you can add new target events from the ids aforementioned.
+
+            ![](https://github.com/360youlun/youlun/wiki/assets/adding_tracing_events_in_baidu_analytics/1.png)
+            ![](https://github.com/360youlun/youlun/wiki/assets/adding_tracing_events_in_baidu_analytics/2.png)
+
+    * Finally, for events triggered by user you'll get something like this:
+
+            <input type="Submit" name="submit"
+                id="baidu_tracing_LPCSubmit" 
+                data-ga-category="LandingPage" 
+                data-ga-action="Click" 
+                data-ga-label="PageNav2" />
+
+    * But for events that will be automatically triggered, it will become something like this(the element you want to attach tracing event to doesn't matter here, just make sure it's on one DOM element):
+
+            {% block body_attrs %}data-ga-event="gaauto" data-ga-category="SignUpPage" data-ga-action="Register" data-ga-label="Success"{% endblock %}
+
+# Checking Reports
+
+* Go to control panels of both Analytics tool providers to check reports, for Google, check the "Event" channel, for Baidu, check "事件跟踪(event tracing)" channel.
