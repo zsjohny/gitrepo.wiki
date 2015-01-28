@@ -59,3 +59,23 @@
             * Services are declared in "services.js", take `youlun/cruise2/assets/js/angular/cruiseDetailApp/services.js` as an example.
 
             * We use angular service feature to produce common reusable parts, like helper functions or RESTful API consumers(i.e. Model layer).
+
+## Backend Restful API mock
+
+   * The backend restful mocking is implemented by decorating the Angular built in $resource service. That means that this mocking implementation will only works for restful API invocation via $resource created objects. The implementation of the $resource service decorating resides in the script file               'cruise2/assets/js/angular/middlewares/appResoureoverride.js'. To enable mock up in your Angular app, include this script after your Angular module declaration. And the script reference should be placed inside of a Django template block '{% if REST_API_MOCK %} {% endif %}', which make the mocking be enabled only when the page that contains the script reference accessed with a query parameter 'api_mock' set to positive values, such as 'api_mock=1'.
+
+   * The mocking implementation needs to be told which backend api to mock and how. This is achieved by registering a specific Angular constant object. The name of the constant is formed by prefix the name of the backend api with '__backend_api_mock__'.  The constant object is an plain javascript object which contains the following attributes:
+
+    - url: The pattern name of the backend rest api. The pattern name is the key of a mapping that match a user friendly name to a backend url.
+
+    - overrides: The overrides property's value is a array of object that contains a couple of attributes 'method' and 'result'. The method property is the resource action method to override. The result property is value to be returned from the override method.
+
+   * The convention is to place the mocking definition for each backend in an separate script file. The script is named after the pattern name. And these mocking definition script files go into the folder 'cruise2/assets/js/angular/mocks'. There is a sample mock definition script under this folder named 'ship-by-cruise-line-list.js' for your reference.  
+ 
+   * Generally, the actions to take to create a backend api mock are:
+
+       - Define the backend definition.
+       
+       - Reference the backend definition and mock implementation scripts into your Angular App, in an Django conditional block.
+       
+       - Visit the page which contains the the mock references with query string parameter 'mock_api=1' to see it in action.  
