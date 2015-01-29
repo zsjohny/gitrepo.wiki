@@ -30,10 +30,18 @@ Every one must listen to the [Episode 66 – Standups](http://www.thisagilelife.
 
 # Weekly Retrospective Meeting
 
-Every Tuesday we'll have a 1 hour private Retrospective meeting to review:
+Every Tuesday we'll spend one hour discussing relevant topics we add during the iteration in our [Trello Board](https://trello.com/b/wmNTKWpb/retrospective-team-a).
 
-* What went well in the past iteration
-* What needs to be improved
+The idea is to spend quality time and get the most value out of this meeting, therefore each team member is encouraged to bring discussion topics as well as suggestion for improvement.
+
+## Meeting's flow process
+
+* Everyone is available and with at least 10 minutes before starting the meeting.
+* Before meeting we review the retrospective backlog from our [Trello Board](https://trello.com/b/wmNTKWpb/retrospective-team-a). This means we really take the time to vote, add new topics or add description/comments to existing ones.
+* The scrum master prioritises the topics, based on team member's votes.    
+* We are starting the meeting by choosing the most voted topic.
+* Each topic is timeboxed. However after the 5min timer expires, if everyone agrees we need further discussion, we restart the timer one more time.
+* At the end of the meeting we should save 10 min for a brief overview of the past iteration(s) (recently completed features, features in progress, planed features, velocity graphs and user story vs bugs graphs) 
 
 ## Schedule
 
