@@ -36,7 +36,7 @@ The idea is to spend quality time and get the most value out of this meeting, th
 
 ## Meeting's flow process
 
-* Everyone is available and with at least 10 minutes before starting the meeting.
+* Everyone is available with at least 10 minutes before starting the meeting.
 * Before meeting we review the retrospective backlog from our [Trello Board](https://trello.com/b/wmNTKWpb/retrospective-team-a). This means we really take the time to vote, add new topics or add description/comments to existing ones.
 * The scrum master prioritises the topics, based on team member's votes.    
 * We are starting the meeting by choosing the most voted topic.
