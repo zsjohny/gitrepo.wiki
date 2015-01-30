@@ -6,10 +6,30 @@ https://youlun.tpondemand.com/entity/2322
 
 ## Booking Price Breakdown
 
-view url: `TBD`
+To get `price breakdown` we need to pass to API `grade_key` from grade step and `room_key` from second step.
+
+view url: `api/v1/cruises/<cruise_pk>/sailings/<sailing_pk>/grades/live/<grade_key>/price/<cabin_key>/`
 
 ```json
-{"TBD": "...'}
+{
+  "amount": 8005.799999999999,
+  "grade_code": "OB",
+  "cabin_number": "V25",
+  "breakdown": [
+    {
+      "total_cost": 6948,
+      "quantity": "2",
+      "category": "fare",
+      "descritpion": null
+    },
+    {
+      "total_cost": 1057.8000000000002,
+      "quantity": "2",
+      "category": "tax",
+      "descritpion": null
+    }
+  ]
+}
 ```
 
 ## Cruise sailings [#2324](https://youlun.tpondemand.com/entity/2324)
