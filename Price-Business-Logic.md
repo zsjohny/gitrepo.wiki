@@ -68,11 +68,6 @@ Initial data:
 
 Our price business logic is unified and available in `common/pricer.py:Pricer`.
 
-This class is responsible for computing all the price types above described and make them available in various formats. When instantiated it requires vendor discount, as well as affiliate discount and margin.
-
-* `get_vendor_price` - For a given raw price it computes vendor price.
-* `get_affiliate_price` - For a given raw price it computes affiliate price.
-* `get_customer_price` - For a given raw price it computes customer price per person.
 
 # Price status options
 * **"available"** - The price `value` is available and `value_formatted` is displayed to the end-user. (i.e. the price amount with currency).
