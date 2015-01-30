@@ -1,8 +1,8 @@
-# Triptelligent Partner Admin
+# VS Partner Admin
 
 https://excursions.shorefox.com/admin
 
-# Triptelligent (ShoreFox) API
+# VS API
 
 https://api.shorefox.com/doc/public/index.html
 
