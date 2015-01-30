@@ -3,7 +3,7 @@
 These are the prices we're handling in our business logic:
 
 * **Supplier price** - Supplier price(Sprice) is the price from the Supplier(Cruise Line) Direct, and it will be in the Currency returned from the Supplier as well.
-* **Exchange Rate** - Prices showing on WEB are all in RMB and applied the Exchange Rate Setting in Django Admin.
+* **Exchange Rate** - Prices showing on WEB are all in RMB after applying the Exchange Rate Setting in Django Admin Constance  › Config.
 * **Tooltip** - Prices showing on WEB tooltip are all in USD and per cabin based on double-occupancy
 
 
@@ -21,7 +21,7 @@ These are the prices we're handling in our business logic:
 # Example
 
 Initial data:
-* **Raw Price** from Traveltek: $900
+* **Supplier Price** from Traveltek: $900
 * Cruise Line's Discount for 360youlun: 10%
 * Affiliate's Margin for Customers: 10%
 * Affiliate's Discount from 360youlun: 5%
