@@ -14,6 +14,8 @@ Supplier Price = Gross Price + NCF
 * **Exchange Rate** - Prices showing on WEB are all in RMB after applying the Exchange Rate Setting in Django Admin Constance  › Config.
 * **Tooltip** - Prices showing on WEB tooltip are all in USD and per cabin based on double-occupancy
 
+# Price Representing
+
 Price Presenting:
 Cruise Search Page:  
 Cruise Detail Page:  
@@ -26,9 +28,7 @@ Booking Successful Page:
 * **Sprice(number of passengers)*Exchange Rate/2**
 
 
-# Important notes
-
-* All prices should be rounded to the most appropriate integer.
+* All Prices Presenting（Except the OPs calculating in BS）should be rounded to the most appropriate integer.
 
 > If the actual price is 3248.6666 expected results showing up on website is 3249.
 
@@ -39,31 +39,29 @@ Booking Successful Page:
 # Example
 
 Initial data:
-* **Supplier Price** from VT for a cabin: $900
-* Price showing on Cruise Detail Page: $900*6
-* Affiliate's Margin for Customers: 10%
-* Affiliate's Discount from 360youlun: 5%
+* **Supplier Price** from VT for Per cabin: $900
+* Price showing on Cruise Detail Page Per Person: $900*6/2 = ￥2700
 
-**Vendor Price** - Price from Cruise Line before applying its discount:
-```python
->>> raw_price = 900
->>> vendor_discount = 0.10
->>> raw_price / (1 - vendor_discount)
-1000
-```
 
-**Affiliate Price** - This is the price that affiliate pays to 360youlun:
+**Affiliate Price** - This is the price that shows to YLLY:
 ```python
->>> affiliate_discount = 0.05
->>> raw_price / (1 - vendor_discount) * (1 - affiliate_discount)
-950
+>>> Ticket Price: 
+>>> NCF:
+>>> Taxes:
+>>> Port Fee:
+>>> Commission:
+>>> Shore Excursion:
+>>> Visa Fee:
+>>> Total Price:
+>>> Profit:
 ```
 
 **Customer Price** - Final price for Customer:
 ```python
->>> affiliate_margin = 0.10
->>> raw_price / (1 - vendor_discount) * (1 - affiliate_discount) * (1 + affiliate_margin)
-1045
+>>> Ticket Price: 
+>>> Taxes:
+>>> Port Fee:
+>>> Total Price:
 ```
 
 # Pricer
