@@ -4,7 +4,7 @@ https://youlun.tpondemand.com/entity/2322
 
 # Resftul API Endpoints
 
-## Booking Price Breakdown
+## Live Booking Price Breakdown
 
 To get `price breakdown` we need to pass to API `grade_key` from grade step and `room_key` from second step.
 
@@ -31,6 +31,10 @@ view url: `api/v1/cruises/<cruise_pk>/sailings/<sailing_pk>/grades/live/<grade_k
   ]
 }
 ```
+### Price breakdown for existing booking
+For existing booking price breakdown available by url:
+`get /api/v1/booking/{booking_id}/`
+
 
 ## Cruise sailings [#2324](https://youlun.tpondemand.com/entity/2324)
 
