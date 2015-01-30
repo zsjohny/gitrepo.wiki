@@ -45,4 +45,4 @@
 
 # Backward Compatibility
 
-* Our site support IE8+, firefox and webkit based browsers like chrome and safari.
+* Our site support IE9+, firefox and webkit based browsers like chrome and safari.
