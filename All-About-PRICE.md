@@ -6,4 +6,4 @@
 ### Technical Design
 
 * [[Live Pricing Tech Design]]
-* [[Prices business logic]]
+* [[Price Business Logic]]
