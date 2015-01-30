@@ -33,6 +33,7 @@ view url: `api/v1/cruises/<cruise_pk>/sailings/<sailing_pk>/grades/live/<grade_k
 ```
 ### Price breakdown for existing booking
 For existing booking price breakdown available by url:
+
 `get /api/v1/booking/{booking_id}/`
 
 
