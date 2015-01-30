@@ -13,7 +13,7 @@ These are the prices we're handling in our business logic:
 Supplier Price = Gross Price + NCF
 
 * **Exchange Rate** - Prices showing on WEB are all in RMB after applying the Exchange Rate Setting in Django Admin Constance  › Config.
-* **Tooltip** - Prices showing on WEB tooltip are all in USD and per cabin based on double-occupancy
+* **Tooltip** - Supplier Prices showing on WEB tooltip are all in USD and per cabin based on double-occupancy
 
 # Price Representing
 
