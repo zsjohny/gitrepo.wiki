@@ -12,21 +12,23 @@ view url: `api/v1/cruises/<cruise_pk>/sailings/<sailing_pk>/grades/live/<grade_k
 
 ```json
 {
-  "amount": 8005.799999999999,
-  "grade_code": "OB",
-  "cabin_number": "V25",
+  "amount": 5005.799999999999,
+  "booking_price": "834.30",
+  "grade_code": "4I",
+  "cabin_number": "V32",
+  "breakdown_hash": "ef836fbafb5f2973c671a198600ae425",
   "breakdown": [
     {
-      "total_cost": 6948,
+      "total_cost": 3948,
       "quantity": "2",
       "category": "fare",
-      "descritpion": null
+      "description": "Cruise Fare"
     },
     {
       "total_cost": 1057.8000000000002,
       "quantity": "2",
       "category": "tax",
-      "descritpion": null
+      "description": "Taxes & Fees"
     }
   ]
 }
