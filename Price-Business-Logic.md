@@ -6,7 +6,8 @@ These are the prices we're handling in our business logic:
 * **Non-Commissionable Fare** - Non-Commissionable Fare (NCF) is part of the Supplier Price, and it is not Commissionable. 
 * **Gross Price** - Gross Price is another part of the Supplier Price, and it is Commissionable. 
 * **Taxes** - The tax value will be added onto the cruise ticket.
-
+* **System Commission** - The Default Commission YLLY get from Each Cruise Line.
+* **Agency Commission** - The Default Commission YLLY give to Each Affiliate.
 
 
 Supplier Price = Gross Price + NCF
