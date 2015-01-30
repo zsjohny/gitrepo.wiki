@@ -5,6 +5,9 @@ These are the prices we're handling in our business logic:
 * **Supplier Price** - Supplier price(Sprice) is the price from the Supplier(Cruise Line) Direct, and it will be in the Currency returned from the Supplier as well.
 * **Non-Commissionable Fare** - Non-Commissionable Fare (NCF) is part of the Supplier Price, and it is not Commissionable. 
 * **Gross Price** - Gross Price is another part of the Supplier Price, and it is Commissionable. 
+* **Taxes** - The tax value will be added onto the cruise ticket.
+
+
 
 Supplier Price = Gross Price + NCF
 
@@ -15,10 +18,12 @@ Price Presenting:
 Cruise Search Page:  
 Cruise Detail Page:  
 Cabin Grade Page:
-Sprice(double-occupancy)*Exchange Rate/2
+* **Sprice(double-occupancy)*Exchange Rate/2**
 
 Passenger Page:
-Sprice(number of passengers)*Exchange Rate/2
+Confirmation Page:
+Booking Successful Page:
+* **Sprice(number of passengers)*Exchange Rate/2**
 
 
 # Important notes
