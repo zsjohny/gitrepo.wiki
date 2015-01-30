@@ -2,10 +2,23 @@
 
 These are the prices we're handling in our business logic:
 
-* **Supplier price** - Supplier price(Sprice) is the price from the Supplier(Cruise Line) Direct, and it will be in the Currency returned from the Supplier as well.
+* **Supplier Price** - Supplier price(Sprice) is the price from the Supplier(Cruise Line) Direct, and it will be in the Currency returned from the Supplier as well.
+* **Non-Commissionable Fare** - Non-Commissionable Fare (NCF) is part of the Supplier Price, and it is not Commissionable. 
+* **Gross Price** - Gross Price is another part of the Supplier Price, and it is Commissionable. 
+
+Supplier Price = Gross Price + NCF
+
 * **Exchange Rate** - Prices showing on WEB are all in RMB after applying the Exchange Rate Setting in Django Admin Constance  › Config.
 * **Tooltip** - Prices showing on WEB tooltip are all in USD and per cabin based on double-occupancy
 
+Price Presenting:
+Cruise Search Page:  
+Cruise Detail Page:  
+Cabin Grade Page:
+Sprice(double-occupancy)*Exchange Rate/2
+
+Passenger Page:
+Sprice(number of passengers)*Exchange Rate/2
 
 
 # Important notes
@@ -21,8 +34,8 @@ These are the prices we're handling in our business logic:
 # Example
 
 Initial data:
-* **Supplier Price** from Traveltek: $900
-* Cruise Line's Discount for 360youlun: 10%
+* **Supplier Price** from VT for a cabin: $900
+* Price showing on Cruise Detail Page: $900*6
 * Affiliate's Margin for Customers: 10%
 * Affiliate's Discount from 360youlun: 5%
 
