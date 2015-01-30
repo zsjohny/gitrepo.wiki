@@ -1,9 +1,9 @@
-## Traveltek Portals
-Traveltek documentation site: http://fusionapi.traveltek.net/
+## VT Portals
+VT documentation site: http://fusionapi.traveltek.net/
 
-Traveltek support site: https://support.traveltek.net/index.pl
+VT support site: https://support.traveltek.net/index.pl
 
-## Traveltek API
+## VT API
 Basic search XML (http://fusionapi.traveltek.net/?viewpage=testharness&version=0.9):
 
 ```xml
