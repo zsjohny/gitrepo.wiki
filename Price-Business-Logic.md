@@ -40,7 +40,8 @@ Booking Successful Page:
 # Example
 
 Initial data:
-* **Supplier Price** from VT for Per cabin: $900
+* **Supplier Price** from VT for Per cabin based on double-occupency: $900
+* Exchange Rate: 6
 * Price showing on Cruise Detail Page Per Person: $900*6/2 = ￥2700
 
 
