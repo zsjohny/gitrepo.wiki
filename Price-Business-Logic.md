@@ -43,7 +43,7 @@ Initial data:
 * Price showing on Cruise Detail Page Per Person: $900*6/2 = ￥2700
 
 
-**Affiliate Price** - This is the price that shows to YLLY:
+**Affiliate Price** - This is the price that shows to Affiliates:
 ```python
 >>> Ticket Price: 
 >>> NCF:
