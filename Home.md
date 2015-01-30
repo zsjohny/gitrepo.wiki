@@ -57,8 +57,8 @@
 
 ### General
 
-* [[Traveltek]]
-* [[Triptelligent]]
+* [[Vendor: VT]]
+* [[Vendor: VS]]
 
 ### Per Cruise Line
 
