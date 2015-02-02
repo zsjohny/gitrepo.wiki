@@ -1,6 +1,6 @@
 # Introduction
 
-## These are the prices we're handling in our business logic:
+#### These are the prices we're handling in our business logic:
 
 * **Supplier Price** - Supplier price(Sprice) is the cruise ticket price from the Supplier(Cruise Line) Direct, and it will be in the Currency returned from the Supplier as well.
 * **Non-Commissionable Fare** - Non-Commissionable Fare (NCF) is part of the Supplier Price, and it is not Commissionable. 
