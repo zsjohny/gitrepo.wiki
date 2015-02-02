@@ -1,6 +1,6 @@
 # Introduction
 
-These are the prices we're handling in our business logic:
+## These are the prices we're handling in our business logic:
 
 * **Supplier Price** - Supplier price(Sprice) is the cruise ticket price from the Supplier(Cruise Line) Direct, and it will be in the Currency returned from the Supplier as well.
 * **Non-Commissionable Fare** - Non-Commissionable Fare (NCF) is part of the Supplier Price, and it is not Commissionable. 
@@ -14,8 +14,8 @@ Commissions are calculated upon Gross Price, since it is the Commissionable part
 * **Agency Commission Setting** - The Default Commission YLLY give to Each Affiliate.
 
 Commission Settings can be 
-Percentage:   e.g 15%
-Fixed Value:  e.g 100RMB
+* Percentage:   e.g 15%
+* Fixed Value:  e.g 100RMB
 
 ```python
 Commission = Gross Price*Percentage%+Fixed Value
