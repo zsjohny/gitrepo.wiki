@@ -7,8 +7,8 @@ https://youlun.tpondemand.com/entity/2322
 ## Live Booking Price Breakdown [#4135](https://youlun.tpondemand.com/entity/4135)
 
 To get `price breakdown` we need to pass to API `grade_key` from grade step and `room_key` from room step.
-
-view url: `api/v1/cruises/<cruise_pk>/sailings/<sailing_pk>/grades/<grade_key>/price/<cabin_key>/`
+To get `live` breakdown set `cabin_key` argument. If there is no `cabin_key` breakdown will be not live even if live Cruise Line and live grade is choosen
+view url: `api/v1/cruises/<cruise_pk>/sailings/<sailing_pk>/grades/<grade_key>/price?cabin_key=<cabin_key>`
 
 ```json
 {
