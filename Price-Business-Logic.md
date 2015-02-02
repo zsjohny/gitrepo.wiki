@@ -9,13 +9,14 @@
 Supplier Price = Gross Price + NCF
 ```
 Commissions are calculated upon Gross Price, since it is the Commissionable part of each cruise ticket.
-
-* **System Commission Setting** - The Default Commission YLLY get from Each Cruise Line based on agreements. 
-* **Agency Commission Setting** - The Default Commission YLLY give to Each Affiliate.
-
 Commission Settings can be 
 * Percentage:   e.g 15%
 * Fixed Value:  e.g 100RMB
+
+* **System Commission Setting** - The Commission YLLY get from Each Cruise Line based on agreements. 
+* **Agency Commission Setting** - The Commission YLLY give to Each Affiliate.
+** There is a Default Setting
+** Cruise Line Setting overwrites the Default one
 
 ```python
 Commission = Gross Price*Percentage%+Fixed Value
