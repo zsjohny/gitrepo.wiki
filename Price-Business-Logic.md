@@ -5,12 +5,15 @@ These are the prices we're handling in our business logic:
 * **Supplier Price** - Supplier price(Sprice) is the price from the Supplier(Cruise Line) Direct, and it will be in the Currency returned from the Supplier as well.
 * **Non-Commissionable Fare** - Non-Commissionable Fare (NCF) is part of the Supplier Price, and it is not Commissionable. 
 * **Gross Price** - Gross Price is another part of the Supplier Price, and it is Commissionable. 
+```python
+Supplier Price = Gross Price + NCF
+```
 * **Taxes** - The tax value will be added onto the cruise ticket.
 * **System Commission** - The Default Commission YLLY get from Each Cruise Line.
 * **Agency Commission** - The Default Commission YLLY give to Each Affiliate.
 
 
-Supplier Price = Gross Price + NCF
+
 
 * **Exchange Rate** - Prices showing on WEB are all in RMB after applying the Exchange Rate Setting in Django Admin Constance  › Config.
 * **Tooltip** - Supplier Prices showing on WEB tooltip are all in USD and per cabin based on double-occupancy
