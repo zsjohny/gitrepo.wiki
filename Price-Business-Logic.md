@@ -19,8 +19,8 @@ Commission Settings can be
 
 * **System Commission Setting** - The Commission YLLY get from Each Cruise Line based on agreements. 
 * **Agency Commission Setting** - The Commission YLLY give to Each Affiliate.
-** There is a Default Setting
-** Cruise Line Setting overwrites the Default one
+> There is a Default Setting
+> Cruise Line Setting overwrites the Default one
 
 ```python
 Commission = Gross Price*Percentage%+Fixed Value
@@ -71,7 +71,7 @@ Initial data:
 
 **Affiliate Price** - This is the price that shows to Affiliates:
 ```python
->>> Ticket Price: 
+>>> Sulliper Price: 
 >>> NCF:
 >>> Taxes:
 >>> Port Fee:
@@ -84,7 +84,7 @@ Initial data:
 
 **Customer Price** - Final price for Customer:
 ```python
->>> Ticket Price: 
+>>> Supplier Price: 
 >>> Taxes:
 >>> Port Fee:
 >>> Total Price:
