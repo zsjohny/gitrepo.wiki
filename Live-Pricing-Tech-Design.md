@@ -15,27 +15,27 @@ view url: `api/v1/cruises/<cruise_pk>/sailings/<sailing_pk>/grades/<grade_key>/p
 
 ```json
 {
-    "amount": 7992.96, 
-    "amount_formated": "\u00a57993", 
-    "grade_code": null, 
-    "cabin_number": "0030", 
-    "breakdown_hash": "6a97819c0082b3776eb9b0c9367172db", 
-    "breakdown": [
-        {
-            "total_cost": 6948.0, 
-            "quantity": "2", 
-            "category": "fare", 
-            "description": "Cruise Fare", 
-            "total_cost_formated": "\u00a56948"
-        }, 
-        {
-            "total_cost": 1044.96, 
-            "quantity": "2", 
-            "category": "tax", 
-            "description": "Taxes & Fees", 
-            "total_cost_formated": "\u00a51045"
-        }
-    ]
+  "amount": 5232.96,
+  "amount_formated": "¥5233",
+  "grade_code": "OD",
+  "cabin_number": "6020",
+  "breakdown_hash": "f9574c1422f1a2b1deb85e34d6972665",
+  "breakdown": [
+    {
+      "total_cost": 4188,
+      "quantity": "2",
+      "category": "fare",
+      "description": "Cruise Fare",
+      "total_cost_formated": "¥4188"
+    },
+    {
+      "total_cost": 1044.96,
+      "quantity": "2",
+      "category": "tax",
+      "description": "Taxes & Fees",
+      "total_cost_formated": "¥1045"
+    }
+  ]
 }
 ```
 ### Price breakdown for existing booking
