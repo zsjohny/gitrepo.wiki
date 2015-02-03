@@ -15,25 +15,27 @@ view url: `api/v1/cruises/<cruise_pk>/sailings/<sailing_pk>/grades/<grade_key>/p
 
 ```json
 {
-  "amount": 5005.799999999999,
-  "booking_price": "834.30",
-  "grade_code": "4I",
-  "cabin_number": "V32",
-  "breakdown_hash": "ef836fbafb5f2973c671a198600ae425",
-  "breakdown": [
-    {
-      "total_cost": 3948,
-      "quantity": "2",
-      "category": "fare",
-      "description": "Cruise Fare"
-    },
-    {
-      "total_cost": 1057.8000000000002,
-      "quantity": "2",
-      "category": "tax",
-      "description": "Taxes & Fees"
-    }
-  ]
+    "amount": 7992.96, 
+    "amount_formated": "\u00a57993", 
+    "grade_code": null, 
+    "cabin_number": "0030", 
+    "breakdown_hash": "6a97819c0082b3776eb9b0c9367172db", 
+    "breakdown": [
+        {
+            "total_cost": 6948.0, 
+            "quantity": "2", 
+            "category": "fare", 
+            "description": "Cruise Fare", 
+            "total_cost_formated": "\u00a56948"
+        }, 
+        {
+            "total_cost": 1044.96, 
+            "quantity": "2", 
+            "category": "tax", 
+            "description": "Taxes & Fees", 
+            "total_cost_formated": "\u00a51045"
+        }
+    ]
 }
 ```
 ### Price breakdown for existing booking
