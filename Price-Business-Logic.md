@@ -3,12 +3,11 @@
 #### These are the prices we're handling in our business logic:
 ##### 1. Cruise Ticket
 
-* **Supplier Price** - Supplier price(Sprice) is the cruise ticket price from the Supplier(Cruise Line) Direct, and it will be in the Currency returned from the Supplier as well.
+* **Supplier Price** - Supplier price(Sprice) is the total price from the Supplier(Cruise Line) Direct, it will contain everything that it can contain from the supplier at each stage, and it will be in the Currency returned from the Supplier as well. But the supplier may not provide part of the taxes, then sprice will not contain taxes.
+
 * **Non-Commissionable Fare** - Non-Commissionable Fare (NCF) is part of the Supplier Price, and it is not Commissionable. 
 * **Gross Price** - Gross Price is another part of the Supplier Price, and it is Commissionable. 
-```python
-Supplier Price = Gross Price + NCF
-```
+
 
 ##### 2. Commission 
 
@@ -30,9 +29,6 @@ Commission = Gross Price*Percentage%+Fixed Value
 
 * **Taxes** - The tax value will be added onto the cruise ticket.
 
-```python
-Total Price = Supplier Price + Taxes
-```
 
 ##### 4. Exchange Rate
 
