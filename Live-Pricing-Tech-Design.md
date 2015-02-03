@@ -15,24 +15,26 @@ view url: `api/v1/cruises/<cruise_pk>/sailings/<sailing_pk>/grades/<grade_key>/p
 
 ```json
 {
-  "amount": 5232.96,
-  "amount_formated": "¥5233",
-  "grade_code": "OD",
-  "cabin_number": "6020",
-  "breakdown_hash": "f9574c1422f1a2b1deb85e34d6972665",
+  "amount": 10992.960000000001,
+  "amount_formated": "¥10993",
+  "grade_code": "MB",
+  "cabin_number": "1008",
+  "breakdown_hash": "879502b4b7171b1ed3b3c254eb19e94e",
   "breakdown": [
     {
-      "total_cost": 4188,
+      "total_cost": 9948,
       "quantity": "2",
       "category": "fare",
       "description": "Cruise Fare",
-      "total_cost_formated": "¥4188"
+      "localized_description": "Cruise Fare CN",
+      "total_cost_formated": "¥9948"
     },
     {
       "total_cost": 1044.96,
       "quantity": "2",
       "category": "tax",
       "description": "Taxes & Fees",
+      "localized_description": "Taxes & Fees",
       "total_cost_formated": "¥1045"
     }
   ]
