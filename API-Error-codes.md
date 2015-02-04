@@ -37,6 +37,7 @@ Our custom exceptions:
 |-----------|-----------|-------------|-----------------------------------|
 LiveDataError | 500 | Something wrong with getting live prices | 无法获取实时数据。
 LiveDataExpired | 410 | Live data expired, need to perform new VT requests | -
+GradeNotAvailable | 410 | Grade is not available for new amount of passengers | -
 VendorInternalServerError | 500 | Vendor server fails with HTTP Error 500 | 外部数据错误。
 VendorInvalidResponseError | 500 | Invalid response from the vendor API |
 VendorUnavailableError | 500 | Couldn't connect to the vendor API | 网络异常，请稍后重试。
