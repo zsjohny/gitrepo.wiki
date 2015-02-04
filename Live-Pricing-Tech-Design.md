@@ -43,7 +43,7 @@ view url: `api/v1/cruises/<cruise_pk>/sailings/<sailing_pk>/grades/<grade_key>/p
 ### Price breakdown for existing booking
 For existing booking price breakdown available by url:
 
-`get /api/v1/booking/{booking_id}/`
+`get /api/v1/booking/breakdown/{booking_id}/`
 
 
 ## Cruise sailings [#2324](https://youlun.tpondemand.com/entity/2324)
