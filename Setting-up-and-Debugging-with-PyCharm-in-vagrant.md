@@ -50,7 +50,10 @@ PyCharm is a great tool and we'd like to leverage all of its power. In this docu
 * Click OK, to set the mapping.
 * Click OK, and you are now ready to run/debug it.
 
-Optionally you can also add a Django Runserver bound to the test database: this will help you inspect automated functional tests. To add a new Django Server, just follow the steps from above, but use different environment variable: `DJANGO_SETTINGS_MODULE` : `cruise2.settings.ft`
+Optionally you can also add a Django Runserver bound to the test database: this will help you inspect automated functional tests. To add a new Django Server, just follow the steps from above, but use these:
+
+* Port: `8081`  - use different port to be able to run them both runservers in parallel, if needed.
+* Environment Variable: `DJANGO_SETTINGS_MODULE` : `cruise2.settings.ft`
 
 ## Run/Debug it
 
