@@ -67,7 +67,7 @@ Initial data:
 
 **Affiliate Price** - This is the price that shows to Affiliates:
 ```python
->>> Sulliper Price: 
+>>> Supplier Price: 
 >>> NCF:
 >>> Taxes:
 >>> Port Fee:
