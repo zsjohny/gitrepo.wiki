@@ -17,9 +17,9 @@ related feature: https://youlun.tpondemand.com/entity/3215
 
 List of Django Rest exceptions:
 
-| Exception | HTTP Code | Description | English Message                   |Chinese Message
-|-----------|-----------|-------------|-----------------------------------|-------------------------------|
-APIException | 500 | Something wrong with a server | Something wrong with our server, please  | 服务器错误，请稍后再试。
+| Exception | HTTP Code | Description | English Message                      |Chinese Message
+|-----------|-----------|-------------|--------------------------------------|-------------------------------|
+APIException | 500 | Something wrong with a server | Something wrong with our server, please retry  | 服务器错误，请稍后再试。
 Http404 | 404 | Object does not exist (detail view) | The content you requested does not exist | 您请求的内容并不存在。
 ParseError | 400 | Request data can't be parsed (i.e json) | Sorry, we got a problem while loading data. Please try again later | 
 AuthenticationFailed | 401 | Invalid login/password, token or user inactive (many other cases depend on Auth method used) | Sorry, we got a problem while loading data. Please try again later |
