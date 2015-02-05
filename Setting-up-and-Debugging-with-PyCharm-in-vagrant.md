@@ -30,29 +30,32 @@ PyCharm is a great tool and we'd like to leverage all of its power. In this docu
 * You'll notice that PyCharm will upload helpers files to your vagrant. (wait a bit)
 * Now the remote virtualenv is proper configured and you can see the versions of every package, similar to how `pip freeze` would show them.
 * PyCharm is now recognizing all the packages/libs used in the project.
+* Click OK.
 
 ### Configuring Django Server Run Target
 
 * Run > Edit Configurations...
 * Add new Django Server config by clicking the *top left* plus icon.
-* Give it a meaningful name. Let's call it ‘Youlun Debug Server’.
+* Give it a meaningful name. Let's call it ‘Youlun Django Runserver’.
 * Host: `0.0.0.0` - yes it's a wildcard IP.
-* Port: `8888`.
+* Port: `8080`.
 * Environment Variables, click `...` button and in that table enter the following:
 * `DJANGO_SETTINGS_MODULE` : `cruise2.settings.dev`
 * `PYTHONUNBUFFERED` : `1` - this is probably there already.
 * Check `Include parent environment variables` checkbox from below, if not already checked.
 * Click OK, to set the env vars.
-* Python Interpreter should be already set. It's the one you already setup earlier as remote interpreter.
+* Python Interpreter should be already set. It's the one you already setup earlier as the remote interpreter.
 * Working directory: Browse and choose the **youlun** folder.
-* Path mappings, click `...` button and on that table map your absolute path from your **youlun** to vagrant path `/home/vagrant/workspace/youlun`. For the first column, just copy the path from previous step.
+* Path mappings, click `...` button and on that table map your absolute path from your **youlun** to the vagrant path `/home/vagrant/workspace/youlun`. Tips: For the first column, just copy the path from previous step.
 * Click OK, to set the mapping.
 * Click OK, and you are now ready to run/debug it.
 
+Optionally you can also add a Django Runserver bound to the test database: this will help you inspect automated functional tests. To add a new Django Server, just follow the steps from above, but use different environment variable: `DJANGO_SETTINGS_MODULE` : `cruise2.settings.ft`
+
 ## Run/Debug it
 
-* Go to Run > Run ..., then select `Youlun Debug Server` or however you named it. This will run the server without debugging capability. It can be accessed at http://yl.dev:8888 or by IP at `192.168.33.20:8888`.
-* Similarly go to Run > Debug ..., and run a debugging session for your server. You can test that it works by adding a breakpoint for example inside `applications/web/context_processors.py:web` then refresh home page from http://yl.dev:8888
+* Go to Run > Run ..., then select `Youlun Django Runserver` or however you named it. This will run the server without debugging capability. It can be accessed at http://yl.dev:8080 or by IP at `192.168.33.20:8080`.
+* Similarly go to Run > Debug ..., and run a debugging session for your server. You can test that it works by adding a breakpoint for example inside `applications/web/context_processors.py:web` then refresh home page from http://yl.dev:8080
 
 If everything is well configured you should hit that breakpoint and be able to debug with PyCharm.
 
