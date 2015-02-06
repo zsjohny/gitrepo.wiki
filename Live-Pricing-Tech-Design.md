@@ -11,6 +11,8 @@ To get `live` breakdown set `cabin_key` argument.
 
 If there is no `cabin_key` breakdown will be not live even if live Cruise Line and live grade is choosen
 
+####If it's agency site, please pass `is_agency=1` to API
+
 view url: `api/v1/cruises/<cruise_pk>/sailings/<sailing_pk>/grades/<grade_key>/price?cabin_key=<cabin_key>`
 
 ```json
