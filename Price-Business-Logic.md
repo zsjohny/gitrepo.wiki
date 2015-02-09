@@ -52,9 +52,8 @@ Booking Successful Page:
 
 * All Prices Presenting（Except the OPs calculating in BS）should be rounded to the most appropriate integer.
 
-> If the actual price is 3248.6666 expected results showing up on website is 3249.
-
-> If the actual price is 3248.1111 expected results showing up on website is 3248.
+** If the actual price is 3248.6666 expected results showing up on website is 3249.
+** If the actual price is 3248.1111 expected results showing up on website is 3248.
 
 * More details about pricing structure is [here](https://docs.google.com/document/d/1t1rrB1U9AqB2Nj-FinDJkpqf8C-1LwaUQVQBzHoSKn8/edit#heading=h.cu25qqsoqnue)
 
