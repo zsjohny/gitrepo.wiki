@@ -29,7 +29,7 @@ MethodNotAllowed | 405 | View has restriction what HTTP methods can be used | So
 NotAcceptable | 406 | Check the acceptable media types (Accept header) | Sorry, we got a problem while loading data. Please try again later | 请求的数据类型无效。
 Gone | 410 | The requested resource is no longer available | Sorry, we got a problem while loading data. Please try again later | -
 UnsupportedMediaType | 415 | request data can't be parsed due to invalid media type | Sorry, we got a problem while loading data. Please try again later | 不支持的数据类型。
-Throttled | 429 | View has throttle policy and user exceeded the limit | User Request exceeds limitation  访问人数过多，请稍后再试。
+Throttled | 429 | View has throttle policy and user exceeded the limit | User Request exceeds limitation   | 访问人数过多，请稍后再试。
 
 Our custom exceptions:
 
