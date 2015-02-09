@@ -68,7 +68,7 @@ Initial data:
 
 **Affiliate Price** - This is the price that shows to Affiliates:
 ```python
->>> Supplier Price: 
+>>> Cruise Fare: 
 >>> NCF:
 >>> Taxes:
 >>> Port Fee:
@@ -81,7 +81,7 @@ Initial data:
 
 **Customer Price** - Final price for Customer:
 ```python
->>> Supplier Price: 
+>>> Cruise Fare: 
 >>> Taxes:
 >>> Port Fee:
 >>> Total Price:
