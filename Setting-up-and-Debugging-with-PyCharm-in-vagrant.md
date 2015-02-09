@@ -52,6 +52,7 @@ PyCharm is a great tool and we'd like to leverage all of its power. In this docu
 
 Optionally you can also add a Django Runserver bound to the test database: this will help you inspect automated functional tests. To add a new Django Server, just follow the steps from above, but use these:
 
+* Name: `Youlun Django Runserver - Test DB`, or whatever shorter name you prefer.
 * Port: `8081`  - use different port to be able to run them both runservers in parallel, if needed.
 * Environment Variable: `DJANGO_SETTINGS_MODULE` : `cruise2.settings.ft`
 
@@ -68,17 +69,12 @@ Happy debugging!
 
 ### Test environment preparation
 
-* Login to http://www.ylly.com/accounts/login/ and get familiar with [how dev data and functional tests are working](http://www.ylly.com/docs/ft.html).
-* Delete `data/sql/test.dump` if present.
 * Open a terminal and from **devops** folder run `yl ssh`, assuming you already have the vagrant box up & running. If you don't, just run `yl up` then `yl ssh` in order to be able to execute commands inside the vagrant box.
 * `cd ~/workspace/youlun`. Virtualenv inside vagrant box should be already activated. You should see `(virtualenv)` in front of your shell prompt.
-* `./manage.py devdata --data drop --settings=cruise2.settings.ft` - drops the test database.
-* `./manage.py devdata --recreate --settings=cruise2.settings.ft` - recreates the test database from scratch, running all migration files.
-* `./manage.py devdata --data push --populate --settings=cruise2.settings.ft` - pushes some test data from Traveltek and also a couple of other objects required for a minimal setup.
-* `fuser -k -n tcp 8899` - kills the test server if there is any.
-* `nohup python manage.py runserver 192.168.33.20:8899 --settings=cruise2.settings.ft &` - start your test server bound to the test database.
+* `./manage.py devdata --action prepare_test_db --settings=cruise2.settings.ft` - creates a fresh test DB.
 * Add this line: `DJANGO_TEST_SERVER_ADDRESS = "http://192.168.33.20:8899"` in your `cruise2/settings/local.py`. Create the file if you don't have it yet.
 
+NOTE: Mac users need to install X11 server to benefit from the X forwarding. Please download and install it from here: http://xquartz.macosforge.org/trac and let the installation to modify your `DISPLAY` env var.
 
 ### Create a Django test run target
 
@@ -93,17 +89,17 @@ Now let's create an actual Django test run target that can be run/debug within P
 
 * Add new Django test config by clicking the *top left* plus icon.
 * Give it a meaningful target name to reflect the test suite you want to run. For example let's use "B2C Login Tests"
-* Target: `ft.b2c.tests_login` - notice this is the path to the test python file, but down below there are a couple of other examples.
+* Target: `test.ft.b2c.tests_login` - notice this is the path to the test python file, but down below there are a couple of other examples.
 * Click OK, to save the django test run target.
 
 NOTE: You'd like to have many Django test run targets for the relevant tests you are interested to debug.
 
 Running/Debugging it is similar to how we did with Django server. However you'll notice in the top right corner there is a dropdown shortcut with run targets. You should have the last created already selected.
 
-Go to `ft/b2c/tests_login.py:B2CTestLogin.test_login` and add a breakpoint, now click the *bug* shortcut icon near the run targets dropdown (top right corner).
+Go to `test.ft/b2c/tests_login.py:B2CTestLogin.test_login` and add a breakpoint, now click the *bug* shortcut icon near the run targets dropdown (top right corner).
 
 Other examples of targets that can be used:
-* `ft.b2c.tests_login:B2CTestLogin.test_login` - to run only the `test_login` method of `py:B2CTestLogin` test class.
+* `test.ft.b2c.tests_login:B2CTestLogin.test_login` - to run only the `test_login` method of `py:B2CTestLogin` test class.
 
 That's it you now have a well configured PyCharm - a great tool that visually helps you to debug our project.
 
