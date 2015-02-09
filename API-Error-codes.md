@@ -33,16 +33,16 @@ Throttled | 429 | View has throttle policy and user exceeded the limit | User Re
 
 Our custom exceptions:
 
-| Exception | HTTP Code | Description | Message                           |
-|-----------|-----------|-------------|-----------------------------------|
-LiveDataError | 500 | Something wrong with getting live prices | 无法获取实时数据。
-LiveDataExpired | 410 | Live data expired, need to perform new VT requests | -
-GradeNotAvailable | 410 | Grade is not available for new amount of passengers | -
-VendorInternalServerError | 500 | Vendor server fails with HTTP Error 500 | 外部数据错误。
-VendorInvalidResponseError | 500 | Invalid response from the vendor API |
-VendorUnavailableError | 500 | Couldn't connect to the vendor API | 网络异常，请稍后重试。
-VendorTimeoutError | 500 | Vendor API request timeout | 请求超时，请稍后重试。
-AjaxRequiredError | 400 | View has restriction, request must be XHR | 请使用XHR请求。
+| Exception | HTTP Code | Description | English Message                      |Chinese Message
+|-----------|-----------|-------------|-----------------------------------|------------|
+LiveDataError | 500 | Something wrong with getting live prices | Data Connection Error | 无法获取实时数据。
+LiveDataExpired | 410 | Live data expired, need to perform new VT requests | Data Connection Error| -
+GradeNotAvailable | 410 | Grade is not available for new amount of passengers |Data Connection Error| -
+VendorInternalServerError | 500 | Vendor server fails with HTTP Error 500 |Data Connection Error| 外部数据错误。
+VendorInvalidResponseError | 500 | Invalid response from the vendor API |Data Connection Error|
+VendorUnavailableError | 500 | Couldn't connect to the vendor API | Data Connection Error|网络异常，请稍后重试。
+VendorTimeoutError | 500 | Vendor API request timeout | Data Connection Error|请求超时，请稍后重试。
+AjaxRequiredError | 400 | View has restriction, request must be XHR | Data Connection Error|请使用XHR请求。
 
 Additional info to read:
 * http://www.django-rest-framework.org/api-guide/exceptions/
