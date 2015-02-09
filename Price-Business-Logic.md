@@ -25,9 +25,10 @@ Commission Settings can be
 Commission = Gross Price*Percentage%+Fixed Value
 ```
 
-##### 3. Total Price
+##### 3. Total Price (Breakdowns)
 
-* **Taxes** - The tax value will be added onto the cruise ticket.
+* **Taxes** - The tax value will be added onto the Total price expect cruise fare.
+* **Port Fee** - The Port Fee will be added onto the Total price expect cruise fare.
 
 
 ##### 4. Exchange Rate
