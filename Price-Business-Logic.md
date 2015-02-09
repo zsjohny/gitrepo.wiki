@@ -9,10 +9,6 @@
 * **Non-Commissionable Fare** - Non-Commissionable Fare (NCF) is part of the Cruise Fare, and it is not Commissionable. 
 * **Gross Price** - Gross Price is another part of the Cruise Fare, and it is Commissionable. 
 
-```python
-Commission = Gross Price*Percentage%+Fixed Value
-```
-
 ##### 2. Commission 
 
 Commissions are calculated upon Gross Price, since it is the Commissionable part of each cruise ticket.
