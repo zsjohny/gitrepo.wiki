@@ -67,14 +67,28 @@ Happy debugging!
 
 # Debug Django tests
 
+### Prerequisites
+* **Only for Mac users**: Install `xquartz` X11 server to benefit from the X forwarding. Please download and install it from here: http://xquartz.macosforge.org/trac and let the installation to modify your `DISPLAY` env var.
+
 ### Test environment preparation
 
-* Open a terminal and from **devops** folder run `yl ssh`, assuming you already have the vagrant box up & running. If you don't, just run `yl up` then `yl ssh` in order to be able to execute commands inside the vagrant box.
-* `cd ~/workspace/youlun`. Virtualenv inside vagrant box should be already activated. You should see `(virtualenv)` in front of your shell prompt.
+* Open a terminal and make sure your vagrant box is up & running, by running: `yl up`
+* Make sure your `/etc/ssh/ssh_config` on your machine contains the following:
+```
+ForwardX11Trusted yes
+ForwardX11Timeout 1200
+```
+* Go inside the vagrant box easily by running `yl ssh`
+* Make sure inside your vagrant box the `/etc/ssh/ssh_config` contains the following:
+```
+ForwardX11 yes
+ForwardX11Trusted yes
+```
+* To be sure it's actually in effect run `sudo service ssh restart`
+* `cd ~/workspace/youlun`. Virtualenv inside vagrant box should be already activated. You should see that `(virtualenv)` in front of your shell prompt.
 * `./manage.py devdata --action prepare_test_db --settings=cruise2.settings.ft` - creates a fresh test DB.
-* Add this line: `DJANGO_TEST_SERVER_ADDRESS = "http://192.168.33.20:8899"` in your `cruise2/settings/local.py`. Create the file if you don't have it yet.
-
-NOTE: Mac users need to install X11 server to benefit from the X forwarding. Please download and install it from here: http://xquartz.macosforge.org/trac and let the installation to modify your `DISPLAY` env var.
+* Add this line: `DJANGO_TEST_SERVER_ADDRESS = "http://192.168.33.20:8081"` in your `cruise2/settings/local.py`. Create the file if you don't have it yet.
+* Remember you optionally created a django runserver bound to the test database specified to listen on port `8081`, well now let's Run this server from PyCharm. (that play icon will do it).
 
 ### Create a Django test run target
 
