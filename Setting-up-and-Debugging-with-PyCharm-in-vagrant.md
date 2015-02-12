@@ -70,7 +70,7 @@ Happy debugging!
 ### Prerequisites
 * **Only for Mac users**: Install `xquartz` X11 server to benefit from the X forwarding. Please download and install it from here: http://xquartz.macosforge.org/trac and let the installation to modify your `DISPLAY` env var.
 
-### Test environment preparation
+### Environment preparation
 
 * Open a terminal let's have our vagrant box up & running, by executing: `yl up`
 * Make sure your `/etc/ssh/ssh_config` on your machine contains the following:
@@ -88,6 +88,9 @@ ForwardX11Trusted yes
 * Close the ssh session with your vagrant. Execute `exit`
 * Now let's start a ssh session where X server is forwarded, so that you will be able to see automated tests live on browser. Run `ssh vagrant@127.0.0.1 -p 2222 -X` and as password use `vagrant`.
 * `cd ~/workspace/youlun`. Virtualenv inside vagrant box should be already activated. You should see that `(virtualenv)` in front of your shell prompt.
+
+### Test data preparation
+
 * `./manage.py devdata --action prepare_test_db --settings=cruise2.settings.ft` - creates a fresh test DB.
 * Add this line: `DJANGO_TEST_SERVER_ADDRESS = "http://192.168.33.20:8081"` in your `cruise2/settings/local.py`. Create the file if you don't have it yet.
 * Remember you optionally created a django runserver bound to the test database specified to listen on port `8081`, well now let's Run this server from PyCharm. (that play icon will do it).
