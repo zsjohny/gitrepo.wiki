@@ -102,11 +102,13 @@ We'd like to create our default configuration, so that when we add new Django te
 * Run > Edit Configurations...
 * Select Defaults > **Django tests** from the left side and configure it similar to how we did for the [Django server run target](https://github.com/360youlun/youlun/wiki/Setting-up-and-Debugging-with-PyCharm-in-vagrant#configuring-django-server-run-target). 
 * We'd like to add some additional *Environment Variable*. Open that table and add the following:
+
 ||Name||Value||Description||
 |REUSE_DB|1|Ensures the existing test database is reused every time.|
 |MONITOR|1|Allows FTs to actually open a window of the browser onto your machine|
 |DISPLAY|localhost:10.0|Specifies which X display to use|
 |DJANGO_SETTINGS_MODULE|cruise2.settings.ft|Use django settings specific for running FTs|
+
 * Click OK, to set these configuration for default Django tests, but stay in *Run/Debug Configurations* window.
 
 Now let's create an actual Django Run Target that can be run/debug within PyCharm.
