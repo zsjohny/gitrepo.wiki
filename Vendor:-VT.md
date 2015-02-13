@@ -37,6 +37,57 @@ Our General Manager for Development & Support, Graeme Ogston, is working closely
   </method>
 </request> 
 ```
+### How to find certian cruise in VT API
+1. Find cruise that you want to get from VT
+http://staging.ylly.io/cruises/7-nights-italy-tunisia-spain-france-18-27385/
+
+2. You need a codetocruiseid of it. Go to admin/web/sailing and search by cruise id
+http://staging.ylly.io/admin/web/sailing/?q=27385
+
+3. A codetocruiseid is VT ID in `traveltek` column:
+`VT ID: 806891`
+
+4. Now go to VT's Test Harness: http://fusionapi.traveltek.net/?viewpage=testharness&version=0.9
+
+You can search for this cruise by `simplesearch` and then perform `getcabingrades` to get info.
+Startdate and enddate should be within your sailing departure date.
+
+This is where we are getting most of the data currently. 
+
+<?xml version="1.0"?>
+<request>
+  <auth username="xxxx" password="xxxx" />
+  <method action="simplesearch" sitename="360youlun.site.traveltek.net" currency="USD" status="Live" type="cruise">
+    <searchdetail type="cruise" sid="20851" resultkey="default" adults="2" children="0" startdate="2015-03-23" enddate="2015-03-23"  sitename="360youlun.site.traveltek.net" codetocruiseid="806891">     
+    </searchdetail>
+  </method>
+</request>
+
+==========================
+5. For get cabin grades set `sessionkey` from search result. You'll get only one cruise, so `resultno` should be always the same:
+
+<?xml version="1.0"?>
+<request>
+     <auth username="xxxx" password="xxxxx" />
+    <method action="getcabingrades" sessionkey="08430535-3B3Cl4A20-9A79-18F55EF421E3" resultno="302_0.0" />
+</request>
+
+
+
+Now you get list of grades and itinerary of sailing.
+
+6. You can use `getcruisecontent` to get Cruise Details, but currently we are not using this, but going to use very soon. `getcruisecontent` is simpler:
+
+<?xml version="1.0"?>
+<request>
+  <auth username="xxxx" password="xxxx" />
+  <method action="getcruisecontent" sitename="360youlun.site.traveltek.net"  codetocruiseid="806891" />
+</request>
+
+
+Here you don't gave prices, though...
+
+
 
 **[[VT Error Codes]]**
 
