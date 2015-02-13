@@ -88,7 +88,7 @@ Now you get list of grades and itinerary of sailing.
 ```
 
 
-Here you don't gave prices, though...
+Here you don't have prices, though...
 
 
 
