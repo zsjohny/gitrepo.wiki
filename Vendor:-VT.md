@@ -61,7 +61,8 @@ This is where we are getting most of the data currently.
     <searchdetail type="cruise" sid="20851" resultkey="default" adults="2" children="0" startdate="2015-03-23" enddate="2015-03-23"  sitename="360youlun.site.traveltek.net" codetocruiseid="806891">     
     </searchdetail>
   </method>
-</request>```
+</request>
+```
 
 ==========================
 5. For get cabin grades set **sessionkey** from search result. You'll get only one cruise, so **resultno** should be always the same:
@@ -70,7 +71,8 @@ This is where we are getting most of the data currently.
 <request>
      <auth username="xxxx" password="xxxxx" />
     <method action="getcabingrades" sessionkey="08430535-3B3Cl4A20-9A79-18F55EF421E3" resultno="302_0.0" />
-</request>```
+</request>
+```
 
 
 
@@ -82,7 +84,8 @@ Now you get list of grades and itinerary of sailing.
 <request>
   <auth username="xxxx" password="xxxx" />
   <method action="getcruisecontent" sitename="360youlun.site.traveltek.net"  codetocruiseid="806891" />
-</request>```
+</request>
+```
 
 
 Here you don't gave prices, though...
