@@ -37,7 +37,7 @@ Our General Manager for Development & Support, Graeme Ogston, is working closely
   </method>
 </request>
 ```
-### How to find certian cruise in VT API
+### How to find certain cruise in VT API
 1. Find cruise that you want to get from VT
 http://staging.ylly.io/cruises/7-nights-italy-tunisia-spain-france-18-27385/
 
