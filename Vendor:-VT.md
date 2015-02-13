@@ -35,7 +35,7 @@ Our General Manager for Development & Support, Graeme Ogston, is working closely
     <searchdetail type="cruise" sid="20851" resultkey="default" adults="2" children="0" startdate="2015-12-01" enddate="2015-12-31"  sitename="360youlun.site.***.net">     
     </searchdetail>
   </method>
-</request> 
+</request>
 ```
 ### How to find certian cruise in VT API
 1. Find cruise that you want to get from VT
@@ -44,12 +44,12 @@ http://staging.ylly.io/cruises/7-nights-italy-tunisia-spain-france-18-27385/
 2. You need a codetocruiseid of it. Go to admin/web/sailing and search by cruise id
 http://staging.ylly.io/admin/web/sailing/?q=27385
 
-3. A codetocruiseid is VT ID in `traveltek` column:
+3. A codetocruiseid is VT ID in _traveltek_ column:
 VT ID: 806891
 
 4. Now go to VT's Test Harness: http://fusionapi.traveltek.net/?viewpage=testharness&version=0.9
 
-You can search for this cruise by `simplesearch` and then perform `getcabingrades` to get info.
+You can search for this cruise by **simplesearch** and then perform **getcabingrades** to get info.
 Startdate and enddate should be within your sailing departure date.
 
 This is where we are getting most of the data currently. 
@@ -64,8 +64,8 @@ This is where we are getting most of the data currently.
 </request>```
 
 ==========================
-5. For get cabin grades set `sessionkey` from search result. You'll get only one cruise, so `resultno` should be always the same:
-```
+5. For get cabin grades set **sessionkey** from search result. You'll get only one cruise, so **resultno** should be always the same:
+```xml
 <?xml version="1.0"?>
 <request>
      <auth username="xxxx" password="xxxxx" />
@@ -76,7 +76,7 @@ This is where we are getting most of the data currently.
 
 Now you get list of grades and itinerary of sailing.
 
-6. You can use `getcruisecontent` to get Cruise Details, but currently we are not using this, but going to use very soon. `getcruisecontent` is simpler:
+6. You can use **getcruisecontent** to get Cruise Details, but currently we are not using this, but going to use very soon. **getcruisecontent** is simpler:
 ```xml
 <?xml version="1.0"?>
 <request>
