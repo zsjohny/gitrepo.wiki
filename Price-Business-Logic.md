@@ -14,15 +14,15 @@ Cruise Fare = Gross Price + NCF
 ```
 ##### 3. Commission 
 
-Commissions are calculated upon Gross Price, since it is the Commissionable part of each cruise ticket.
+Commissions are calculated upon Gross Price, since it is the Commissionable part of each cruise fare.
 Commission Settings can be 
 * Percentage:   e.g 15%
 * Fixed Value:  e.g 100RMB
 
-* **System Commission Setting** - The Commission YLLY get from Each Cruise Line based on agreements. 
+* **YLLY Commission Setting** - The Commission YLLY get from Each Cruise Line based on agreements. 
 * **Agency Commission Setting** - The Commission YLLY give to Each Affiliate.
 > There is a Default Setting
-> Cruise Line Setting overwrites the Default one
+> Cruise Line Setting could overwrite the Default ones
 
 ```python
 Commission = Gross Price*Percentage%+Fixed Value
@@ -30,9 +30,22 @@ Commission = Gross Price*Percentage%+Fixed Value
 
 ##### 3. Breakdowns - Can be Different from different cruise lines.
 
-* **Taxes** - The tax value will be added onto the Total price expect cruise fare.
-* **Port Fee** - The Port Fee will be added onto the Total price expect cruise fare.
-
+For example: 
+NCL:
+```python
+        <breakdown>
+          <item category="fare" currency="USD" description="Cruise Fare" quantity="2" totalcost="658.00" />
+          <item category="tax" currency="USD" description="Taxes &amp; Fees" quantity="2" totalcost="179.10" />
+        </breakdown>
+```
+MSC:
+```python
+        <breakdown>
+          <item category="fare" currency="USD" description="Cruise Fare" quantity="2" totalcost="458.00" />
+          <item category="tax" currency="USD" description="Miscellanous Taxes" quantity="2" totalcost="231.20" />
+          <item category="tax" currency="USD" description="Surcharges" quantity="2" totalcost="300.00" />
+        </breakdown>
+```
 
 ##### 4. Exchange Rate
 
