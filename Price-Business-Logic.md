@@ -1,10 +1,8 @@
-# Introduction
-
-#### These are the prices we're handling in our business logic:
+# Introduction - prices we're handling in our business logic:
 
 * **Supplier Price** - Supplier price(Sprice) is the total price from the Supplier(Cruise Line) Direct, it will contain everything that it can contain from the supplier at each stage, and it will be in the Currency returned from the Supplier as well. But the supplier may not provide part of the taxes, then sprice will not contain taxes.
 
-##### 1. Cruise Fare - including two parts: Commissionable part, and Non-Commissionable part
+##### 1. Cruise Fare - including two parts: 
 
 * **Non-Commissionable Fare** - Non-Commissionable Fare (NCF) is part of the Cruise Fare, and it is not Commissionable. 
 * **Gross Price** - Gross Price is another part of the Cruise Fare, and it is Commissionable. 
