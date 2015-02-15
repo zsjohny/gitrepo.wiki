@@ -21,8 +21,8 @@ Commission Settings can be
 
 * **YLLY Commission Setting** - The Commission YLLY get from Each Cruise Line based on agreements. 
 * **Agency Commission Setting** - The Commission YLLY give to Each Affiliate.
--- There is a Default Setting
--- Cruise Line Setting could overwrite the Default ones
+..* There is a Default Setting
+..* Cruise Line Setting could overwrite the Default ones
 
 ```python
 Commission = Gross Price*Percentage%+Fixed Value
