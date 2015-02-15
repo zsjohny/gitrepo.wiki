@@ -1,6 +1,6 @@
 # Introduction - prices we're handling in our business logic:
 
-##### 1.Supplier Price** - Supplier price(Sprice) is the total price from the Supplier(Cruise Line) Direct, it will contain everything that it can contain from the supplier at each stage, and it will be in the Currency returned from the Supplier as well. But the supplier may not provide part of the taxes, then sprice will not contain taxes.
+##### 1.Supplier Price - Supplier price(Sprice) is the total price from the Supplier(Cruise Line) Direct, it will contain everything that it can contain from the supplier at each stage, and it will be in the Currency returned from the Supplier as well. But the supplier may not provide part of the taxes, then sprice will not contain taxes.
 
 ##### 2. Cruise Fare - including two parts: 
 
