@@ -1,7 +1,7 @@
 ### Product Design
 
 * [[Price Presenting]]
-* [[Price Structure]]
+* [[OPs Price Editing Structure]]
 
 ### Technical Design
 
