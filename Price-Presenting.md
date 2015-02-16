@@ -4,19 +4,20 @@ Price Presenting:
 Cruise Search Page:  
 Cruise Detail Page:  
 ```python
-* **Sprice(double-occupancy)*Exchange Rate/2**
+Sprice(double-occupancy)*Exchange Rate/2
 ```
 
 Cabin Grade Page:
 ```python
-* **Sprice(double-occupancy)*Exchange Rate**
+Sprice(double-occupancy)*Exchange Rate
 ```
 
 Passenger Page:
 Confirmation Page:
 Booking Successful Page:
-* **Price Breakdowns**
-
+```python
+Price Breakdowns
+```
 
 #### 2. Rounding
 Prices Presenting should be Round decimals to the nearest hundredth WHEN
