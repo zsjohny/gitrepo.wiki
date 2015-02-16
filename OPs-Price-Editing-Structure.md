@@ -9,13 +9,13 @@ For example: Cruise Fare, Gross Price, NCF, Taxes, Port Fess
 p.s.: Number of Parts can be different from each Price Component.For example Cruise Fare has no commissionable since we use its Gross Price to calculate commission. Addins has no Markup sine itself is extra money will be charged, such as Bank wire transfer Fee.
 
 #### 2. Price Section: 
-Basic Section: This Section is always there no matter LIVE or NOT.
+Basic Section: This Section is always there no matter LIVE or NOT. Below Price Components CANNOT be deleted.
 
 |Cruise Fare|Gross Price|NCF|
 |-------|-------|-------|
 
 #### 3. Breakdown Section:
-Breakdown Section: This Section can be different when LIVE or NOT.
+Breakdown Section: This Section can be different when LIVE or NOT. Price Components of this section CAN be deleted.
 
 * Live: 
 
