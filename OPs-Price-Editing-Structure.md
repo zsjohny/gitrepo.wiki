@@ -48,8 +48,14 @@ p.s.Addins has no markup field
 
 ```python
 Total Price = Total(Cruise Fare) + Total(Breakdowns)
+```
+```python
 Commission of Affiliate = Total(Gross Price)*Affiliate Commission% + Fixed Affiliate Commission Value
+```
+```python
 Commission of YLLY = Total(Gross Price)*YLLY Commission% + Fixed YLLY Commission Value
+```
+```python
 Profit of YLLY = Commission of YLLY - Commission of Affiliate + SUM(Markups)
 ```
 
