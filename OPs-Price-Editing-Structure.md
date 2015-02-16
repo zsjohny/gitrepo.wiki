@@ -19,7 +19,7 @@ Breakdown Section: This Section can be different when LIVE or NOT.
 
 * Live: 
 |Dynamic Based on VT API Breakdowns |
-|-------|------|
+|------------------------------------|
 
 * Non- Live: 
 |Taxes|Port Fee|
