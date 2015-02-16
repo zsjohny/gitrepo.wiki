@@ -79,6 +79,7 @@ ForwardX11Trusted yes
 ForwardX11Timeout 1200
 ```
 * Go inside the vagrant box easily by running `yl ssh`
+* Install `sudo apt-get install xserver-xephyr`
 * Make sure inside your vagrant box the `/etc/ssh/ssh_config` contains the following:
 ```
 ForwardX11 yes
