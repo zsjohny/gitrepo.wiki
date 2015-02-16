@@ -69,7 +69,7 @@ For example:
 >>> Total(Shore Excursion)
 >>> Total(Visa Fee)
 >>> Total Price:
->>> Total(Commission):
+>>> Total(Commission)
 ```
 
 **Customer Price** - Final Price components for Customer:
