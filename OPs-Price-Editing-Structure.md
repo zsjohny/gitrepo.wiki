@@ -4,6 +4,10 @@ Price Component is a certain type of Price Entity used in our Price Model. Gener
 |getPrice|Markup|Total|Footnote|Commissionable|
 |-------|-------|-------|-------|-------|
 
+```python
+Total = getPrice + Markup
+```
+
 For example: Cruise Fare, Gross Price, NCF, Taxes, Port Fess
 
 p.s.: Number of Parts can be different from each Price Component.For example Cruise Fare has no commissionable since we use its Gross Price to calculate commission. Addins has no Markup sine itself is extra money will be charged, such as Bank wire transfer Fee.
