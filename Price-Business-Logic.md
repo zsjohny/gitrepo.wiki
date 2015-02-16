@@ -55,33 +55,30 @@ MSC:
 * **Tooltip** - Supplier Prices showing on WEB tooltip are all in USD and per cabin based on double-occupancy
 
 
-# Example
 
-Initial data:
-* **Supplier Price** from VT for Per cabin based on double-occupency: $900
-* Exchange Rate: 6
-* Price showing on Cruise Detail Page Per Person: $900*6/2 = ￥2700
 
 
 **Affiliate Price** - This is the price that shows to Affiliates:
 ```python
->>> Cruise Fare: 
->>> NCF:
->>> Taxes:
->>> Port Fee:
->>> Commission:
->>> Shore Excursion:
->>> Visa Fee:
+>>> Total(Cruise Fare) 
+>>> Total(NCF)
+
+Below breakdowns will be based on OPs selection
+For example:
+>>> Total(Taxes)
+>>> Total(Port Fee)
+>>> Total(Shore Excursion)
+>>> Total(Visa Fee)
 >>> Total Price:
->>> Profit:
+>>> Total(Commission):
 ```
 
 **Customer Price** - Final price for Customer:
 ```python
->>> Cruise Fare: 
->>> Taxes:
->>> Port Fee:
->>> Total Price:
+>>> Total(Cruise Fare) 
+>>> Total(Taxes)
+>>> Total(Port Fee)
+>>> Total Price
 ```
 
 
