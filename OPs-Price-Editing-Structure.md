@@ -19,7 +19,7 @@ Basic Section: This Section is always there no matter LIVE or NOT. Below Price C
 |-------|-------|-------|
 
 ```python
-Cruise Fare = Gross Price + NCF
+Total(Cruise Fare) = Total(Gross Price) + Total(NCF)
 ```
 
 #### 3. Breakdown Section:
@@ -34,6 +34,21 @@ Breakdown Section: This Section can be different when LIVE or NOT. Price Compone
 
 |Taxes|Port Fee|
 |-------|------|
+
+* Addable:
+Breakdown Price Components can be added from dropdown list.
+
+p.s.Addins has no markup field
+
+#### 4. Settlement Section: 
+
+```python
+Total Price = Total(Cruise Fare) + Total(Breakdowns)
+Commission of Affiliate = Total(Gross Price)*Affiliate Commission% + Fixed Affiliate Commission Value
+Commission of YLLY = Total(Gross Price)*YLLY Commission% + Fixed YLLY Commission Value
+Profit of YLLY = Commission of YLLY - Commission of Affiliate + SUM(Markups)
+```
+
 
 Open Image:  [Open Image](https://github.com/360youlun/youlun/wiki/assets/price.png)
 ![](https://github.com/360youlun/youlun/wiki/assets/price.png)
