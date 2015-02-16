@@ -1,6 +1,5 @@
 #### 1. Current Logic and will be changed in SEARCH BY NUMBER OF PASSENGERS Feature.
 
-Price Presenting:
 Cruise Search Page:  
 Cruise Detail Page:  
 ```python
@@ -25,16 +24,18 @@ Prices Presenting should be Round decimals to the nearest hundredth WHEN
 * OPs Editing Price 
 
 ```python
-** If the actual price is 3248.6666 expected results showing up on breakdown is 3248.67
-** If the actual price is 3248.1111 expected results showing up on breakdown is 3248.11
+If the actual price is 3248.6666 expected results showing up on breakdown is 3248.67
+If the actual price is 3248.1111 expected results showing up on breakdown is 3248.11
 ```
 
 Prices Presenting should be rounded to the most appropriate integer WHEN
 
 *Other Places
 
-** If the actual price is 3248.6666 expected results showing up on website is 3249.
-** If the actual price is 3248.1111 expected results showing up on website is 3248.
+```python
+If the actual price is 3248.6666 expected results showing up on website is 3249.
+If the actual price is 3248.1111 expected results showing up on website is 3248.
+```
 
 * More details about pricing structure is [here](https://docs.google.com/document/d/1t1rrB1U9AqB2Nj-FinDJkpqf8C-1LwaUQVQBzHoSKn8/edit#heading=h.cu25qqsoqnue)
 
