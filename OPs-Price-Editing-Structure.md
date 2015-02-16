@@ -1,8 +1,8 @@
 #### 1. Price Component: 
-Price Component is a certain type of Price Entity used in our Price Model. Generally Speaking Each Price Component may have five parts: 
+Price Component is a certain type of Price Entity used in our Price Model. Generally Speaking Each Price Component may have six parts: 
 
-|getPrice|Markup|Total|Footnote|Commissionable|
-|-------|-------|-------|-------|-------|
+|getPrice|Markup|Total|Footnote|Commissionable|Delete|
+|-------|-------|-------|-------|-------|------|
 
 ```python
 Total = getPrice + Markup
