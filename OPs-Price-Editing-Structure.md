@@ -59,6 +59,9 @@ Commission of YLLY = Total(Gross Price + SUM(Total(Commissionable Price Componen
 Profit of YLLY = Commission of YLLY - Commission of Affiliate + SUM(Markups)
 ```
 
+p.s. Both YLLY and Affiliate Commission are editable PER BOOKING. 
+Commission Setting per booking OVERWRITES Commission Setting per Cruise OVERWRITES Default Commission Setting
+
 
 Open Image:  [Open Image](https://github.com/360youlun/youlun/wiki/assets/price.png)
 ![](https://github.com/360youlun/youlun/wiki/assets/price.png)
