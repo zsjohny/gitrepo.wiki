@@ -36,6 +36,7 @@ Breakdown Section: This Section can be different when LIVE or NOT. Price Compone
 |-------|------|
 
 * Addable:
+
 Breakdown Price Components can be added from dropdown list.
 
 p.s.Addins has no markup field
