@@ -1,10 +1,11 @@
 #### 1. Price Component: 
-Price Component is a certain type of Price Entity used in our Price Model. Generally Speaking Each Price Component may have five parts or less: 
+Price Component is a certain type of Price Entity used in our Price Model. Generally Speaking Each Price Component may have five parts: 
 
 |getPrice|Markup|Total|Footnote|Commissionable|
 |-------|-------|-------|-------|-------|
 
 For example: Cruise Fare, Gross Price, NCF, Taxes, Port Fess
+p.s.: Number of Parts can be different from each Price Component.For example Cruise Fare has no commissionable since we use Gross Price to calculate commission. Addins has no Markup sine itself is extra money will be charged, such as Bank wire transfer Fee.
 
 #### 2. Price Section: 
 Basic Section: This Section is always there no matter LIVE or NOT.
