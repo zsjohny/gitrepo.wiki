@@ -30,7 +30,7 @@ If the actual price is 3248.1111 expected results showing up on breakdown is 324
 
 Prices Presenting should be rounded to the most appropriate integer WHEN
 
-*Other Places
+* Other Places
 
 ```python
 If the actual price is 3248.6666 expected results showing up on website is 3249.
