@@ -57,7 +57,7 @@ MSC:
 
 ##### 6. Price Components to show 
 
-**Affiliate Price** - This is the price that shows to Affiliates:
+**Affiliate Price** - This is the price components that shows to Affiliates:
 ```python
 >>> Total(Cruise Fare) 
 >>> Total(NCF)
@@ -72,7 +72,7 @@ For example:
 >>> Total(Commission):
 ```
 
-**Customer Price** - Final price for Customer:
+**Customer Price** - Final Price components for Customer:
 ```python
 >>> Total(Cruise Fare) 
 >>> Total(Taxes)
