@@ -50,10 +50,10 @@ p.s.Addins has no markup field
 Total Price = Total(Cruise Fare) + Total(Breakdowns)
 ```
 ```python
-Commission of Affiliate = Total(Gross Price+SUM(Total(Commissionable Price Components)))*Affiliate Commission% + Fixed Affiliate Commission Value
+Commission of Affiliate = Total(Gross Price+SUM(Total(Commissionable Price Component)))*Affiliate Commission% + Fixed Affiliate Commission Value
 ```
 ```python
-Commission of YLLY = Total(Gross Price)*YLLY Commission% + Fixed YLLY Commission Value
+Commission of YLLY = Total(Gross Price + SUM(Total(Commissionable Price Component)))*YLLY Commission% + Fixed YLLY Commission Value
 ```
 ```python
 Profit of YLLY = Commission of YLLY - Commission of Affiliate + SUM(Markups)
