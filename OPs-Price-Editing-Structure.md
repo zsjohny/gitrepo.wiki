@@ -18,6 +18,10 @@ Basic Section: This Section is always there no matter LIVE or NOT. Below Price C
 |Cruise Fare|Gross Price|NCF|
 |-------|-------|-------|
 
+```python
+Cruise Fare = Gross Price + NCF
+```
+
 #### 3. Breakdown Section:
 Breakdown Section: This Section can be different when LIVE or NOT. Price Components of this section CAN be deleted.
 
