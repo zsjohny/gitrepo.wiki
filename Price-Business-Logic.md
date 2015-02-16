@@ -55,8 +55,7 @@ MSC:
 * **Tooltip** - Supplier Prices showing on WEB tooltip are all in USD and per cabin based on double-occupancy
 
 
-
-
+##### 6. Price Components to show 
 
 **Affiliate Price** - This is the price that shows to Affiliates:
 ```python
