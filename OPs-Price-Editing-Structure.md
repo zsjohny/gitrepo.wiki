@@ -38,9 +38,9 @@ Breakdown Section: This Section can be different when LIVE or NOT. Price Compone
 * Addable:
 Other Breakdown Price Components may be added from dropdown list:
 
-..* Shore Excursion
-..* Visa Fee
-..* Addins
+⋅⋅* Shore Excursion
+⋅⋅* Visa Fee
+⋅⋅* Addins
 p.s.Addins has no markup field
 
 #### 4. Settlement Section: 
