@@ -46,6 +46,12 @@ p.s.Addins has no markup field
 
 #### 4. Settlement Section: 
 
+By default for each Booking, 
+* YLLY Commissions are reading from http://en.ylly.com/admin/web/cruiseline/
+Affiliate Commissions are reading from http://en.ylly.com/admin/agency/affiliate/
+* However, Both YLLY and Affiliate Commission are still editable PER BOOKING. 
+Commission Setting per booking OVERWRITES Commission Setting per Cruise OVERWRITES Default Commission Settings
+
 ```python
 Total Price = Total(Cruise Fare) + Total(Breakdowns)
 ```
@@ -59,8 +65,8 @@ Commission of YLLY = Total(Gross Price + SUM(Total(Commissionable Price Componen
 Profit of YLLY = Commission of YLLY - Commission of Affiliate + SUM(Markups)
 ```
 
-p.s. Both YLLY and Affiliate Commission are editable PER BOOKING. 
-Commission Setting per booking OVERWRITES Commission Setting per Cruise OVERWRITES Default Commission Setting
+p.s.  
+
 
 
 Open Image:  [Open Image](https://github.com/360youlun/youlun/wiki/assets/price.png)
