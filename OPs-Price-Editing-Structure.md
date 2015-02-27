@@ -67,10 +67,10 @@ Profit of YLLY = Commission of YLLY - Commission of Affiliate + SUM(Markups)
 
 #### 5. Example: 
 Assumption: 
-* Commission for Affiliate A is 10%
-* Commission YLLY get from Cruise Line C is 15%
-* Here Affiliate A is booking a cruise from Cruise Line C
-* OPs found the best price from Tourico
+* Commission for Our Affiliate A is 10%
+* OPs found the best price from Supplier S, S is Tourico for example
+* Commission YLLY get from Tourico is 15%
+* Here Affiliate A is booking a cruise from Tourico, then...
 
 ```python
 Supplier Name: Tourico
