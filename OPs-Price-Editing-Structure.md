@@ -65,9 +65,26 @@ Commission of YLLY = Total(Gross Price + SUM(Total(Commissionable Price Componen
 Profit of YLLY = Commission of YLLY - Commission of Affiliate + SUM(Markups)
 ```
 
-p.s.  
+#### 5. Example: 
+Assumption: 
+Commission for Affiliate A is 10%
+Commission YLLY get from Cruise Line C is 15%
+Here Affiliate A is booking a cruise from Cruise Line C
+OPs found the best price from Tourico
 
+Supplier Name: Tourico
+Cruise Fare: 12345.00 + 200 = 12545.00
+NCF: 2000.00 + 200 = 2200.00
+Gross Price: 10345.00 + 0 = 10345.0
 
+Tax: 300.00 + 0 = 300.00
+Port Fee: 600.00 + 0 = 600.00
 
-Open Image:  [Open Image](https://github.com/360youlun/youlun/wiki/assets/price.png)
+Total Price : 12545.00 + 300.00 + 600.00 = 13445.00
+Commission of Affiliate : 10345.00 * 10% = 1034.50
+
+Commission of YLLY: 10345.00 * 15% = 1551.75
+Profit of YLLY: 1551.75 - 1034.50 + 200 = 717.25
+
+Price Editing Structure:  [Open Image](https://github.com/360youlun/youlun/wiki/assets/price.png)
 ![](https://github.com/360youlun/youlun/wiki/assets/price.png)
