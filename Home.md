@@ -48,6 +48,7 @@
 * [[Localization]]
 * [[Functional Tests]]
 * [[Event Tracing System]]
+* [[Design about Deck/Room Selection feature]]
 
 ## Internal APIs
 
