@@ -43,6 +43,7 @@ VendorInvalidResponseError | 500 | Invalid response from the vendor API |Data Co
 VendorUnavailableError | 500 | Couldn't connect to the vendor API | Data Connection Error|网络异常，请稍后重试。
 VendorTimeoutError | 500 | Vendor API request timeout | Data Connection Error|请求超时，请稍后重试。
 AjaxRequiredError | 400 | View has restriction, request must be XHR | Data Connection Error|请使用XHR请求。
+NoAdultPassengers | 400 | There is no a single adult in passenger list | At least one passenger is required | -
 
 Additional info to read:
 * http://www.django-rest-framework.org/api-guide/exceptions/
