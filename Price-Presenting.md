@@ -19,22 +19,28 @@ Price Breakdowns
 ```
 
 #### 2. Rounding
-Prices Presenting should be Round decimals to the nearest hundredth WHEN
-* ANY PRICE BREAKDOWNS
-* OPs Editing Price 
+##### Prices Presenting should be Round decimals to the nearest hundredth WHEN
+* ANY PRICE BREAKDOWNS(Confirmation Page, Successful Page, Booking Detail Page, Booking Summary Widget when breakdown)
+* OPs Editing Price(BS)
 
 ```python
-If the actual price is 3248.6666 expected results showing up on breakdown is 3248.67
-If the actual price is 3248.1111 expected results showing up on breakdown is 3248.11
+If the actual price from VT is 3248.00 expected results showing up on breakdown is 3248.00
+If the actual price from VT is 3248.60 expected results showing up on breakdown is 3248.60
+If the actual price from VT is 3248.66 expected results showing up on breakdown is 3248.66
+If the actual price from VT is 3248.6666... expected results showing up on breakdown is 3248.67
+If the actual price from VT is 3248.1111... expected results showing up on breakdown is 3248.11
 ```
 
-Prices Presenting should be rounded to the most appropriate integer WHEN
+##### Prices Presenting should be rounded up to integer WHEN
 
-* Other Places
+* Other Places(Cruise Search, Cruise Detail, Cabin Grade)
+
 
 ```python
+If the actual price is 3248.00 expected results showing up on website is 3248.
+If the actual price is 3248.01 expected results showing up on website is 3249.
 If the actual price is 3248.6666 expected results showing up on website is 3249.
-If the actual price is 3248.1111 expected results showing up on website is 3248.
+If the actual price is 3248.1111 expected results showing up on website is 3249.
 ```
 
 * More details about pricing structure is [here](https://docs.google.com/document/d/1t1rrB1U9AqB2Nj-FinDJkpqf8C-1LwaUQVQBzHoSKn8/edit#heading=h.cu25qqsoqnue)
