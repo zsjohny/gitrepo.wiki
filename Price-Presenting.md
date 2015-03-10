@@ -24,6 +24,7 @@ Price Breakdowns
 * OPs Editing Price(BS)
 
 ```python
+If the actual price from VT is 0 expected results showing up on breakdown is 0
 If the actual price from VT is 3248.00 expected results showing up on breakdown is 3248.00
 If the actual price from VT is 3248.60 expected results showing up on breakdown is 3248.60
 If the actual price from VT is 3248.66 expected results showing up on breakdown is 3248.66
