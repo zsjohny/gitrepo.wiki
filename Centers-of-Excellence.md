@@ -6,12 +6,20 @@ We've created a Trello boards that we can use for those meetings to track the di
 
 Each CoE may or may not have a Leader who will drive it.
 
+# Meetings Structure
+
+Each meeting is 1 hour long (or 30min?) and frequency is once per week.
+
+Meetings are conducted in [Lean Coffee](http://leancoffee.org/) format using a Trello board (for remote meetings) or paper if everyone is in the same room.
+See [A Guide to Lean Coffee](http://www.slideshare.net/mapitout/a-guide-to-lean-coffee-24300099).
+
 # Communities of Practice
 
 ## Front-End Developers
 
 Trello board: https://trello.com/b/f9d2daYG/coe-front-end-developers
-Meetings schedule: 
+
+Meetings schedule: TBD
 
 Members:
 
