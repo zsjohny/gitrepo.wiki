@@ -27,10 +27,13 @@
 
 * [[Team A]]
 * [[Team B]]
+* [[Centers of Excellence]]
 * [[Meetings schedule]]
 * [[Engineer On-boarding Process]]
 
 ## Technical Design
+
+* [[Live Pricing Tech Design]]
 
 ### Back-end (Django/Python)
 
