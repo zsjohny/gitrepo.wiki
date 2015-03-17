@@ -22,6 +22,38 @@ Also if necessary services can call modules responsible for the Business Logic b
 
 The idea behind Services is that we know their API (methods and arguments) and we know exactly what they will return, but the implementation is up to the service and can change in any way without changing the API and affecting other modules using it (ex: switch to another ORM/Storage, add/remove caching, etc).
 
+### ModelService
+
+There is a `ModelService` base class implemented to make our generic views more clear.
+For now it provides only one method `get_object` to return model instance and can be used in `DetailView`
+
+ModelService source: ... put a link here ...
+
+Example of service:
+```python
+class PackageService(ModelService):
+    """ Service to deal with Package-related data
+    """
+    class Meta:
+        model = Package
+        cache_job = cache.PackageDetailJob
+```
+View example:
+```python
+class PackageDetailPage(views_base.BaseDetail):
+    """
+    Package detail view
+    """
+    model = Package
+    template_name = 'packages/package_detail.html'
+    context_object_name = 'package'
+    service_class = PackageService
+    slug_field = 'package_id'
+    slug_url_kwarg = 'package_id'
+```
+
+TODO We need to refactor other services and views that has similar use-case
+
 ## Views, API Serializers, Mixins and Template Tags
 
 These are things that represent the View layer and are working with the request/response and contexts.
