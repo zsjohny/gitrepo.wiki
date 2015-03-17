@@ -27,7 +27,7 @@ The idea behind Services is that we know their API (methods and arguments) and w
 There is a `ModelService` base class implemented to make our generic views more clear.
 For now it provides only one method `get_object` to return model instance and can be used in `DetailView`
 
-ModelService source: ... put a link here ...
+ModelService source: https://github.com/360youlun/youlun/blob/develop/common/services.py#L52-L77
 
 Example of service:
 ```python
