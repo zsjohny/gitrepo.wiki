@@ -28,3 +28,19 @@ Members:
 * Marius
 * Ionel
 * Lucian
+
+## Python Developers
+
+Trello board: https://trello.com/b/tllkDt1u/coe-python-developers
+
+Meetings schedule: TBD
+
+Members:
+
+* Dmitry
+* Sergey
+* Ruslan
+* Renjith
+* Yuekui
+* Matt
+* Lucian
