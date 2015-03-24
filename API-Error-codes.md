@@ -39,7 +39,7 @@ LiveDataError | 500 | Something wrong with getting live prices | Data Connection
 LiveDataExpired | 410 | Live data expired, need to perform new VT requests | Data Connection Error| 实时数据已失效。
 GradeNotAvailable | 410 | Grade is not available for new amount of passengers |Data Connection Error| 实时数据已失效。
 VendorInternalServerError | 500 | Vendor server fails with HTTP Error 500 |Data Connection Error| 外部数据错误。
-VendorInvalidResponseError | 500 | Invalid response from the vendor API |Data Connection Error| 外部数据错误
+VendorInvalidResponseError | 500 | Invalid response from the vendor API |Data Connection Error| 外部数据错误。
 VendorUnavailableError | 500 | Couldn't connect to the vendor API | Data Connection Error|网络异常，请稍后重试。
 VendorTimeoutError | 500 | Vendor API request timeout | Data Connection Error|请求超时，请稍后重试。
 AjaxRequiredError | 400 | View has restriction, request must be XHR | Data Connection Error|请使用XHR请求。
