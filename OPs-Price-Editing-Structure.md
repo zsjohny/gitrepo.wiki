@@ -59,7 +59,7 @@ Total Price = Total(Cruise Fare) + Total(Breakdowns)
 Commission of Affiliate = (Total(Gross Price)+SUM(Total(Commissionable Price Components)))*Affiliate Commission% + Fixed Affiliate Commission Value
 ```
 ```python
-Commission of YLLY = (Gross Price+SUM(getPrice(Commissionable Price Components)))*Affiliate Commission% + Fixed Affiliate Commission Value
+Commission of YLLY = (getPrice(Gross Price)+SUM(getPrice(Commissionable Price Components)))*Affiliate Commission% + Fixed Affiliate Commission Value
 ```
 ```python
 Profit of YLLY = Commission of YLLY - Commission of Affiliate + SUM(Markups)
