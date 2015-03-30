@@ -52,6 +52,7 @@
 * [[Functional Tests]]
 * [[Event Tracing System]]
 * [[Design about Deck/Room Selection feature]]
+* [[Custom Icon Font]]
 
 ## Internal APIs
 
