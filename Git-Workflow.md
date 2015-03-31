@@ -59,6 +59,34 @@ These are used when we want to create a quick patch or fix for the current produ
 **NOTE**: For bug fixes that aren't urgent (hot) or are not related to the production code, follow the steps described on `Feature or User Story branches`, but use a different branch name prefix: `bug/`.
 
 # Git Commits
-
+We appreciate light commits with fewer changes if possible. We encourage to commit often (at least one commit in two hours of work).
+ 
 ## Commit message
+Ideally the commit messages should be seen as a work-log where a summary of what has been done is available.
+
+Use one line commit message and if possible no more than 70 characters. We're using `smart commit messages`, so that TargetProcess can automatically register working time directly on the card. The commit message should contain 3 parts: `#TP_ID COMMIT_MSG, TP_TIME`
+
+* TP_ID: TargetProcess Issue (Card) ID.
+* COMMIT_MSG: Meaningful message describing what you changed/added.
+* TP_TIME: The time you spent in hours.
+
+Examples:
+`#4857 Updated colour with LESS variable, time:0.1`
+`#4946 Added comparison operations for 'Number' type, time:1`
+`#1234 Added UTs for services, time:2`
+
 ## Merging commits
+- A merging commit cannot contain anything else beside the actual merge changes.
+- A merging commit that resolved some conflicts must contain the filenames where conflicts occurred.
+- Powerful tools mentioned above can help a lot with a visual way of resolving conflicts side-by-side.
+
+Example of commit messages for merging commits:
+`Merge remote-tracking branch 'remotes/origin/develop' into bug/BS/4787-fix-commission-layout`
+```
+Merge remote-tracking branch 'origin/bug/CBW/4376-missing-room-data' into bug/CBW/4376-missing-room-data
+
+Conflicts resolved:
+	applications/web/views_base.py
+        data/sql/empty_db.sql
+
+```
