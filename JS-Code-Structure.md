@@ -4,6 +4,28 @@
 
 * So far, we don't have too much heavy javascript logic in use globally, our custom code mainly located in `site.js`, basically, it is used for some initialization tasks, like the sticky header, responsive tabs, carousel and some Bootstrap scripts like dropdown and tooltips.
 
+## Structure convention
+We should have all JS files split into the following categories:
+* Core JS files `<!-- Core JS files -->`
+* Section JS files `<!-- Section JS files -->`
+* Page specific
+    * Page specific Core AngularJS files `<!-- Page specific Core AngularJS files -->`
+    * Page specific AngularJS files `<!-- Page specific AngularJS files -->`
+    * Page specific JS files `<!-- Page specific JS files -->`
+* External / Analytics JS files `<!-- External / Analytics JS files -->`
+* Sekizai Django CMS JS plugins `<!-- Sekizai Django CMS plugins -->`
+
+All files included in the above categories should be compressed (added between `{% compress js %}` blocks).
+Before starting to render the compressed blocks, we should have an HTML comment (the ones from the right hand side of the list items above) telling  us which is the category that comprises the JS files that are about to be included.
+
+Example:
+
+    <!-- Page specific Core AngularJS files -->
+    {% compress js %}
+        <script src="{{ STATIC_URL }}js/angular/1.3.0/angular.min.js"></script>
+        <script src="{{ STATIC_URL }}js/angular/1.3.0/angular-resource.min.js"></script>
+    {% endcompress %}`
+
 # AngularJS
 
 * Background
