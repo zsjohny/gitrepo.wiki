@@ -64,7 +64,8 @@ We appreciate light commits with fewer changes if possible. We encourage to comm
 ## Commit message
 Ideally the commit messages should be seen as a work-log where a summary of what has been done is available.
 
-Use one line commit message and if possible no more than 70 characters. We're using `smart commit messages`, so that TargetProcess can automatically register working time directly on the card. The commit message should contain 3 parts: `#TP_ID COMMIT_MSG, TP_TIME`
+Use one line commit message and if possible no more than 70 characters. We're using `smart commit messages`, so that TargetProcess can automatically register working time directly on the card. The commit message should contain 3 parts: 
+`#TP_ID COMMIT_MSG, TP_TIME`
 
 * TP_ID: TargetProcess Issue (Card) ID.
 * COMMIT_MSG: Meaningful message describing what you changed/added.
