@@ -15,6 +15,8 @@ We should have all JS files split into the following categories:
 * External / Analytics JS files `<!-- External / Analytics JS files -->`
 * Sekizai Django CMS JS plugins `<!-- Sekizai Django CMS plugins -->`
 
+We should have each of these categories compressed into a single JS files, so we'll have at most 7 compressed JS files o na page, at a time.
+
 All files included in the above categories should be compressed (added between `{% compress js %}` blocks).
 Before starting to render the compressed blocks, we should have an HTML comment (the ones from the right hand side of the list items above) telling  us which is the category that comprises the JS files that are about to be included.
 
