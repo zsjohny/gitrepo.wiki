@@ -86,7 +86,7 @@ Example of commit messages for merging commits:
 Merge remote-tracking branch 'origin/bug/CBW/4376-missing-room-data' into bug/CBW/4376-missing-room-data
 
 Conflicts resolved:
-	applications/web/views_base.py
-        data/sql/empty_db.sql
+    applications/web/views_base.py
+    data/sql/empty_db.sql
 
 ```
