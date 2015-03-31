@@ -81,7 +81,7 @@ Examples:
 - A merging commit cannot contain anything else beside the actual merge changes.
 - A merging commit that resolved some conflicts must contain the filenames where conflicts occurred.
 - Powerful tools mentioned above can help a lot with a visual way of resolving conflicts side-by-side.
-- When there is a need to merge another branch into yours, but there is still uncommitted work, you can commit or stash your work, then merge, maybe resolve conflicts, then commit the merge alone, so that you can continue working on an up-to-date branch. If you previously stash your work, now is the time to un-stash it and continue working on it.
+- When there is a need to merge another branch into yours, but there is still uncommitted work, you can commit or stash your work, then merge, maybe resolve conflicts, then commit the merge alone, so that you can continue working on your up-to-date branch. If you previously stashed your work, now is the time to un-stash it.
 
 Example of commit messages for merging commits:
 
