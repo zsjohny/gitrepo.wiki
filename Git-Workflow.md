@@ -4,40 +4,47 @@ We're using the gitflow workflow, but please be sure to read and understand the 
 - https://www.atlassian.com/git/tutorials/comparing-workflows/
 - http://nvie.com/posts/a-successful-git-branching-model/
 
-# Naming conventions
+# Git Branches
+We strongly recommend to use powerful tools we have available for branch management. e.g. SourceTree, PyCharm, GitHub website or app etc.
+
+## Naming conventions
 All our branches except **develop** and **master** should respect the following pattern:
 `{TYPE}/{TP_PROJECT_ID}/{TP_ID}-{NAME}`
 
 - TYPE: Branch type can be: feature, bug or hotfix.
-- TP_PROJECT_ID: [TargetProcess](https://youlun.tpondemand.com) Project ID (abbreviation).
+- TP_PROJECT_ID: [TargetProcess](https://youlun.tpondemand.com) Project ID (abbreviation) - all capital letters.
 - TP_ID: TargetProcess Issue (Card) ID.
 - NAME: A short and meaningful name describing branch's purpose.
 
-**Examples**:
+We're using `-` (hyphens) symbol between words and `/` (slash) symbol to separate type, project id and the name. Do not use any other symbols! We agreed to use only letters and numbers.
+
+Here are some examples:
+
 * feature/WEB/2990-basic-package-info
 * hotfix/API/3409-alternate-value-in-cruise-search
 * feature/ENG/712-web-models-refactoring
+* bug/WEB/789-header-style-fix
 
-# Develop branch
+## Develop branch
 This is our default integration branch.
 Each push on this branch triggers a [staging](http://staging.ylly.io) deploy with [jenkins](http://ci.ylly.io/).
 
-# Master branch
+## Master branch
 Our _production ready_ state code by convention is kept in this master branch.
 Each iteration, once a week, we release and merge develop into master, then deploy master to our production server. 
 
-# Feature and Bug branches
+## Feature and Bug branches
 These are commonly used for normal development purposes to create new features or to fix some bug(s) that aren't urgent to be deploy into production.
 
 ### How to use?
 1. Create a new branch from **develop**.
-2. Implement the Story, commit your work to **your** new branch.
+2. Implement the Story or fix the Bug, commit your work to **your** new branch.
 3. Push **your** branch to origin (remote).
 4. Create a pull request using github, so that other developers can review your code.
 5. If your branch can't be merged, due to merging conflicts, then merge **develop** into **your** branch, resolving conflicts on **your** branch and push.
 6. Merge **your** branch back into **develop** from github, once it passes the code review.
 
-# Hotfix branches
+## Hotfix branches
 These are used when we want to create a quick patch or fix for the current production code, that lives on **master** branch.
 
 ### How to use?
@@ -50,3 +57,8 @@ These are used when we want to create a quick patch or fix for the current produ
 7. Create a new pull request using github, but this time with the intention of merging into **develop** (the default option) then merge **your** branch into **develop** from github. Also, add a comment pointing out the pull request URL reviewed and approved that has been already merged into **master**.
 
 **NOTE**: For bug fixes that aren't urgent (hot) or are not related to the production code, follow the steps described on `Feature or User Story branches`, but use a different branch name prefix: `bug/`.
+
+# Git Commits
+
+## Commit message
+## Merging commits
