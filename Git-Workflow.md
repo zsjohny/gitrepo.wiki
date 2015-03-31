@@ -73,9 +73,9 @@ Use one line commit message and if possible no more than 70 characters. We're us
 * TP_TIME: The time you spent in hours.
 
 Examples:
-`#4857 Updated colour with LESS variable, time:0.1`
-`#4946 Added comparison operations for 'Number' type, time:1`
-`#1234 Added UTs for services, time:2`
+- `#4857 Updated colour with LESS variable, time:0.1`
+- `#4946 Added comparison operations for 'Number' type, time:1`
+- `#1234 Added UTs for services, time:2`
 
 ## Merging commits
 - A merging commit cannot contain anything else beside the actual merge changes.
@@ -83,6 +83,7 @@ Examples:
 - Powerful tools mentioned above can help a lot with a visual way of resolving conflicts side-by-side.
 
 Example of commit messages for merging commits:
+
 `Merge remote-tracking branch 'remotes/origin/develop' into bug/BS/4787-fix-commission-layout`
 ```
 Merge remote-tracking branch 'origin/bug/CBW/4376-missing-room-data' into bug/CBW/4376-missing-room-data
