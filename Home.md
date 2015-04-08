@@ -53,6 +53,7 @@
 * [[Event Tracing System]]
 * [[Design about Deck/Room Selection feature]]
 * [[Custom Icon Font]]
+* [[Technical Preparation for the Front-End of Our Site in Tomorrow]]
 
 ## Internal APIs
 
