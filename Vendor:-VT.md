@@ -113,6 +113,8 @@ We have a bunch of tasks scheduled, that are keeping our database up-to-date.
 * Cruise Itinerary
 * Outdated Sailings Removal
 
+Schedule configuration:
+https://github.com/360youlun/youlun/blob/develop/cruise2/settings/celery_conf.py
 
 _* A update - update sailings for next 12 months, B update - update sailing for next 6 month and for 12th-18th months. So we keeping in daily touch half a year of data, and 1.5 year data for in 2 days touch._
 
