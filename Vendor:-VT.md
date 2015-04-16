@@ -30,7 +30,7 @@ Our General Manager for Development & Support, Graeme Ogston, is working closely
 ```xml
 <?xml version="1.0"?>
 <request>
-  <auth username="bestours" password="cs71ds28" />
+  <auth username="xxxx" password="xxxx" />
   <method action="simplesearch" sitename="360youlun.site.***.net" currency="USD" status="Live" type="cruise">
     <searchdetail type="cruise" sid="20851" resultkey="default" adults="2" children="0" startdate="2015-12-01" enddate="2015-12-31"  sitename="360youlun.site.***.net">     
     </searchdetail>
