@@ -117,4 +117,9 @@ We have a bunch of tasks scheduled, that are keeping our database up-to-date.
 _* A update - update sailings for next 12 months, B update - update sailing for next 6 month and for 12th-18th months. So we keeping in daily touch half a year of data, and 1.5 year data for in 2 days touch._
 
 ## Manual Force Update
-In a case when we want to immediately update some data, that we are collecting with tasks, we can force update from Admin interface
+In a case when we want to immediately update some data, that we are collecting with tasks, we can force update from Admin interface.
+
+For **Cruises**, **Cruise Lines**, **Ships** and **Sailings** we have _Update action_, that allows manually update instance.
+
+Select objects, that you want to update, choose "Update selected" action
+![update action](http://s29.postimg.org/5hmip9v9j/cruise_update.png)
