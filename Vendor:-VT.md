@@ -119,7 +119,9 @@ _* A update - update sailings for next 12 months, B update - update sailing for 
 ## Manual Force Update
 In a case when we want to immediately update some data, that we are collecting with tasks, we can force update from Admin interface.
 
-For **Cruises**, **Cruise Lines**, **Ships** and **Sailings** we have _Update action_, that allows manually update instance.
+For **Cruises**, **Cruise Lines**, **Ships** and **Sailings** we have _Update action_, that allows to manually update instance.
 
 Select objects, that you want to update, choose "Update selected" action
 ![update action](http://s29.postimg.org/5hmip9v9j/cruise_update.png)
+
+On the Action page there is live data from VT. To confirm update press `Update` button on the bottom-left.
