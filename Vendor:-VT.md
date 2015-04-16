@@ -100,4 +100,17 @@ Here you don't have prices, though...
 ### Worker
 ![worker workflow](https://www.dropbox.com/s/xaiaj5nosvso0ig/search%20workflow.png?dl=1)
 
-# Force Data Update
+# Data Updates
+We have a bunch of tasks scheduled, that are keeping our database up-to-date.
+**Dayily** tasks:
+A/B Sailings and Prices update*
+
+**Weekly** tasks:
+Ship Content Update
+Cruise Line Update
+Region List Update
+Cruise Itinerary
+Outdated Sailings Removal
+
+
+* A update - update sailings for next 12 months, B update - update sailing for next 6 month and for 12th-18th months. So we keeping in daily touch half a year of data, and for 1.5 year data for in 2 days touch.
