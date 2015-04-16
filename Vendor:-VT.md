@@ -102,6 +102,7 @@ Here you don't have prices, though...
 
 # Data Updates
 We have a bunch of tasks scheduled, that are keeping our database up-to-date.
+
 **Dayily** tasks:
 * A/B Sailings and Prices update*
 
@@ -113,4 +114,4 @@ We have a bunch of tasks scheduled, that are keeping our database up-to-date.
 * Outdated Sailings Removal
 
 
-_* A update - update sailings for next 12 months, B update - update sailing for next 6 month and for 12th-18th months. So we keeping in daily touch half a year of data, and for 1.5 year data for in 2 days touch._
+_* A update - update sailings for next 12 months, B update - update sailing for next 6 month and for 12th-18th months. So we keeping in daily touch half a year of data, and 1.5 year data for in 2 days touch._
