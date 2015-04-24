@@ -26,8 +26,6 @@ The idea behind Services is that we know their API (methods and arguments) and w
 
 Services may have a modular structure of location, i.e. services are grouped together in separate modules, which in turn are grouped in a package named `services` within an application. An example of such structure is a services of the `web` application: https://github.com/360youlun/youlun/tree/develop/applications/web/services
 
-### Adding a new service
-
 If services have a modular structure of location, then it's desirable to share (in the `__init__` file of the ` <app> .services` package) all usable service-classes, for example: https://github.com/360youlun/youlun/blob/develop/applications/web/services/__init__.py . This will allow to access to a service-class without specifying a service-module, for example: `from applications.web.services import BookingService`.
 
 ### ModelService
