@@ -22,9 +22,11 @@ Also if necessary services can call modules responsible for the Business Logic b
 
 The idea behind Services is that we know their API (methods and arguments) and we know exactly what they will return, but the implementation is up to the service and can change in any way without changing the API and affecting other modules using it (ex: switch to another ORM/Storage, add/remove caching, etc).
 
-### Adding a new service
+### Structure of the location of services
 
 Services may have a modular structure of location, i.e. services are grouped together in separate modules, which in turn are grouped in a package named `services` within an application. An example of such structure is a services of the `web` application: https://github.com/360youlun/youlun/tree/develop/applications/web/services
+
+### Adding a new service
 
 ### ModelService
 
