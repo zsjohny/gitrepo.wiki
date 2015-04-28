@@ -1,6 +1,8 @@
 # [fit] Agile
 # [fit] Introduction
 
+^ [PDF available here](assets/agile/Agile-Introduction.pdf)
+
 ---
 
 # [fit] Life Before Agile
