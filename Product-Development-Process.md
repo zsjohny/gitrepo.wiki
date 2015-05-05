@@ -45,8 +45,7 @@ For all the User Stories that stay in the feature Acceptance Criteria should be 
 
 ## UX Phase
 
-Once a feature is ready UX Designer will review it and provide a UI Spec for the whole feature (and optionally specific stories).
-UX can be done for the whole Epic (all phases of a feature) upfront if necessary.
+See [UI/UX Process](https://github.com/360youlun/ui/wiki/UI-UX-Process) wiki
 
 ## Dev Ready
 
