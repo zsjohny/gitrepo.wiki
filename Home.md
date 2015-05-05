@@ -13,6 +13,7 @@
 ## Product documentation
 
 * [[Product Management]]
+* [[Product Development Process]]
 * [[Ongoing Product Structure (Nov 2014)]]
 * [[All About PRICE]]
 * [[SignUP and SignIN Flow]]
