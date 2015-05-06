@@ -5,6 +5,7 @@ To be able to generate jUnit xml reports we are using [grunt-contrib-jasmine](ht
 ### How it works?
 
 Run `./run_jasmine.sh`
+
 1. it is computing the spec runner html on the fly based on the `Gruntfile` configuration.
 2. it runs the spec runner with PhantomJS, in headless mode.
 3. it generates the xml reports in `reports/jasmine_report/` that are consumed by jenkins.
