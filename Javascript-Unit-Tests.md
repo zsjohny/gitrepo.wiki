@@ -17,7 +17,7 @@ So far there is support only for testing angular applications, but we should be 
 All angular applications must follow these conventions:
 
 * They are placed in `assets/js/angular/*` folders. Note that each django application has its own `assets` folder.
-* They have their own folder ending with `App`, e.g. `assets/js/angular/baseApp/` or `assets/js/angular/cruiseDetailApp/`
+* They have their own folder suffixed with `App`, e.g. `assets/js/angular/baseApp/` or `assets/js/angular/cruiseDetailApp/`
 * Their folders are camelCase.
 * Inside their folders they should contain the following files, even if they are empty: module.js, directives.js, controllers.js, services.js and filters.js.
 * Each angular app must have a `spec/` folder inside, where there are one or more jasmine spec files.
