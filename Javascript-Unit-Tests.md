@@ -23,7 +23,31 @@ All angular applications must follow these conventions:
 * Each angular app must have a `spec/` folder inside, where there are one or more jasmine spec files.
 * Each spec file is suffixed with `Spec`, e.g. `bookingPassengersApp.js`
 
-
+Example:
+```
+├── baseApp
+│   ├── controllers.js
+│   ├── directives.js
+│   ├── filters.js
+│   ├── module.js
+│   ├── services.js
+│   └── spec
+│       └── baseAppSpec.js
+├── bookingPassengersApp
+│   ├── controllers.js
+│   ├── directives.js
+│   ├── module.js
+│   ├── services.js
+│   └── spec
+│       └── bookingPassengersAppSpec.js
+├── bookingPriceBreakdownApp
+│   ├── controllers.js
+│   ├── directives.js
+│   ├── module.js
+│   ├── services.js
+│   └── spec
+│       └── bookingPriceBreakdownAppSpec.js
+```
 
 # Unit Tests
 
