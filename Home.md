@@ -50,6 +50,7 @@
 * [[CSS/LESS Code Structure]]
 * [[JS Code Structure]]
 * [[Localization]]
+* [[Javascript Unit Tests]
 * [[Functional Tests]]
 * [[Event Tracing System]]
 * [[Design about Deck/Room Selection feature]]
