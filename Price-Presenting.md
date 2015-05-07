@@ -56,4 +56,4 @@ If the actual price is 3248.1111 expected results showing up on website is 3249.
 Prices showing on WEB are all in RMB after applying the Exchange Rate 
 Setting has two levels
 * **Default:** in Django Admin Constance  › Config, applied when no Cruise Line Exchange Rate set.
-* **Cruise Line:** for each cruise line http://en.ylly.com/admin/web/cruiseline/
+* **Cruise Line:** for each cruise line WEB > Cruise Line
