@@ -50,3 +50,10 @@ If the actual price is 3248.1111 expected results showing up on website is 3249.
 * **"available"** - The price `value` is available and `value_formatted` is displayed to the end-user. (i.e. the price amount with currency).
 * **"sold"** - The price is not available (`value=0` or there is no price object) and `value_formatted` is displayed to the end-user. (i.e. "Sold out")
 * **"call"** - The Cruise Line for which the price is for has no pricing source i.e. `pricing_source="no_price"` so `value_formatted` is displayed to the end-user. (i.e. "Call" as a link to Online Booking form)
+
+##### 4. Exchange Rate
+
+* **Exchange Rate** - Prices showing on WEB are all in RMB after applying the Exchange Rate 
+Setting has two levels
+Default: in Django Admin Constance  › Config, applied when no Cruise Line Exchange Rate set.
+Cruise Line: for each cruise line http://en.ylly.com/admin/web/cruiseline/
