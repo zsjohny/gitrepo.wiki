@@ -67,3 +67,4 @@ Let's collect a bunch of tips and best practice we find as we experience with th
 * Write unit tests not functional tests, we're using selenium for that.
 * Our code won't have big functions (more than 10-15 lines) Instead we should split them.
 * Our functions _should_ have as less arguments as possible, so that it can be easily tested.
+* ... to be added more.
