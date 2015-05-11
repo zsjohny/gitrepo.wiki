@@ -58,3 +58,12 @@ Please follow [jasmine tutorial](http://jasmine.github.io/2.0/introduction.html)
 Also read important related topics from [angular docs](https://docs.angularjs.org/guide/unit-testing) such as separation of concerns.
 
 So, in general, if we develop taking into consideration that we need to unit test the code we write, usually we're going to be just fine. However TDD approach is the intended way to go.
+
+# Tips
+
+Let's collect a bunch of tips and best practice we find as we experience with this so that we are all on the same page.
+
+* Do separate the DOM manipulation from any other business logic.
+* Write unit tests not functional tests, we're using selenium for that.
+* Our code won't have big functions (more than 10-15 lines) Instead we should split them.
+* Our functions _should_ have as less arguments as possible, so that it can be easily tested.
