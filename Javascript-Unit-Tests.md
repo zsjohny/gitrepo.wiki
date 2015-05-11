@@ -51,4 +51,10 @@ Example:
 
 # Unit Tests
 
-# Advices
+We should implement our code in such a way that it is easy to test it as individual decoupled units, i.e. a unit test.
+
+Please follow (jasmine tutorial)[http://jasmine.github.io/2.0/introduction.html] to understand how this is working.
+
+Also read important related topics from (angular docs)[https://docs.angularjs.org/guide/unit-testing] as separation of concerns.
+
+So, in general, if we develop taking into consideration that we need to unit test the code we write, usually we're going to be just fine. However TDD approach is the intended way to go.
