@@ -9,6 +9,7 @@
 * [[Engineering Process]]
 * [[Quality Assurance]]
 * [[Git Workflow]]
+* [[A Quick way to generate migrations and empty_db.sql]]
 
 ## Product documentation
 
