@@ -1,0 +1,9 @@
+We use [Imgix](http://www.imgix.com/) for making images responsive. It's usage is slightly different from what can be seen in the examples due to the plugin's inability to process hidden images correctly.
+
+In order to make images responsive it's necessary to add a specific class to the element in question, regardless if it's a `div` or a `img`, depending on what you use it for:
+* **imgix-fluid-able** for images that have set height and width
+* **imgix-long-fluid-able** for images that only require width but may have varying height
+
+The class set will mark that element for responsive fetching, and prevent the image to be requested later, after the first time. This will prevent duplication of resources and maintain a low website size.
+
+We should take in to consideration the time at which the content is loaded. If an image type element (`div` or `img`) is added to the DOM later than runtime, or an images is not shown at runtime we should call `Youlun.imageSizeHandler.parseVisibleImgix()` whenever wee need to show a new element(for example when we switch tabs). 
