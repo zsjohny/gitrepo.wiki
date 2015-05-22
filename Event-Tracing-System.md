@@ -28,7 +28,7 @@
     
         `_hmt.push(['_trackEvent', Category, Action, Label, Value]);`
 
-        Baidu handle tracing tasks asynchonously inherently, anytime you want to trace some events, just `push` them in to array `_hmt`(already defined as a global variable besides Baidu Analytics code), once itself finished loading, it will handle those events already in the queue automatically.
+        Baidu handle tracing tasks asynchronously inherently, anytime you want to trace some events, just `push` them in to array `_hmt`(already defined as a global variable besides Baidu Analytics code), once itself finished loading, it will handle those events already in the queue automatically.
 
 # Adding Events
 
