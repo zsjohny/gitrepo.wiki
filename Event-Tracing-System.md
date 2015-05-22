@@ -22,7 +22,7 @@
 
         `ga("send", "event", Category, Action, Label, Value);`, as we already mentioned, Label and Value are optional, in our landing page, we used Label, but no Value.
 
-        When we are using Google Analytics, we'll have to wait for it's main script to be loaded before starting using it, also we can't exactly know when it will finish loading since it loads asynchonously, so if you want to handle tracing job manually, you need to check if `ga` is ready or not.
+        When we are using Google Analytics, we'll have to wait for it's main script to be loaded before starting using it, also we can't exactly know when it will finish loading since it loads asynchronously, so if you want to handle tracing job manually, you need to check if `ga` is ready or not.
 
     * In Baidu Analytics
     
