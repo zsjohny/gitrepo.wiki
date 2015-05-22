@@ -39,7 +39,7 @@ an attribute named `data-ga-category`, and attach tracing event for it.
 
     * Attach attribute `data-ga-event` to an DOM element to clarify which DOM event will be involved once a tracing event happened, this is an optional attribute, the default value "click" will be used as the DOM event if not defined.
         
-        * If `data-ga-event` got a value of `gaauto`, the wrapper will simply regard it as an tracing event that will be automatically triggered withour any user interactions involved. This often happens when the successfully loading of a page needs to be traced as an event.
+        * If `data-ga-event` got a value of `gaauto`, the wrapper will simply regard it as an tracing event that will be automatically triggered without any user interactions involved. This often happens when the successfully loading of a page needs to be traced as an event.
 
     * Attach attribute `data-ga-category` to a DOM element to represents for **Category** mentioned above, this is a required attribute.
 
