@@ -24,6 +24,5 @@ design used in heroku looks very nice and simple, so we can reuse it
 
 what we can have in our project:
 * `read` for external read-only views (cruises, sailing, packages, ships etc...) 
-* `read-protected` for external read-only user-specific views (`bookings/`, `bookings/<booking_id>/breakdown/`) 
-* `read-protected` for internal read-only user specific views (`users/current`) 
+* `read-protected` for external read-only user-specific views (`bookings/`, `bookings/<booking_id>/breakdown/`) and for internal read-only user specific views (`users/current`) 
 * `write` for internal write views (`newsletter/contacts/`, `users/confirm-email/`)
