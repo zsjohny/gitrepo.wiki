@@ -8,6 +8,7 @@
 
 * [[Engineering Process]]
 * [[Quality Assurance]]
+* [[Definition of Done]]
 * [[Git Workflow]]
 * [[A Quick way to generate migrations and empty_db.sql]]
 
