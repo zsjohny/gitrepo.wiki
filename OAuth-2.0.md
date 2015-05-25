@@ -32,6 +32,7 @@ what we can have in our project:
 ## Flows
 
 ### Mobile client wants to access endpoint within `read` scope:
+![OAuth2 Client Credentials Flow](http://docs.oracle.com/cd/E39820_01/doc.11121/gateway_docs/content/images/oauth/oauth_client_credentials_flow.png)
 
 1. Client sends a request to get the token:
 
@@ -63,6 +64,7 @@ what we can have in our project:
 3. Resource server will reject request (return 403) once token is expired. In this case client should request another token.
 
 ### Mobile client wants to access endpoint within `read-protected` scope (user-specific):
+![OAuth2 Password flow](https://docs.oracle.com/cd/E50612_01/doc.11122/oauth_guide/content/images/oauth/oauth_username_password_flow.png)
 
 1. Mobile client asks user to enter credentials (username/email and password)
 2. Mobile client requests a token.
