@@ -2,4 +2,4 @@
 
 For now just link to a Google Doc:
 
-https://docs.google.com/document/d/1nOqt8-POGHygaast_Z9z0GFs3SmlXX5Oyy0stNDgpt8/edit
+https://docs.google.com/document/d/1GqvCNfQzFKs8eOvcgl9K98_HoWrCT-n4p00RtQDMuNA/edit
