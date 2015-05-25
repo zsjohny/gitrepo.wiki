@@ -40,7 +40,7 @@ what we can have in our project:
  curl -X POST \ 
   -d "grant_type=client_credentials&scope=read" \ 
   -u "<client_id>:<client>" \
-  http://yl.dev/o/token/
+  http://yl.dev/oauth2/token/
   
  {
    "access_token": "R0QADMqQQjf2cHYHpAC0Jr5YmAsZFR", 
@@ -74,7 +74,7 @@ what we can have in our project:
     -d "grant_type=password&scope=read-protected& \
         client_id=<client_id>& \
         username=<username>&password=<password>" \ 
-    http://yl.dev/o/token/
+    http://yl.dev/oauth2/token/
 
   {
     "access_token": "GS0zttymJLXZlelUKA733wzQDAkiGx", 
@@ -92,7 +92,7 @@ that was retrieved during authorization access:
     -d "grant_type=refresh_token& \
         client_id=<client_id>& \
         refresh_token=28PGz1Vt3PfXxLOJFBKYIHTxMAOou9" \
-    http://yl.dev/o/token/
+    http://yl.dev/oauth2/token/
     
   {
     "access_token": "EciRoVkM8fiMJNUPqsT9EOBCyiXWEj", 
