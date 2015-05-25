@@ -35,27 +35,68 @@ what we can have in our project:
 
 1. Client sends a request to get the token:
 
-```
-curl -X POST \ 
+ ```
+ curl -X POST \ 
   -d "grant_type=client_credentials&scope=read" \ 
   -u "<client_id>:<client>" \
   http://yl.dev/o/token/
-
-{
+  
+ {
    "access_token": "R0QADMqQQjf2cHYHpAC0Jr5YmAsZFR", 
    "token_type": "Bearer", 
    "expires_in": 36000, 
    "scope": "read"
-}
-```
+  }
+  ```
 
-2 Client saves token somewhere in local storage and start requesting API resource. It should place retrieved token into a headers
+2. Client saves token somewhere in local storage and start requesting API resource. Token should be used inside `Authorization` header.
 
-```
-curl -X GET \
+  ```
+  curl -X GET \
    -H "Authorization: Bearer R0QADMqQQjf2cHYHpAC0Jr5YmAsZFR" \
    http://yl.dev/api/v1/packages/
 
-{"count": 12, "next": "http://yl.dev/api/v1/packages/?page=2", "previous": null, "results": [{"departure_date": "2015-07-28", "visible": true, "package_id": "1006305", "sales_end_date": "2015-04-24T04:00:00Z", ...
-}
-```
+  {"count": 12, "next": "http://yl.dev/api/v1/packages/?page=2", "previous": null, "results": [{"departure_date": "2015-07-28", "visible": true, "package_id": "1006305", "sales_end_date": "2015-04-24T04:00:00Z", ...
+  }
+  ```
+
+3. Resource server will reject request (return 403) once token is expired. In this case client should request another token.
+
+### Mobile client wants to access endpoint within `read-protected` scope (user-specific):
+
+1. Mobile client asks user to enter credentials (username/email and password)
+2. Mobile client requests a token.
+
+  ```
+  curl -X POST \ 
+    -d "grant_type=password&scope=read-protected& \
+        client_id=<client_id>& \
+        username=<username>&password=<password>" \ 
+    http://yl.dev/o/token/
+
+  {
+    "access_token": "GS0zttymJLXZlelUKA733wzQDAkiGx", 
+    "token_type": "Bearer", 
+    "expires_in": 36000, 
+    "refresh_token": "28PGz1Vt3PfXxLOJFBKYIHTxMAOou9", 
+    "scope": "read-protected"
+  }
+  ```
+3. Client saves token somewhere in local storage and start requesting API resource. Token should be used inside `Authorization` header.
+4. To refresh the token client should send request like with `refresh_token` 
+that was retrieved during authorization access:
+  ```
+  curl -X POST \
+    -d "grant_type=refresh_token& \
+        client_id=<client_id>& \
+        refresh_token=28PGz1Vt3PfXxLOJFBKYIHTxMAOou9" \
+    http://yl.dev/o/token/
+    
+  {
+    "access_token": "EciRoVkM8fiMJNUPqsT9EOBCyiXWEj", 
+    "token_type": "Bearer", 
+    "expires_in": 36000, 
+    "refresh_token": "zIp9LbVuzVAwmTIWSXddp1YKWMSykY", 
+    "scope": "read-protected"
+  }
+  ```
