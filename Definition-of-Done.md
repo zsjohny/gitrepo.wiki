@@ -12,6 +12,7 @@ Expand the definition of done to improve the quality of the product and the rele
 
 For a feature "Ready" means 100% groomed and ready for development.
 
+* Team assigned (CTO)
 * Feature switch created (PM)
 * User stories groomed (PM)
 * UI Spec attached (UX)
