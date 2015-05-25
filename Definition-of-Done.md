@@ -22,9 +22,9 @@ For a feature "Ready" means 100% groomed and ready for development.
 
 * All stories released (Dev)
 * No "must-fix" defects (QA)
-* Demo done
-* UAT done
-* Launched to the public
+* Demo done (PM)
+* UAT done (UX)
+* Launched to the public (PM+Marketing)
 
 # User Stories
 
