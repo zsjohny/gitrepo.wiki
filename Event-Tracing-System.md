@@ -55,10 +55,11 @@ an attribute named `data-ga-category`, and attach tracing event for it.
 
             `baidu_tracing_LPCPN1` represents for category 'LandingPage' plus action 'Click' plus label 'PageNav1', only use fullname when there are conflicts.
 
-        * Besides adding ids, you also need to go to Baidu Analytics control panel(account already included in passpack), and go to "网站中心(website center)" -> "事件转化目标(target events)" -> "新增事件转化目标(add target events)", from there you can add new target events from the ids aforementioned.
+        * Besides adding ids, you also need to go to Baidu Analytics control panel(account already included in passpack), and go to "网站中心(website center)" -> "事件转化目标(target events)" -> "新增事件转化目标(add target events)", from there you can add new target events from the ids aforementioned in two ways:
 
-            ![](https://github.com/360youlun/youlun/wiki/assets/adding_tracing_events_in_baidu_analytics/1.png)
-            ![](https://github.com/360youlun/youlun/wiki/assets/adding_tracing_events_in_baidu_analytics/2.png)
+            * "手动添加": Manually add it through the form baidu provided, you need to provide the ids for the elements to be tracked, also, category, label and action info.
+
+            * "自动添加": Let baidu provide a living preview of the page which you want to add tracking events for, and you can select the elements on that page and add events for them.
 
     * Finally, for events triggered by user you'll get something like this:
 
