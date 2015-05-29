@@ -29,7 +29,11 @@ Before features development starts we need to "groom" them to make sure they are
 
 * New (Todo)
 * Planned
+* Research
+* Grooming
 * UX Phase
+* Review
+* Estimation
 * Dev Ready
 
 ## Feature Research
@@ -47,9 +51,32 @@ For all the User Stories that stay in the feature Acceptance Criteria should be 
 
 See [UI/UX Process](https://github.com/360youlun/ui/wiki/UI-UX-Process) wiki
 
+## Review
+
+To ensure the quality of product requirements before estimation each feature should be peer-reviewed.
+Requirements should be complete, logical, consistent and can be interpreted in only one way.
+
+### Review checklist:
+
+* Feature description is clear and complete
+* Feature switch added (if needed)
+* UI-spec attached
+* UI-spec makes sense (clear, logical and complete)
+* UI-spec doesn't conflict with Acceptance Criteria
+* All stories are groomed
+* All Acceptance Criteria make sense (logical, existing context, clear outcome, specification by example)
+* Acceptance Criteria don't conflict with UI-spec
+* All stories follow the [INVEST](http://guide.agilealliance.org/guide/invest.html) principle (Important!)
+
+## Estimation
+
+Estimation is organized by PM with the whole team to make sure all the stories are split and estimated and the whole team is clear on the requirements.
+
 ## Dev Ready
 
 After UX Phase and a review with the Dev team (or CTO) a feature is considered Dev Ready and will be developed by the assigned team when it's on the top of the features backlog.
+
+Before we move a feature to this state we need to check off all the items in [Definition of Ready](https://github.com/360youlun/youlun/wiki/Definition-of-Done#definition-of-ready) checklist.
 
 # Features and Teams
 
@@ -66,3 +93,17 @@ When a team is ready to start a new feature they take the one on top of the feat
 Once a team starts working on the feature they focus on that feature only (or two features maximum at the same time) to deliver the stories as soon as possible and switch to the next feature.
 When all user stories from the feature are Done and no must-fix defects left the feature should be demoed to stakeholders and considered Done.
 After that the team can switch to the next feature.
+
+# Feature Testing
+
+After all User Stories are Released we need to do the following testing and collect feedback before we can launch it:
+
+* QA Regression
+* UAT (User-Acceptance Testing)
+* Demo to Stakeholders and the Company
+
+# Launchpad
+
+When feature is ready to launch we move it to Launchpad where it's waiting to be unveiled to the public by PM (using a feature switch).
+
+Before we can launch a feature we need to check off all the items in [Definition of Done](https://github.com/360youlun/youlun/wiki/Definition-of-Done#definition-of-done) checklist.
