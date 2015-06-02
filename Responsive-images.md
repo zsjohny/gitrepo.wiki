@@ -19,3 +19,7 @@ At this moment we are not supporting ad-hoc variations in size of a currently lo
 1. Add one of the two classes to the element you want to be responsive `imgix-fluid-able` `imgix-long-fluid-able`
 2. Add `data-src` attribute with the original url of the image. We should remove `src` tags and background images in order to prevent duplicat fetches for the same image.
 3. Call `Youlun.imageSizeHandler.parseVisibleImgix()` when the image should be shown. This does not have to be done for images that are visible and and added before DOM ready.
+
+## Testing on staging and local
+
+In order to preview images on staging and local one must first add the `ENG_FORCE_HTTP_FALLBACK_DOMAIN` waffle switch. Upon setting the switch to `on` the user will be able to see media images in imgix placeholders. The side-effect of activating the switch is that localy uploaded media images won't work.
