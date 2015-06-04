@@ -35,3 +35,4 @@ For a feature "Ready" means 100% groomed and ready for development.
 * Tests passed (Dev+CI)
 * No "must-fix" defects (QA)
 * Deployed to production (Dev)
+* Accepted by PM (PM)
