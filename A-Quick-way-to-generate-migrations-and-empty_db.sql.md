@@ -7,4 +7,5 @@
 6. {select yes to create test db}
 
 #if you want test data in cruise db
-1. python manage.py devdata --action push --populate --settings=cruise2.settings.dev
+1. python manage.py rebuild_index
+2. python manage.py devdata --action push --populate --settings=cruise2.settings.dev
