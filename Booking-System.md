@@ -25,9 +25,7 @@
 |Settings| ✔ | ✔ | ✔ |  |  |
 |Financial Control| ✔ | ✔ | ✔ |  |  |
 
+### BOOKING MATRIX
+* **Booking Request**
+* **Booking Request**
 
-
-```python
-Cruise Fare = Gross Price + NCF
-```
-##### 3. Commission 
