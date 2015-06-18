@@ -1,5 +1,6 @@
-# Booking System 
-### Roles
+# BOOKING SYSTEM
+
+### ROLES
 #### 1.External
 
 * **Supplier**: The one that supplies goods to YLLY, for example packages.
@@ -11,13 +12,10 @@
 * **Operator**: Staff of YLLY, following up ALL bookings.
 * **Operation Manager**: Staff of YLLY, Manager of All Operators.
 
-##### 1. Supplier Price 
-Supplier price(Sprice) is the total price from the Supplier(Cruise Line) Directly, it will contain everything that it can contain from the supplier at each stage, and it will be in the Currency returned from the Supplier as well. But the supplier may not provide part of the taxes, then Sprice will not contain taxes. I.E. Sprice always contains Cruise Fare, may or may not contain Taxes, Port Fees or other Fees however, depends on the Suppilier.
+### USERS & VIEW 
 
-##### 2. Cruise Fare - including two parts: 
-
-* **Non-Commissionable Fare** - Non-Commissionable Fare (NCF) is part of the Cruise Fare, and it is not Commissionable. 
-* **Gross Price** - Gross Price is another part of the Cruise Fare, and it is Commissionable. 
+||Supplier|Agent|Partner|Operator|OPM|
+|-------|-------|-------|-------|-------|-------|
 
 ```python
 Cruise Fare = Gross Price + NCF
