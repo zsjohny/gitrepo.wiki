@@ -15,9 +15,9 @@
 ### USERS & VIEW 
 
 ||Supplier|Agent|Partner|Operator|OPM|
+|-------|-------|-------|-------|-------|-------|
 |Dashboard| ✔ | ✔ | ✔ | ✔ | ✔ |
 |Cruises|  | ✔ | |  |  |
-|-------|-------|-------|-------|-------|-------|
 
 ```python
 Cruise Fare = Gross Price + NCF
