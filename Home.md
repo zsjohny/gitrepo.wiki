@@ -19,6 +19,7 @@
 * [[Ongoing Product Structure (Nov 2014)]]
 * [[All About PRICE]]
 * [[SignUP and SignIN Flow]]
+* [[Booking System]]
 
 ## Guidelines
 
