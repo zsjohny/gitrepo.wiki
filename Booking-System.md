@@ -18,6 +18,14 @@
 |-------|-------|-------|-------|-------|-------|
 |Dashboard| ✔ | ✔ | ✔ | ✔ | ✔ |
 |Cruises|  | ✔ | |  |  |
+|Packages|  | ✔ | |  |  |
+|Bookings|  | ✔ | ✔ | ✔ | ✔ |
+|PMS| ✔ |  |  |  |  |
+|Orders| ✔ |  |  |  |  |
+|Settings| ✔ | ✔ | ✔ |  |  |
+|Financial Control| ✔ | ✔ | ✔ |  |  |
+
+
 
 ```python
 Cruise Fare = Gross Price + NCF
