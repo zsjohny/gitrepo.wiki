@@ -13,16 +13,16 @@
 
 ### USERS & VIEW 
 
-||Supplier|Agent|Partner|Operator|OPM|
-|-------|-------|-------|-------|-------|-------|
-|Dashboard| ✔ | ✔ | ✔ | ✔ | ✔ |
-|Cruises|  | ✔ | |  |  |
-|Packages|  | ✔ | |  |  |
-|Bookings|  | ✔ | ✔ | ✔ | ✔ |
+||Supplier|Agent|Operator|OPM|
+|-------|-------|-------|-------|-------|
+|Dashboard| ✔ | ✔ | ✔ | ✔ |
+|Cruises|  | ✔ |  |  |
+|Packages|  | ✔ |  |  |
+|Bookings|  | ✔ | ✔ | ✔ |
 |PMS| ✔ |  |  |  |  |
 |Orders| ✔ |  |  |  |  |
-|Settings| ✔ | ✔ | ✔ |  |  |
-|Financial Control| ✔ | ✔ | ✔ |  |  |
+|Settings| ✔ | ✔ |  |  |
+|Financial Control| ✔ | ✔ |  |  |
 
 ### BOOKING MATRIX
 * **Booking Request**
