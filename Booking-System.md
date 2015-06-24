@@ -4,7 +4,7 @@
 #### 1.External
 
 * **Supplier**: The one that supplies goods to YLLY, for example packages.
-* **Agent**:    The one that purchases products from YLLY, for example cruises and packages, resell to his end-users.
+* **Agency**:    The one that purchases products from YLLY, for example cruises and packages, resell to his end-users.
 
 #### 2.Internal 
 
