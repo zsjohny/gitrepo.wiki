@@ -24,7 +24,4 @@
 |Settings| ✔ | ✔ |  |  |
 |Financial Control| ✔ | ✔ |  |  |
 
-### BOOKING MATRIX
-* **Booking Request**
-* **Booking Request**
 
