@@ -76,11 +76,11 @@
 
 ### Podcasts
 
-* [Podcasts/SE Radio]
+* [SE Radio]
 
 ### Videos
 
-* [Videos/Clean Coders]
+* [Clean Coders]
 
 ***
 
