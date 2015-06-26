@@ -77,6 +77,7 @@
 ### Podcasts
 
 * [[SE Radio]]
+* [[Talk Python To Me]]
 
 ### Videos
 
