@@ -4,6 +4,8 @@
 
 * [[Engineering Team Overview and Structure]]
 
+***
+
 ## Process documentation
 
 * [[Engineering Process]]
@@ -11,6 +13,8 @@
 * [[Definition of Done]]
 * [[Git Workflow]]
 * [[A Quick way to generate migrations and empty_db.sql]]
+
+***
 
 ## Product documentation
 
@@ -21,11 +25,15 @@
 * [[SignUP and SignIN Flow]]
 * [[Booking System]]
 
+***
+
 ## Guidelines
 
 * [Visual Guideline](https://github.com/360youlun/ui/wiki/Visual-Guideline)
 * [[Security Guidelines]]
 * [[Mobile App Installation Guideline (For Internal User)]]
+
+***
 
 ## Team practices
 
@@ -34,6 +42,8 @@
 * [[Centers of Excellence]]
 * [[Meetings schedule]]
 * [[Engineer On-boarding Process]]
+
+***
 
 ## Technical Design
 
@@ -60,10 +70,26 @@
 * [[Custom Icon Font]]
 * [[Technical Preparation for the Front-End of Our Site in Tomorrow]]
 
+***
+
+## Knowledge Sharing
+
+### Podcasts
+
+* [Podcasts/SE Radio]
+
+### Videos
+
+* [Videos/Clean Coders]
+
+***
+
 ## Internal APIs
 
 * [[API-Error-codes]]
 * [[ OAuth 2.0 ]]
+
+***
 
 ## External APIs
 
@@ -76,3 +102,5 @@
 
 * [[MSC Cruises]]
 * [[NCL/Star]]
+
+***
