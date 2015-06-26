@@ -47,15 +47,13 @@ MSC:
         </breakdown>
 ```
 
-##### 4. Exchange Rate
 
-* **Exchange Rate** - Prices showing on WEB are all in RMB after applying the Exchange Rate Setting in Django Admin Constance  › Config.
 
-##### 5. Tooltip
+##### 4. Tooltip
 * **Tooltip** - Supplier Prices showing on WEB tooltip are all in USD and per cabin based on double-occupancy
 
 
-##### 6. Price Components to show 
+##### 5. Price Components to show 
 
 **Affiliate Price** - This is the price components that shows to Affiliates:
 ```python

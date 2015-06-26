@@ -22,13 +22,13 @@
 
         `ga("send", "event", Category, Action, Label, Value);`, as we already mentioned, Label and Value are optional, in our landing page, we used Label, but no Value.
 
-        When we are using Google Analytics, we'll have to wait for it's main script to be loaded before starting using it, also we can't exactly know when it will finish loading since it loads asynchonously, so if you want to handle tracing job manually, you need to check if `ga` is ready or not.
+        When we are using Google Analytics, we'll have to wait for it's main script to be loaded before starting using it, also we can't exactly know when it will finish loading since it loads asynchronously, so if you want to handle tracing job manually, you need to check if `ga` is ready or not.
 
     * In Baidu Analytics
     
         `_hmt.push(['_trackEvent', Category, Action, Label, Value]);`
 
-        Baidu handle tracing tasks asynchonously inherently, anytime you want to trace some events, just `push` them in to array `_hmt`(already defined as a global variable besides Baidu Analytics code), once itself finished loading, it will handle those events already in the queue automatically.
+        Baidu handle tracing tasks asynchronously inherently, anytime you want to trace some events, just `push` them in to array `_hmt`(already defined as a global variable besides Baidu Analytics code), once itself finished loading, it will handle those events already in the queue automatically.
 
 # Adding Events
 
@@ -39,7 +39,7 @@ an attribute named `data-ga-category`, and attach tracing event for it.
 
     * Attach attribute `data-ga-event` to an DOM element to clarify which DOM event will be involved once a tracing event happened, this is an optional attribute, the default value "click" will be used as the DOM event if not defined.
         
-        * If `data-ga-event` got a value of `gaauto`, the wrapper will simply regard it as an tracing event that will be automatically triggered withour any user interactions involved. This often happens when the successfully loading of a page needs to be traced as an event.
+        * If `data-ga-event` got a value of `gaauto`, the wrapper will simply regard it as an tracing event that will be automatically triggered without any user interactions involved. This often happens when the successfully loading of a page needs to be traced as an event.
 
     * Attach attribute `data-ga-category` to a DOM element to represents for **Category** mentioned above, this is a required attribute.
 
@@ -55,10 +55,11 @@ an attribute named `data-ga-category`, and attach tracing event for it.
 
             `baidu_tracing_LPCPN1` represents for category 'LandingPage' plus action 'Click' plus label 'PageNav1', only use fullname when there are conflicts.
 
-        * Besides adding ids, you also need to go to Baidu Analytics control panel(account already included in passpack), and go to "网站中心(website center)" -> "事件转化目标(target events)" -> "新增事件转化目标(add target events)", from there you can add new target events from the ids aforementioned.
+        * Besides adding ids, you also need to go to Baidu Analytics control panel(account already included in passpack), and go to "网站中心(website center)" -> "事件转化目标(target events)" -> "新增事件转化目标(add target events)", from there you can add new target events from the ids aforementioned in two ways:
 
-            ![](https://github.com/360youlun/youlun/wiki/assets/adding_tracing_events_in_baidu_analytics/1.png)
-            ![](https://github.com/360youlun/youlun/wiki/assets/adding_tracing_events_in_baidu_analytics/2.png)
+            * "手动添加": Manually add it through the form baidu provided, you need to provide the ids for the elements to be tracked, also, category, label and action info.
+
+            * "自动添加": Let baidu provide a living preview of the page which you want to add tracking events for, and you can select the elements on that page and add events for them.
 
     * Finally, for events triggered by user you'll get something like this:
 
