@@ -22,6 +22,6 @@
 |PMS| ✔ |  |  |  |  |
 |Orders| ✔ |  |  |  |  |
 |Settings| ✔ | ✔ |  |  |
-|Financial Control| ✔ | ✔ |  |  |
+|Financial Control|  | ✔ |  |  |
 
 
