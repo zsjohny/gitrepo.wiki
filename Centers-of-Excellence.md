@@ -19,28 +19,45 @@ See [A Guide to Lean Coffee](http://www.slideshare.net/mapitout/a-guide-to-lean-
 
 Trello board: https://trello.com/b/f9d2daYG/coe-front-end-developers
 
-Meetings schedule: TBD
+Meetings schedule: Every Friday at 5:30pm (CST)
 
 Members:
 
+* Lucian (facilitator)
 * Dylan
-* Mark
+* Max
 * Marius
 * Ionel
-* Lucian
+* Smite?
+* Toby?
 
 ## Python Developers
 
 Trello board: https://trello.com/b/tllkDt1u/coe-python-developers
 
-Meetings schedule: TBD
+Meetings schedule: Every Thursday at 5:30pm (CST)
 
 Members:
 
-* Dmitry
+* Dmitry (facilitator)
 * Sergey
+* Max
+* Alex
 * Ruslan
 * Renjith
+* Sreekanth
 * Yuekui
 * Matt
 * Lucian
+
+## Agile
+
+Trello board: https://trello.com/b/xYKdVdzH/coe-agile
+
+Meetings schedule: Every Wednesday at 5:30pm (CST)
+
+Members:
+
+* Evgeny (facilitator)
+* Every Scrum Master (Lucian, Yuekui, Jubel)
+* Anyone else...
