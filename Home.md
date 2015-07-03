@@ -82,6 +82,7 @@
 ### Videos
 
 * [[Clean Coders]]
+* [[Agile Conferences]]
 
 ***
 
