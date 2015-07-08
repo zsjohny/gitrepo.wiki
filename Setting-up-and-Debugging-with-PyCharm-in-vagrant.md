@@ -72,23 +72,10 @@ Happy debugging!
 
 ### Environment preparation
 
-* Open a terminal let's have our vagrant box up & running, by executing: `yl up`
-* Make sure your `/etc/ssh/ssh_config` on your machine contains the following:
-```
-ForwardX11Trusted yes
-ForwardX11Timeout 1200
-```
-* Go inside the vagrant box easily by running `yl ssh`
-* Install `sudo apt-get install xserver-xephyr`
-* Make sure inside your vagrant box the `/etc/ssh/ssh_config` contains the following:
-```
-ForwardX11 yes
-ForwardX11Trusted yes
-```
-* To be sure it's actually in effect run `sudo service ssh restart`
-* Close the ssh session with your vagrant. Execute `exit`
-* Now let's start a ssh session where X server is forwarded, so that you will be able to see automated tests live on browser. Run `ssh vagrant@127.0.0.1 -p 2222 -X` and as password use `vagrant`.
-* `cd ~/workspace/youlun`. Virtualenv inside vagrant box should be already activated. You should see that `(virtualenv)` in front of your shell prompt.
+It was already taken care by Devops. You just need to have the vagrant up `yl start`.
+Note: xquartz X11 should be already installed on your machine via dev env init procedure. Check your `DISPLAY` env var, it should be something like this:
+
+`/private/tmp/com.apple.launchd.0gfQmjR9Bl/org.macosforge.xquartz:0`
 
 ### Test data preparation
 
