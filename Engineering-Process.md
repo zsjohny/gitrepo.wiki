@@ -104,6 +104,8 @@ If you want a specific person to review your code mention her/him in your PR. Fo
 
 
 [add the figure here]
+![Review Request](diagrams/ReviewRequest.png)
+
 
 
 ## Code Quality
@@ -179,6 +181,7 @@ def public_fn_with_sphinxy_docstring(name, state=None):
 Generated documentation:
 
 [add the figure here]
+![document](diagrams/DocGen.png)
 
 Refactoring example:
 
@@ -279,7 +282,7 @@ Selenium tests are ran headless with firefox! The environment is already availab
 
 Inherit your test class from SimpleTestCase, as much as possible, since we don’t need any DB access, because the server and DB are already set, up & running. Here are typical setUp and tearDown:
 
-![TestCase](diagrams/TestCase)
+![TestCase](diagrams/TestCase.png)
 
 When there is required an action that refreshes the page, you’d like to use WebDriverWait, take a look [here](https://docs.djangoproject.com/en/dev/topics/testing/tools/).
 
@@ -326,7 +329,7 @@ Now this testcase is able to be run in vagrant from PyCharm.
 
 Notice the dropdown of run targets from top right. Use that to Run/Debug choose other run targets.
 
-![run targets](diagrams/RunTargets)
+![run targets](diagrams/RunTargets.png)
 
 ### Books to Read
 * [Clean Code](http://www.amazon.com/Robert-Martin-Clean-Code-Collection-ebook/dp/B00666M59G/ref=sr_1_2?ie=UTF8&qid=1404100501&sr=8-2&keywords=clean+code) ([PDF](http://www.tud.ttu.ee/im/Kaarel.Allik/JOOP/Clean_Code_-_A_Handbook_of_Agile_Software_Craftsmanship.pdf), +The Clean Coder)
@@ -334,7 +337,7 @@ Notice the dropdown of run targets from top right. Use that to Run/Debug choose 
 * [Refactoring: Improving the Design of Existing Code](http://www.amazon.com/Refactoring-Improving-Existing-Addison-Wesley-Technology-ebook/dp/B007WTFWJ6/ref=sr_1_1?ie=UTF8&qid=1404100572&sr=8-1&keywords=refactor)
 * [Domain-Driven Design](http://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software-ebook/dp/B00794TAUG/ref=sr_1_12?ie=UTF8&qid=1404106245&sr=8-12&keywords=kent+beck)
 * [Working Effectively with Legacy Code](http://www.amazon.com/Working-Effectively-Legacy-Robert-Martin-ebook/dp/B005OYHF0A/ref=pd_sim_kstore_2?ie=UTF8&refRID=04HR3EE48G3FWWX0EKXN)
-* [Two Scoops of Django](http://twoscoopspress.org/products/two-scoops-of-django-1-6) ([v1.5 PDF](https://www.dropbox.com/s/io7vcyxh0cafkxr/Two%20Scoops%20of%20Django%20-%201.5.zip])
+* [Two Scoops of Django](http://twoscoopspress.org/products/two-scoops-of-django-1-6) ([v1.5 PDF](https://www.dropbox.com/s/io7vcyxh0cafkxr/Two%20Scoops%20of%20Django%20-%201.5.zip]))
 
 
 ### Django/Python Podcasts
