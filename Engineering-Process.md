@@ -62,3 +62,10 @@ You can (and should) use Target Process git integration in your commit messages 
 you’re working on and time spent. For example:
 
 `#323 Docstrings fixed time:1 comment:have a look at this refactoring`
+
+## Code Review
+
+We should always review each other’s code, usually within the same team.
+
+When you create a pull-request (PR) provide the TargetProcess (TP) link and a link where your branch can be tested onto your personal staging environment. Then assign it to the appropriate senior:
+
