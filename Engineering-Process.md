@@ -103,7 +103,7 @@ You should merge on GitHub, so if there are conflicts merge develop into your fe
 If you want a specific person to review your code mention her/him in your PR. For example in DevOps team if Andrii creates a PR he assigns it to the TL but instead of posting in the team channel can just mention Marius:
 
 
-[add the figure here]
+
 ![Review Request](diagrams/ReviewRequest.png)
 
 
@@ -180,7 +180,7 @@ def public_fn_with_sphinxy_docstring(name, state=None):
 
 Generated documentation:
 
-[add the figure here]
+
 ![document](diagrams/DocGen.png)
 
 Refactoring example:
