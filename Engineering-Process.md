@@ -69,3 +69,38 @@ We should always review each other’s code, usually within the same team.
 
 When you create a pull-request (PR) provide the TargetProcess (TP) link and a link where your branch can be tested onto your personal staging environment. Then assign it to the appropriate senior:
 
+* Sergey - [light-it](https://github.com/light-it)
+* Dmitriy - [magicjohnson](https://github.com/magicjohnson)
+* Lucian - [lucianovici](https://github.com/Lucianovici)
+
+Reviewer’s checklist:
+* Unit and/or Functional Tests are provided and passes for the new or adjusted code.
+* All tests are passing on that branch. We’re using github comment triggers:
+ - ok to test
+ - ok to FT
+ - ok to AT
+* Good design (approach, code structure, naming conventions).
+* [DRY](http://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
+* i18n: Any text displayed to the end user must be translated.
+* Clean code and meaningful names.
+* Verify that functionality and UI/UX are as specified. (onto owner’s personal staging env)
+
+Reviewer will mark PR (set label) after review as:
+
+* ‘reviewed’ if further fixes are needed, (implies adding comments).
+* ‘ready to merge’ if everything seems to be OK. 
+* Reviewer can also merge PRs, if 100% confident that the code is following the standards mentioned above.
+
+‘reviewed’ PR needs to be handled by the owner and only when all the suggestions and questions are taking into consideration (fixed/answered/clarified) the owner can mark the PR as ‘need review’. After that the reviewer will know to do a final code review.
+
+Even if it’s not ideal the process can be repeated as many times as necessary.
+
+A final review will be performed by our top manager, Evgeny - [littlepea](https://github.com/littlepea), who can filter PRs by ‘ready to merge’ label. Additional comments may be added, but if everything is fine, he will merge it or approve for merging (then you can merge it yourself).
+
+You should merge on GitHub, so if there are conflicts merge develop into your feature branch first, resolve conflicts on your branch and then merge your PR on GitHub. 
+
+If you want a specific person to review your code mention her/him in your PR. For example in DevOps team if Andrii creates a PR he assigns it to the TL but instead of posting in the team channel can just mention Marius:
+
+[add the figure here]
+
+
