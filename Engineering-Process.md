@@ -131,30 +131,21 @@ Even better is to follow the Google Python Style Guide which has all the rules o
 We integrated **grunt-lesslint** tool to check quality of less files.
 Installation steps:
 
-Installation steps:
-
 1. install nodejs (npm)
-
 ```
 $ brew install node (for OS X users)
 $ sudo apt-get install npm (for Ubuntu users)
 ```
 1. install grunt-cli:
-
 ```
 	$ sudo npm install -g grunt-cli
 ```
-
 1. install grunt-lesslint and dependencies:
-
 ```
 	$ cd <youlun repo>
 	$ sudo npm install
 ```
-
-
 1. run lesslint and you will see report on your screen if everything installed correctly:
-
 ```
 	$ grunt lesslint
 ```
