@@ -279,7 +279,7 @@ Selenium tests are ran headless with firefox! The environment is already availab
 
 Inherit your test class from SimpleTestCase, as much as possible, since we don’t need any DB access, because the server and DB are already set, up & running. Here are typical setUp and tearDown:
 
-[add figure here] 
+![TestCase](diagrams/TestCase)
 
 When there is required an action that refreshes the page, you’d like to use WebDriverWait, take a look [here](https://docs.djangoproject.com/en/dev/topics/testing/tools/).
 
@@ -297,7 +297,7 @@ $ REUSE_DB=1 ./manage.py test -s ft.agency.test_search_cruises
 
 NOTE: We’re using `REUSE_DB=1` because the test database is already in place and we are reusing it across the FTs.
 
-If you need to run only one test use something like this:
+If you need to run only one test use something [like this](stackoverflow.com/questions/5875111/running-a-specific-test-case-in-django-when-your-app-has-a-tests-directory):
 ```
  $ REUSE_DB=1 ./manage.py test -s ft.agency.test_search_cruisest:B2BSearchFormTest.test_search_button
 ```
@@ -320,14 +320,13 @@ Learn by example:
 
 [absolute-path-to-youlun-repo-clone]  /home/vagrant/cruisedev
 
-[add figure here ]
-
+![Debugging in Pycharm](diagrams/DebuggingInPycharm.png)
 
 Now this testcase is able to be run in vagrant from PyCharm.
 
 Notice the dropdown of run targets from top right. Use that to Run/Debug choose other run targets.
 
-[add figure here]
+![run targets](diagrams/RunTargets)
 
 ### Books to Read
 * [Clean Code](http://www.amazon.com/Robert-Martin-Clean-Code-Collection-ebook/dp/B00666M59G/ref=sr_1_2?ie=UTF8&qid=1404100501&sr=8-2&keywords=clean+code) ([PDF](http://www.tud.ttu.ee/im/Kaarel.Allik/JOOP/Clean_Code_-_A_Handbook_of_Agile_Software_Craftsmanship.pdf), +The Clean Coder)
