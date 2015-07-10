@@ -347,10 +347,10 @@ Notice the dropdown of run targets from top right. Use that to Run/Debug choose 
 * [Two Scoops of Django](http://twoscoopspress.org/products/two-scoops-of-django-1-6) ([v1.5 PDF](https://www.dropbox.com/s/io7vcyxh0cafkxr/Two%20Scoops%20of%20Django%20-%201.5.zip])
 
 
-## Django/Python Podcasts
+### Django/Python Podcasts
 [Django Round-Up](http://roundup.lincolnloop.com/) (just 16 episodes but good ones!)
 
-## Best Practices
+### Best Practices
 
 We follow best practices and try to stay on the cutting edge of Django development.
 
@@ -359,6 +359,16 @@ http://twoscoopspress.org/products/two-scoops-of-django-1-6
 
 If you can’t purchase the 1.6 version you can download 1.5 ebook here (it’s still great!):
 https://www.dropbox.com/s/io7vcyxh0cafkxr/Two%20Scoops%20of%20Django%20-%201.5.zip
+
+## Coding Tools
+### PyCharm
+We recommend to use PyCharm for Python development, it’s the most efficient Python IDE for refactoring and debugging.
+
+Read this for a deeper introduction:
+http://andrewbrookins.com/tech/one-year-later-an-epic-review-of-pycharm-2-7-from-a-vim-users-perspective/
+
+## Quality Assurance
+See [QA Process](https://docs.google.com/document/d/1N27cSjIsgom-a2gSZeR4I5lKjM-unCQjwvRP5jzGVc0/edit#) document.
 
 
 
