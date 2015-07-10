@@ -288,4 +288,79 @@ Selenium tests are ran headless with firefox! The environment is already availab
 
 Inherit your test class from SimpleTestCase, as much as possible, since we don’t need any DB access, because the server and DB are already set, up & running. Here are typical setUp and tearDown:
 
+[add figure here] 
+
+When there is required an action that refreshes the page, you’d like to use WebDriverWait, take a look [here](https://docs.djangoproject.com/en/dev/topics/testing/tools/).
+
+We’re using [django-nose](https://github.com/django-nose/django-nose), so the structure of functional tests can be flexible.
+Getting started by running the first test on vagrant box:
+
+```
+$ vagrant up
+$ vagrant ssh
+$ source ~/virtualenv/bin/activate
+$ cd ./cruisedev
+$ ~/s/run_serv.sh
+$ REUSE_DB=1 ./manage.py test -s ft.agency.test_search_cruises
+```
+
+NOTE: We’re using `REUSE_DB=1` because the test database is already in place and we are reusing it across the FTs.
+
+If you need to run only one test use something like this:
+```
+ $ REUSE_DB=1 ./manage.py test -s ft.agency.test_search_cruisest:B2BSearchFormTest.test_search_button
+```
+
+### Debugging django tests in PyCharm
+
+I assume you already configured debugger. Please see this [step-by-step tutorial](https://docs.google.com/a/sensidev.com/document/d/13V26tjtUd5hEBeWS9t1wYVhJBq4OIkrCWsqmW7M6c0Q/edit?usp=sharing). For a minimum doing everything including 4.3 is enough.
+
+
+Learn by example:
+
+1. In PyCharm, open ft/agency/test_search_cruises.py
+1. Right click on the B2BSearchFormTest.test_search_fields method and from dropdown choose Run.
+1. You should get IOError: [Errno 2] No such file or directory
+1. Go to Run->Edit Configuration …
+1. The unittest should be already selected in the window.
+1. Configure “Environment variables” to:  DJANGO_SETTINGS_MODULE=cruise2.settings.dev
+1. Configure “Path mapping”
+
+
+[absolute-path-to-youlun-repo-clone]  /home/vagrant/cruisedev
+
+[add figure here ]
+
+
+Now this testcase is able to be run in vagrant from PyCharm.
+
+Notice the dropdown of run targets from top right. Use that to Run/Debug choose other run targets.
+
+[add figure here]
+
+### Books to Read
+* [Clean Code](http://www.amazon.com/Robert-Martin-Clean-Code-Collection-ebook/dp/B00666M59G/ref=sr_1_2?ie=UTF8&qid=1404100501&sr=8-2&keywords=clean+code) ([PDF](http://www.tud.ttu.ee/im/Kaarel.Allik/JOOP/Clean_Code_-_A_Handbook_of_Agile_Software_Craftsmanship.pdf), +The Clean Coder)
+* [Testing Python](http://www.amazon.com/Testing-Python-Applying-Unit-Acceptance/dp/1118901223/ref=sr_1_2?ie=UTF8&qid=1404101323&sr=8-2&keywords=TDD+python) ([Test-Driven Development with Python](http://www.amazon.com/Test-Driven-Development-Python-Harry-Percival/dp/1449364829/ref=sr_1_1?ie=UTF8&qid=1404101323&sr=8-1&keywords=TDD+python), [Read#1](http://chimera.labs.oreilly.com/books/1234000000754/index.html), [Read#2](http://it-ebooks.info/read/3526/) )
+* [Refactoring: Improving the Design of Existing Code](http://www.amazon.com/Refactoring-Improving-Existing-Addison-Wesley-Technology-ebook/dp/B007WTFWJ6/ref=sr_1_1?ie=UTF8&qid=1404100572&sr=8-1&keywords=refactor)
+* [Domain-Driven Design](http://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software-ebook/dp/B00794TAUG/ref=sr_1_12?ie=UTF8&qid=1404106245&sr=8-12&keywords=kent+beck)
+* [Working Effectively with Legacy Code](http://www.amazon.com/Working-Effectively-Legacy-Robert-Martin-ebook/dp/B005OYHF0A/ref=pd_sim_kstore_2?ie=UTF8&refRID=04HR3EE48G3FWWX0EKXN)
+* [Two Scoops of Django](http://twoscoopspress.org/products/two-scoops-of-django-1-6) ([v1.5 PDF](https://www.dropbox.com/s/io7vcyxh0cafkxr/Two%20Scoops%20of%20Django%20-%201.5.zip])
+
+
+## Django/Python Podcasts
+[Django Round-Up](http://roundup.lincolnloop.com/) (just 16 episodes but good ones!)
+
+## Best Practices
+
+We follow best practices and try to stay on the cutting edge of Django development.
+
+I highly recommend everything from this book:
+http://twoscoopspress.org/products/two-scoops-of-django-1-6
+
+If you can’t purchase the 1.6 version you can download 1.5 ebook here (it’s still great!):
+https://www.dropbox.com/s/io7vcyxh0cafkxr/Two%20Scoops%20of%20Django%20-%201.5.zip
+
+
+
+
 
