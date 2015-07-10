@@ -101,6 +101,129 @@ You should merge on GitHub, so if there are conflicts merge develop into your fe
 
 If you want a specific person to review your code mention her/him in your PR. For example in DevOps team if Andrii creates a PR he assigns it to the TL but instead of posting in the team channel can just mention Marius:
 
+
+
 [add the figure here]
+
+
+## Code Quality
+
+Our code should follow the standards set by Python and Django community
+
+### PEP8 compliant
+
+To restrict yourself not to commit code that violates PEP8 - install this git pre-commit hook manually or using commands:
+
+`
+$ cd <YOULUN_REPO_PATH>
+$ s/install_git_hooks.sh
+`
+[http://legacy.python.org/dev/peps/pep-0008/](http://legacy.python.org/dev/peps/pep-0008/)
+
+Even better is to follow the Google Python Style Guide which has all the rules of PEP-8 and some extra goodies:
+
+[http://google-styleguide.googlecode.com/svn/trunk/pyguide.html](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html)
+
+
+### Less linter
+We integrated **grunt-lesslint** tool to check quality of less files.
+Installation steps:
+
+Installation steps:
+
+1. install nodejs (npm)
+`
+$ brew install node (for OS X users)
+$ sudo apt-get install npm (for Ubuntu users)
+`
+1. install grunt-cli:
+
+`
+	$ sudo npm install -g grunt-cli
+`
+1. install grunt-lesslint and dependencies:
+`
+	$ cd <youlun repo>
+	$ sudo npm install
+`
+1. run lesslint and you will see report on your screen if everything installed correctly:
+`
+	$ grunt lesslint
+`
+
+### Code Comments
+
+We use RST style comments for all public classes, methods and functions:
+[http://www.jetbrains.com/pycharm/webhelp/creating-documentation-comments.html](http://www.jetbrains.com/pycharm/webhelp/creating-documentation-comments.html)
+[https://pythonhosted.org/an_example_pypi_project/sphinx.html](http://www.jetbrains.com/pycharm/webhelp/creating-documentation-comments.html)
+
+So this way our code is compatible with Sphinx documentation and IDE integration.
+Example:
+
+`
+def public_fn_with_sphinxy_docstring(name, state=None):
+    """This function does something.
+
+    :param name: The name to use
+    :type name: str
+    :param state: Current state to be in
+    :type state: bool
+    :returns:  the return code
+    :rtype: int
+    :raises: AttributeError, KeyError
+
+    """
+    return 0
+`
+
+Generated documentation:
+
+[add the figure here]
+
+Refactoring example:
+
+[https://github.com/360youlun/youlun/commit/35b33da394e2](https://github.com/360youlun/youlun/commit/35b33da394e2)
+
+### Documentation
+Every application is delivered with documentation in ideal world. 
+To generate documents we use Sphinx-doc in reST format
+
+Here the syntax: 
+
+* https://pythonhosted.org/an_example_pypi_project/sphinx.html
+* http://sphinx-doc.org/rest.html
+
+**Note**: if you want to include reference documentation that already exists in docstrings, please read details about **automodule::, autoclass::** directives
+All **.rst** files should be created in your package folder (if there is only one doc you can name it README.rst) and then symlinked to
+   /docs/source/<your_app_name>.rst 
+or 
+   /docs/source/<your_app_name>/<your_module_name>.rst 
+
+Example: 
+
+$ ls -l ./docs/source/apps/
+api.rst -> ../../../apps/api/README.rst
+excursions.rst -> ../../../apps/excursions/README.rst
+
+Example. How to create a symlink:
+`
+$ mkdir ./docs/source/web
+$ cd ./docs/source/web
+$ ln -s ../../../web/cache.rst ./
+`
+
+**Note**: SourceTree doesn’t see symlinks, if this is your case, it’s easy to version control such files with command line **git** tool
+
+As soon as you created a doc, don’t forget to add it to table of contents (toc) in **index.rst**
+
+And then generate docs using the command below:
+`
+$ ./manage.py makedoc
+`
+
+Docs can be viewed in browser [http://192.168.33.20:8080/docs/index.html](http://192.168.33.20:8080/docs/index.html) or [http://360yln.com/docs/index.html](http://360yln.com/docs/index.html) 
+
+**Note**: you have to be signed into django admin site (as a staff member) for production server.
+
 
 
