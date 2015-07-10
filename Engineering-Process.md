@@ -114,11 +114,10 @@ Our code should follow the standards set by Python and Django community
 
 To restrict yourself not to commit code that violates PEP8 - install this git pre-commit hook manually or using commands:
 
-`
+```
 $ cd <YOULUN_REPO_PATH>
-
 $ s/install_git_hooks.sh
-`
+```
 
 [http://legacy.python.org/dev/peps/pep-0008/](http://legacy.python.org/dev/peps/pep-0008/)
 
@@ -136,29 +135,29 @@ Installation steps:
 
 1. install nodejs (npm)
 
-`
+```
 $ brew install node (for OS X users)
-
 $ sudo apt-get install npm (for Ubuntu users)
-`
+```
 1. install grunt-cli:
 
-`
+```
 	$ sudo npm install -g grunt-cli
-`
+```
+
 1. install grunt-lesslint and dependencies:
 
-`
+```
 	$ cd <youlun repo>
-
 	$ sudo npm install
-`
+```
+
 
 1. run lesslint and you will see report on your screen if everything installed correctly:
 
-`
+```
 	$ grunt lesslint
-`
+```
 
 ### Code Comments
 
@@ -206,12 +205,13 @@ Here the syntax:
 
 **Note**: if you want to include reference documentation that already exists in docstrings, please read details about **automodule::, autoclass::** directives
 All **.rst** files should be created in your package folder (if there is only one doc you can name it README.rst) and then symlinked to
-
+```
     /docs/source/<your_app_name>.rst 
-
+```
 or 
+```
    /docs/source/<your_app_name>/<your_module_name>.rst 
-
+```
 Example: 
 
 ```
@@ -226,7 +226,6 @@ $ mkdir ./docs/source/web
 $ cd ./docs/source/web
 $ ln -s ../../../web/cache.rst ./
 ```
-
 
 **Note**: SourceTree doesn’t see symlinks, if this is your case, it’s easy to version control such files with command line **git** tool
 
