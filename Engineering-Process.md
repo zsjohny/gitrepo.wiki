@@ -242,4 +242,50 @@ Docs can be viewed in browser [http://192.168.33.20:8080/docs/index.html](http:/
 **Note**: you have to be signed into django admin site (as a staff member) for production server.
 
 
+### Test Coverage
+We need to have unit tests for all the classes, methods, functions, etc.
+
+Functional/integrations tests are very appreciated too.
+
+### TDD
+
+Please, use TDD as much as possible. TDD produces simple, testable high quality code that’s easy to maintain.
+
+[http://carljm.github.io/django-testing-slides/](http://carljm.github.io/django-testing-slides/)
+[http://www.realpython.com/blog/python/django-1-6-test-driven-development/](http://www.realpython.com/blog/python/django-1-6-test-driven-development/)
+
+#### Unit tests
+In each app we prefix test files with test_ and have a separate test file for each python module (except views.py, urls.py, admin.py). For example let’s say we have an app called “agency”:
+
+```
+agency
+  __init__.py
+  admin.py
+  forms.py
+  models.py
+  urls.py
+  utils.py
+  views.py
+  test_forms.py
+  test_models.py
+  test_utils.py
+```
+
+#### Functional / System / Integration tests
+
+These tests should be project-wide and not a part of default test runner.
+We keep these under `ft/[app_name]/tests_something.py`
+
+These tests are mainly for views (webtest), AJAX/JS (selenium) and system overall.
+
+We are pre-populating a test database (test_cruise), that is shared across all FTs. See how to handle it here: [http://www.360yln.com/docs/ft.html](http://www.360yln.com/docs/ft.html)
+
+Factory-boy is used to mock objects that we need to add in the test database. All the factories are placed in data/factories. If it makes sense add more data that would be shared across all FTs in `data/factories/data.py`.
+
+DJANGO_TEST_SERVER_ADDRESS setting holds the address that is used to run FTs. Basically we start a new django server (runserver) linked to this pre-populated test database (test_cruise).
+
+Selenium tests are ran headless with firefox! The environment is already available in vagrant dev box. (pyvirtualdisplay using Xvfb with firefox).
+
+Inherit your test class from SimpleTestCase, as much as possible, since we don’t need any DB access, because the server and DB are already set, up & running. Here are typical setUp and tearDown:
+
 
