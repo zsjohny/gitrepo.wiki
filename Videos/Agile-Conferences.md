@@ -2,6 +2,22 @@
 
 ---
 
+# Other Videos 
+
+---
+
+## [Agile Product Ownership in a Nutshell](https://www.youtube.com/watch?v=502ILHjX9EE)
+
+### Summary:
+
+* Product Owner role
+* Dev team velocity
+* Backlog grooming
+* Forecasting
+* Maintaining sustainable pace 
+
+---
+
 # [Lean Kanban Channel](https://www.youtube.com/channel/UCszlnzAwInQwOVCACJ6TEAg) 
 
 ---
