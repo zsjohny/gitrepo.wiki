@@ -137,6 +137,31 @@ Once Production is deployed whoever did the deployment should move all User Stor
 all Bugs from Launchpad to Done (as QA team doesn't have to verify those bugs in Production).
 This should be done for all teams (A & B).
 
+### Rules for deployment
+
+Any developer can deploy production when they want if:
+ 
+1. CI is green (UT/AT/FT/Pre-production FT)
+2. QA approve (we have to ask `#qa` channel before deployment)
+3. Nobody had any objections while you were waiting for QA approval
+4. It's business hours in Beijing (before 7pm CST)
+5. You're confident in releasing your code to production
+
+The reason for QA approval is because even though we don't have a real `Continuous Delivery` we try to deploy 
+very frequently, and we can do this because we try to keep the `develop` branch always stable and in deployable state, 
+but we don't have 100% test coverage and we still rely on manual testing quite a lot so QA have some idea of stability 
+of our Staging/Pre-production environment and if it has severe bugs that haven't appear in production yet but we already 
+know they exist.
+
+Also by allowing developers deploy production themselves we give a power to release you own stories but with that comes 
+responsibility to make sure they will be stable in production. So if something goes wrong in production (crash, bugs, 
+performance issues, etc...) it's not a team lead or DevOps who will fix it, developer will have to fix it himself 
+immediately so this will make people take ownership of their features all the way, not only writing the code but also 
+running the code in production towards the customers, and think twice before deploying on Friday evening so that you 
+don't end up working and fixing stuff at 2am on Saturday. ;)
+
+> “With great power, comes great responsibility“
+
 ## Deployed (Queue)
 
 This queue is for story acceptance by PM.

@@ -53,8 +53,10 @@ See [UI/UX Process](https://github.com/360youlun/ui/wiki/UI-UX-Process) wiki
 
 ## Review
 
-To ensure the quality of product requirements before estimation each feature should be peer-reviewed.
+To ensure the quality of product requirements before estimation each feature should be reviewed by Developers and QA.
 Requirements should be complete, logical, consistent and can be interpreted in only one way.
+
+Review should be conducted face-to-face with all participants involved.
 
 ### Review checklist:
 
@@ -67,6 +69,12 @@ Requirements should be complete, logical, consistent and can be interpreted in o
 * All Acceptance Criteria make sense (logical, existing context, clear outcome, specification by example)
 * Acceptance Criteria don't conflict with UI-spec
 * All stories follow the [INVEST](http://guide.agilealliance.org/guide/invest.html) principle (Important!)
+
+### Review participants:
+
+* PM
+* Team Lead (or CTO)
+* QA Engineer (of the team the feature is assigned to)
 
 ## Estimation
 
