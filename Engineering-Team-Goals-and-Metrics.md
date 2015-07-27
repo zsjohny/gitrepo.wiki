@@ -31,6 +31,7 @@ Sustainable and effective delivery of working software with high internal and ex
 ## Operations
 
 * Uptime
+* Business time lost due to unscheduled downtime (how to track?)
 * Incident Rate (by severity?)
 * Time to Recovery
 * Platform Performance
