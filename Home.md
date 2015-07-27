@@ -9,6 +9,7 @@
 ## Process documentation
 
 * [[Engineering Process]]
+* [[Engineering Team Goals and Metrics]]
 * [[Quality Assurance]]
 * [[Definition of Done]]
 * [[Git Workflow]]
