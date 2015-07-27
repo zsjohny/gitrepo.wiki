@@ -31,5 +31,6 @@ Sustainable and effective delivery of working software with high internal and ex
 ## Operations
 
 * Uptime
+* Incident Rate
 * Time to Recovery
 * Platform Performance
