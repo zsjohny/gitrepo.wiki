@@ -12,16 +12,21 @@ Sustainable and effective delivery of working software with high internal and ex
 ## Efficiency
 
 * Flow Efficiency
-* Cost efficiency
+* Cost Efficiency
     - stories/$
     - features/$
+* Release Frequency
 
 ## Quality
 
 * Defects found
 * Bugs per Feature
 * Work Time / Testing Time
+
+## Code Quality
+
 * Technical Debt
+* Code Coverage
 
 ## Operations
 
