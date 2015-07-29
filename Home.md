@@ -21,7 +21,7 @@
 
 * [[Product Management]]
 * [[Product Development Process]]
-* [[Ongoing Product Structure (Nov 2014)]]
+* [[Product Structure]]
 * [[All About PRICE]]
 * [[SignUP and SignIN Flow]]
 * [[Booking System]]
