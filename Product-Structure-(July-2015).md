@@ -1,7 +1,30 @@
 
 ### Current Product Team Structure (Matrix Structure):
 
-PM Team Member:  Feng, Jay, Mark, Stella, Jaycee.
+Product Lines: 
+* **WEB**:          Website, the B2C Platform for individual Users.
+* **BS**:           Booking System, the B2B Platform for Agents and Suppliers.
+* **MA**:           Mobil App, application on mobile devices.
+* **ERP**:          Enterprise Resource Planning
+* **External API**: External Application Programming Interface
+ 
+Product Manager Team Member:  
+* **_Feng_**,
+* **_Jay_**, 
+* **_Mark_**, 
+* **_Stella_**, 
+* **_Jaycee_**, 
+
+Projects: 
+* **Search** -  Mark
+* **Booking** - Feng
+* **Payment** - Mark, Jaycee
+* **Operation** - Jaycee
+* **User** - Stella
+* **White Label** - Stella
+ 
+
+
 
 ![Product Team Structure Jul 2015](https://github.com/360youlun/youlun/wiki/assets/Product Team Structure July 2015.png)
 
