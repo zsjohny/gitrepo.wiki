@@ -1,4 +1,8 @@
 
+## Matrix Structure:
+
+PM Team Member:  Feng, Jay, Mark, Stella, Jaycee.
+
 ![Product Team Structure Jul 2015](https://github.com/360youlun/youlun/wiki/assets/Product Team Structure July 2015.png)
 
 
