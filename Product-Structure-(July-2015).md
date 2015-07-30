@@ -1,5 +1,5 @@
 
-
+![Product Team Structure Jul 2015](https://github.com/360youlun/youlun/wiki/assets/Product Structure.png)
 
 
 ***
