@@ -20,7 +20,7 @@ Projects:
 * **Search** -  Mark
 * **Booking** - Feng
 * **Payment** - Mark, Jaycee
-* **Operation** - Jaycee
+* **Website Operation** - Jaycee
 * **User** - Stella
 * **White Label** - Stella
  
