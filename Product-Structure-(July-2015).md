@@ -1,5 +1,5 @@
 
-## Matrix Structure:
+## Current Product Team Structure (Matrix Structure):
 
 PM Team Member:  Feng, Jay, Mark, Stella, Jaycee.
 
