@@ -9,9 +9,9 @@ Product Lines:
 * **External API**: External Application Programming Interface
  
 Product Manager Team Member:  
-* **_Feng_**,
-* **_Jay_**, 
-* **_Mark_**, 
+* **_Feng_**, - WEB
+* **_Jay_**, -ERP, BS
+* **_Mark_**, -MA
 * **_Stella_**, 
 * **_Jaycee_**, 
 
