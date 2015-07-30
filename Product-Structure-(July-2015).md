@@ -1,9 +1,13 @@
 
-![Product Team Structure Jul 2015](https://github.com/360youlun/youlun/wiki/assets/Product Structure.png)
+![Product Team Structure Jul 2015](https://github.com/360youlun/youlun/wiki/assets/Product Team Structure July 2015.png)
+
 
 
 ***
 
+## Obsoleted: Product Structure (Nov 2014)
+
+***
 
 ![Products Structure Nov 2014](https://github.com/360youlun/youlun/wiki/assets/Projects Structure Nov26 2014.jpg)
 
