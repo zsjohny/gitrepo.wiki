@@ -4,8 +4,8 @@
 Product Lines: 
 * **WEB**:          Website, the B2C Platform for individual Users.
 * **BS**:           Booking System, the B2B Platform for Agents and Suppliers.
-* **MA**:           Mobil App, application on mobile devices.
 * **External API**: External Application Programming Interface
+* **MA**:           Mobil App, application on mobile devices.
 
 * **ERP**:          Enterprise Resource Planning
  
