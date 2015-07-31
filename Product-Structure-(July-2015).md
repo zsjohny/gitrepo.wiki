@@ -11,14 +11,14 @@ Product Lines:
 * **ERP**:Enterprise Resource Planning
 * **MW**:Mobile Web (TBD)
  
-Product Manager Team Member:  
+Product Manager Team Member (PM followed with PL has to work out the roadmap):  
 * **_Feng_**, - WEB
 * **_Jay_**, -ERP, ABS
 * **_Mark_**, -MA,API
 * **_Stella_**, -WL
 * **_Jaycee_**, 
 
-Projects: 
+Projects (PM followed with Projects is the one lead specific projects):  
 * **Search** -  Mark
 * **Booking** - Feng
 * **Payment** - Mark, Jaycee
