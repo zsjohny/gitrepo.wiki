@@ -2,14 +2,14 @@
 ### Current Product Team Structure (Matrix Structure):
 
 Product Lines: 
-* **WEB**:          Website, the B2C Platform for individual Users.
-* **ABS**:          Agent Booking System, the B2B Platform for Agents and Suppliers.
+* **WEB**:Website, the B2C Platform for individual Users.
+* **ABS**:Agent Booking System, the B2B Platform for Agents and Suppliers.
 * **API**: External Application Programming Interface
-* **MA**:           Mobil App, application on mobile devices.
-* **WL**:           White Label Solutions.
+* **MA**:Mobil App, application on mobile devices.
+* **WL**:White Label Solutions.
 
-* **ERP**:          Enterprise Resource Planning
-* **MW**:           Mobile Web (TBD)
+* **ERP**:Enterprise Resource Planning
+* **MW**:Mobile Web (TBD)
  
 Product Manager Team Member:  
 * **_Feng_**, - WEB
