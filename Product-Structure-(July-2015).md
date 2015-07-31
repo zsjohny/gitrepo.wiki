@@ -3,11 +3,13 @@
 
 Product Lines: 
 * **WEB**:          Website, the B2C Platform for individual Users.
-* **BS**:           Booking System, the B2B Platform for Agents and Suppliers.
+* **ABS**:          Agent Booking System, the B2B Platform for Agents and Suppliers.
 * **External API**: External Application Programming Interface
 * **MA**:           Mobil App, application on mobile devices.
+* **WL**:           White Label Solutions.
 
 * **ERP**:          Enterprise Resource Planning
+* **MW**:           Mobile Web (TBD)
  
 Product Manager Team Member:  
 * **_Feng_**, - WEB
@@ -21,9 +23,7 @@ Projects:
 * **Booking** - Feng
 * **Payment** - Mark, Jaycee
 * **Website Operation** - Jaycee
-* **User** - Stella
-* **White Label** - Stella
- 
+* **User** - Stella 
 
 
 
