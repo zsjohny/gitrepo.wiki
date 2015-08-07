@@ -14,7 +14,7 @@ Only Super User can manager User permissions and authentication.
 
 ### Application User 系统应用用户
 
-##### 1. Website User
+##### 1. Website User 网站用户
 
 User has only **Active** field checked.
 
