@@ -1,16 +1,24 @@
 Now, we maintain all users under Django Admin using its own permission and authentication functionalities.
+Only Super User can manager User permissions and authentication.
 
-# Each User has below fields in Django Admin
+|Name|Chinese Role Name|Description|Sample|
+|-------|-------|-------|-------|
+|Super User|超级用户||zhenya|
+
+## Each User has below fields in Django Admin
 * **Active** : Designates whether a user should be treated as active. Unselect this instead of deleting accounts
 * **Staff** : Designates whether a user can log into Django Admin
 * **Super User** : Designates a user has all permissions without explicitly assigning them.
 * **Group** : May assign group(s) to a User
 
 
-
 ### Application User 系统应用用户
 
-##### 1. Agent Booking Engine 代理预定系统用户
+##### 1. Website User
+
+User has only **Active** field checked.
+
+##### 2. Agent Booking Engine 代理预定系统用户
 
 |Role Name|Chinese Role Name|Description|Sample|
 |-------|-------|-------|-------|
@@ -19,7 +27,7 @@ Now, we maintain all users under Django Admin using its own permission and authe
 |Affiliate Specialist|同业管理员| manage all Affiliate in Django Admin | catherine |
 
 
-##### 2. Internal User 内部用户
+##### 3. Internal User 内部用户
 
 |Role Name|Chinese Role Name|Description|Sample|
 |-------|-------|-------|-------|
@@ -40,4 +48,3 @@ Now, we maintain all users under Django Admin using its own permission and authe
 |Product Manager|产品经理| PMs under one group, it has some common permissions | Feng |
 | Employee |员工| staff, employee of YLLY| matt |
 | Mobile |手机开发工程师| for API/APP access in django admin |chris|
-
