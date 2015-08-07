@@ -1,6 +1,12 @@
 Now, we maintain all users under Django Admin using its own permission and authentication functionalities.
 
-![Django Admin User Snapshot](https://github.com/360youlun/youlun/wiki/assets/User.png)
+# Each User has below fields in Django Admin
+* **Active** : Designates whether a user should be treated as active. Unselect this instead of deleting accounts
+* **Staff** : Designates whether a user can log into Django Admin
+* **Super User** : Designates a user has all permissions without explicitly assigning them.
+* **Group** : May assign group(s) to a User
+
+
 
 ### Application User 系统应用用户
 
