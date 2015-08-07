@@ -1,6 +1,6 @@
 Now, we maintain all users under Django Admin using its own permission and authentication functionalities.
 
-[Django Admin User Snapshot](https://github.com/360youlun/youlun/wiki/assets/User.png)
+![Django Admin User Snapshot](https://github.com/360youlun/youlun/wiki/assets/User.png)
 
 ### Application User 系统应用用户
 
