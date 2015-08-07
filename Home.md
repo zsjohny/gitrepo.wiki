@@ -25,6 +25,7 @@
 * [[All About PRICE]]
 * [[SignUP and SignIN Flow]]
 * [[Booking System]]
+* [[Users and Roles]]
 * [[Live Booking]]
 
 ***
