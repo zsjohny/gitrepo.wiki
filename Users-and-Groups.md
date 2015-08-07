@@ -20,7 +20,7 @@ User has only **Active** field checked.
 
 ##### 2. Agent Booking Engine 代理预定系统用户
 
-|Role Name|Chinese Role Name|Description|Sample|
+|Group Name|Chinese Role Name|Description|Sample|
 |-------|-------|-------|-------|
 |Supplier|供应商| The one that supplies goods to YLLY, for example packages. | warren.xu2 |
 |Agent|代理商|The one that purchases products from YLLY, for example cruises and packages, resell to his end-users | free.xu |
@@ -29,7 +29,7 @@ User has only **Active** field checked.
 
 ##### 3. Internal User 内部用户
 
-|Role Name|Chinese Role Name|Description|Sample|
+|Group Name|Chinese Role Name|Description|Sample|
 |-------|-------|-------|-------|
 |OP|操作|the one who following up all bookings | sara |
 |Operation Manager|操作主管| manager of all Operators | catherine |
@@ -41,7 +41,7 @@ User has only **Active** field checked.
 
 ### Django User - Django用户
 
-|Role Name|Description|Sample|
+|Group Name|Description|Sample|
 |-------|-------|-------|
 |Developer|程序员| software developers under one group, it has some common permissions| matt |
 |QA|测试| Quality assurance engineers under one group, it has some common permissions| nikki |
