@@ -41,8 +41,8 @@ User has only **Active** field checked.
 
 ### Django User - Django用户
 
-|Group Name|Description|Sample|
-|-------|-------|-------|
+|Group Name|Chinese Role Name|Description|Sample|
+|-------|-------|-------|-------|
 |Developer|程序员| software developers under one group, it has some common permissions| matt |
 |QA|测试| Quality assurance engineers under one group, it has some common permissions| nikki |
 |Product Manager|产品经理| PMs under one group, it has some common permissions | Feng |
