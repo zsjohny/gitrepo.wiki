@@ -1,9 +1,9 @@
 Now, we maintain all users under Django Admin using its own permission and authentication functionalities.
 Only Super User can manager User permissions and authentication.
 
-|Name|Chinese Role Name|Description|Sample|
-|-------|-------|-------|-------|
-|Super User|超级用户||zhenya|
+|Name|Chinese Role Name|Sample|
+|-------|-------|-------|
+|Super User|超级用户|zhenya|
 
 ## Each User has below fields in Django Admin
 * **Active** : Designates whether a user should be treated as active. Unselect this instead of deleting accounts
