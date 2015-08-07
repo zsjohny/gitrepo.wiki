@@ -1,3 +1,7 @@
+Now, we maintain all users under Django Admin using its own permission and authentication functionalities.
+
+[Django Admin User Snapshot](https://github.com/360youlun/youlun/wiki/assets/User.png)
+
 ### Application User 系统应用用户
 
 ##### 1. Agent Booking Engine 代理预定系统用户
@@ -21,7 +25,7 @@
 |Api Manager|API管理员|control API access for partners| mark |
 
 
-### Django User Django用户
+### Django User - Django用户
 
 |Role Name|Description|Sample|
 |-------|-------|-------|
