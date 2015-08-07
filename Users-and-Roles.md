@@ -30,3 +30,4 @@
 |Product Manager|产品经理| PMs under one group, it has some common permissions | Feng |
 | Employee |员工| staff, employee of YLLY| matt |
 | Mobile |手机开发工程师| for API/APP access in django admin |chris|
+
