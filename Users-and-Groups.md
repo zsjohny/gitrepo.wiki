@@ -16,7 +16,9 @@ Only Super User can manager User permissions and authentication.
 
 ##### 1. Website User 网站用户
 
-User has only **Active** field checked.
+User has only **Active** field checked. 
+
+通过 https://www.ylly.com/accounts/login/ 来登录
 
 ##### 2. Agent Booking Engine 代理预定系统用户
 
@@ -38,6 +40,7 @@ User has only **Active** field checked.
 |Content Manager|内容编辑| manager of all contents | alice.he |
 |Api Manager|API管理员|control API access for partners| mark |
 
+通过 ylly.com/admin 来登录。
 
 ### Django User - Django用户
 
@@ -48,3 +51,4 @@ User has only **Active** field checked.
 |Product Manager|产品经理| PMs under one group, it has some common permissions | Feng |
 | Employee |员工| staff, employee of YLLY| matt |
 | Mobile |手机开发工程师| for API/APP access in django admin |chris|
+
