@@ -9,7 +9,14 @@
 ---
 
 # TEAMS
-<br>
+
+## Mail lists
+
+* product@ylly.com 
+* qa@ylly.com
+* ops@ylly.com
+
+## Highlight 
 
 * Cross-functional
 * Self-organizing
@@ -37,6 +44,7 @@
 
 ^ [Full image](diagrams/team.png)
 ^ [Original diagram](https://docs.google.com/drawings/d/16bgaZ6FEJC74g_0kM0R11c4hAgZ_zFzXrfm5ScMbAoc/edit)
+
 
 ---
 
