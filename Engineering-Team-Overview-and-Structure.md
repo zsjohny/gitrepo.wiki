@@ -60,9 +60,9 @@
 
 ---
 
-![fit](diagrams/products.png)
+[The Current Product Management Matrix Structure](https://github.com/360youlun/youlun/wiki/Product-Structure-(July-2015))
 
-^ [Full image](diagrams/products.png)
+
 ^ [Original diagram](https://docs.google.com/drawings/d/1LjfMmM8_N6FvsljG14E_OIpOAqxpyRkzuZAqb3wespo/edit)
 
 ---
