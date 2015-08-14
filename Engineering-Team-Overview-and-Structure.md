@@ -1,4 +1,4 @@
-# [fit] ENGINEERING TEAM
+# ENGINEERING TEAM
 
 # Process and Practices
 
