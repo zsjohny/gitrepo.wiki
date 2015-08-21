@@ -8,6 +8,7 @@
 * [Valid HTML5](http://validator.w3.org/)
 * [Valid CSS3 / LESS](http://jigsaw.w3.org/css-validator/)
 * Follow our [Visual Guideline](https://github.com/360youlun/ui/wiki/Visual-Guideline)
+* [Follow HTML/CSS best practice](http://codeguide.co/)
 * Run the [Screenshots Tool](http://www.browserstack.com/screenshots/) (access in PassPack)
 * Run a performance tool like [WebPageSpeed](http://www.webpagetest.org/)
 * [Optimize Images](http://www.smushit.com/ysmush.it/)
