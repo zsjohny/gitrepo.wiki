@@ -94,3 +94,7 @@ Conflicts resolved:
     data/sql/empty_db.sql
 
 ```
+
+# External Resources
+
+* https://atom.io/docs/v0.186.0/contributing#git-commit-messages
