@@ -8,7 +8,7 @@ Expand the definition of done to improve the quality of the product and the rele
 
 # Features
 
-## Definition of "DevReady"
+## Definition of "Dev Ready"
 
 For a feature "Dev Ready" means 100% groomed and ready for development.
 
