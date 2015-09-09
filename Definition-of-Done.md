@@ -8,9 +8,9 @@ Expand the definition of done to improve the quality of the product and the rele
 
 # Features
 
-## Definition of Ready
+## Definition of "DevReady"
 
-For a feature "Ready" means 100% groomed and ready for development.
+For a feature "Dev Ready" means 100% groomed and ready for development.
 
 * Team assigned (CTO)
 * Feature switch created (PM)
