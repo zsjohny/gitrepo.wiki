@@ -30,7 +30,7 @@ Projects (PM followed with Projects is the one lead specific projects):
 
 ![Product Team Structure Jul 2015](https://github.com/360youlun/youlun/wiki/assets/Product Team Structure July 2015.png)
 
-![Product Line Specific Standards Sept 2015](https://github.com/360youlun/ui/blob/master/wiki/Product%20line%20standards.png)
+![Product Line Specific Standards Sept 2015](https://github.com/360youlun/ui/blob/master/wiki/Product%20line%20specific%20standards.png)
 
 
 ***
