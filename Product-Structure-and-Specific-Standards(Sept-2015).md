@@ -3,17 +3,16 @@
 
 Product Lines: 
 * **WEB**:Website, the B2C Platform for individual Users.
-* **ABS**:Agent Booking System, the B2B Platform for Agents and Suppliers.
+* **ABE**:Agent Booking Engine, the B2B Platform for Agents and Suppliers.
 * **API**: External Application Programming Interface
 * **MA**:Mobil App, application on mobile devices.
 * **WL**:White Label Solutions.
-
-* **ERP**:Enterprise Resource Planning
+* **ERP**:Enterprise Resource Planning,internal system for operations to manage users and bookings.
 * **MW**:Mobile Web (TBD)
  
 Product Manager Team Member (PM followed with PL has to work out the roadmap):  
 * **_Feng_**, - WEB
-* **_Jay_**, -ERP, ABS
+* **_Jay_**, -ERP, ABE
 * **_Mark_**, -MA,API
 * **_Stella_**, -WL
 * **_Jaycee_**, 
