@@ -27,7 +27,7 @@
 * [[Booking System]]
 * [[Users and Groups]]
 * [[Live Booking]]
-
+* [[New Wiki Structure]]
 ***
 
 ## Guidelines
