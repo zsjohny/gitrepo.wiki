@@ -3,7 +3,7 @@ this page describe the proposed wiki structure for the whole product line.
 
 # Introduction 
 
-currently, we don't have a user friendly centralized platform to share information across different department. While the platform is building, this page is used to record how the new wiki system will be structured.
+currently, we don't have a user friendly centralized platform to share information across different department. While the platform is building, this page is used to record how the new wiki page will be structured.
 
 # WIKI Page  Structure 
 
