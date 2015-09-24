@@ -5,9 +5,9 @@ this page describe the proposed wiki structure for the whole product line.
 
 currently, we don't have a user friendly centralized platform to share information across different department. While the platform is building, this page is used to record how the new wiki system will be structured.
 
-# WIKI page  Structure 
+# WIKI Page  Structure 
 
-```
+
 * Non-Functional Requirement (非功能性需求)
 ** General Non-Functional Requirement (通用非功能性需求)
 *** PM
@@ -38,5 +38,5 @@ currently, we don't have a user friendly centralized platform to share informati
 *** Mobile App
 *** ERP 
 
-```
+
 
