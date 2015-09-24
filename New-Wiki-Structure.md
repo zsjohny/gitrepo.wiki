@@ -7,8 +7,8 @@ currently, we don't have a user friendly centralized platform to share informati
 
 # WIKI Page  Structure 
 
-
-   Non-Functional Requirement (非功能性需求)
+```
+  Non-Functional Requirement (非功能性需求)
      General Non-Functional Requirement (通用非功能性需求)
        PM
        UI/UED/UX
@@ -37,6 +37,5 @@ currently, we don't have a user friendly centralized platform to share informati
        API
        Mobile App
        ERP 
-
-
 ```
+
