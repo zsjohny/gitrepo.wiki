@@ -7,6 +7,26 @@ currently, we don't have a user friendly centralized platform to share informati
 
 # WIKI Page  Structure 
 
+
+## Big Picture 
+
+```
+Company Page
+Individual Teams: 
+  PM Team 
+  UE/UI/UX Team 
+  Team A
+  Team B
+  Mobile Team 
+  QA Team 
+
+Product Lines
+   Non-Functional Requirement 
+   Work Agreement
+
+
+```
+
 ## Non-Functional Requirement (非功能性需求)
 
 ```
