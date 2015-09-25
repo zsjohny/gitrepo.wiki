@@ -1,6 +1,7 @@
 # Global Agreements
 
-1. We believe 
+1. I will follow specs or designs to implement and test the features. Whenever I feel unclear about whether I am doing this, I will raise questions to the product manager and designers timely to confirm.
+
 
 # Team Specific
 
