@@ -4,6 +4,8 @@
 
 * [[WA: Engineering Department]]
 * [[WA: Product Team]]
+* [[WA: Product + Dev]]
+* [[WA: Product + Marketing]]
 
 ## Introduction
 
