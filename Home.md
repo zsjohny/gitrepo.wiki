@@ -18,6 +18,9 @@ Links to the company page to show company wide information.
 
 ## Working Agreements (WA)
 
+Working agreements are agreed by one specific team or cross teams that guide how people interact and what people can expect.
+
+
 * [[WA: Product Team]]
 * [[WA: Engineering Department ]]
 * [[WA: Product + Engineering ]]
