@@ -34,7 +34,9 @@ Meeting: be on time, end on time and have an agenda.
 
 ## Processes 
 
+### [[HR Processes]]
 ### [[Engineering Processes]]
+### [[Finance Processes]]
 
 
 
