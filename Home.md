@@ -20,6 +20,10 @@ Links to the company page to show company wide information.
 
 Also known as team norms, are guidelines developed by the teams as to how they must work together to create a positive, productive process. WA guide how people interact and what people can expect. It describes things not in the process. 
 
+for example, 
+
+Meeting: be on time, end on time and have an agenda.
+
 * [[WA: Product Team]]
 * [[WA: Engineering Department ]]
 * [[WA: Product + Engineering ]]
