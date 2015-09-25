@@ -1,6 +1,6 @@
 # Global Agreements
 
-...
+1. We believe 
 
 # Team Specific
 
