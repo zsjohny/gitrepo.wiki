@@ -18,8 +18,7 @@ Links to the company page to show company wide information.
 
 ## Working Agreements (WA)
 
-Working agreements are agreed by one specific team or cross teams that guide how people interact and what people can expect.
-
+Also known as team norms, are guidelines developed by the teams as to how they must work together to create a positive, productive process. WA guide how people interact and what people can expect. It describes things not in the process. 
 
 * [[WA: Product Team]]
 * [[WA: Engineering Department ]]
