@@ -1,17 +1,35 @@
 # Welcome to the YLLY.COM wiki!
 
+New wiki structure Start 
+
+## Company Page 
+
+## PM/UI/UED Team
+
+## Engineering Team 
+
+## Marketing 
+
+## Operations
+
 ## Working Agreements (WA)
 
 * [[WA: Engineering Department]]
 * [[WA: Product Team]]
 * [[WA: Product + Dev]]
 * [[WA: Product + Marketing]]
+* [[WA: Product + Operations]]
+
+
+New wiki structure End
 
 ## Introduction
 
 * [[Engineering Team Overview and Structure]]
 
 ***
+
+
 
 ## Process documentation
 
