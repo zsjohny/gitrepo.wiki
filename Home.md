@@ -2,23 +2,27 @@
 
 New wiki structure Start 
 
-## Company Page 
+## [[Company Page]] 
 
-## PM/UI/UED Team
+Links to the company page to show company wide information. 
 
-## Engineering Team 
+## [[PM/UI/UED Team]]
 
-## Marketing 
+## [[Engineering Team]] 
 
-## Operations
+## [[Marketing]]
+
+## [[Operations]]
+
+## [[HR]]
 
 ## Working Agreements (WA)
 
-* [[WA: Engineering Department]]
 * [[WA: Product Team]]
-* [[WA: Product + Dev]]
-* [[WA: Product + Marketing]]
-* [[WA: Product + Operations]]
+* [[WA: Engineering Department ]]
+* [[WA: Product + Engineering ]]
+* [[WA: Product + Marketing ]]
+* [[WA: Product + Operations ]]
 
 
 New wiki structure End
