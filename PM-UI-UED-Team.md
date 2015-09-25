@@ -8,7 +8,7 @@ This page is for organizing PM/UI/UED team information. The following structure 
 ## Training 
 
 
-[[UI/UED]]
+# UI/UED
 
 ## Roadmap
 ## Features
