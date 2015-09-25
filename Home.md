@@ -6,6 +6,8 @@ New wiki structure Start
 
 Links to the company page to show company wide information. 
 
+the following sections are for each team to share information. 
+
 ## [[PM/UI/UED Team]]
 
 ## [[Engineering Team]] 
