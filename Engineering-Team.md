@@ -2,6 +2,11 @@
 
 # General Non-Fuctional Requirements 
 
+* Code quality 
+* Performance 
+* Test coverage
+
+
 #[[Team A]]
 
 #[[Team B]] 
