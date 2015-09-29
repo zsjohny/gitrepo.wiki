@@ -1,6 +1,6 @@
 #General
 
-# General Non-Fuctional Requirements 
+## General Non-Fuctional Requirements 
 
 * Code quality 
 * Performance 
