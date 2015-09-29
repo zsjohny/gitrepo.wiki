@@ -1,8 +1,6 @@
 This page is for organizing UI/UED team information. The following structure is just for example, please team members decide what structure you want to use.
 
 
-# UI/UED
-
 ## Roadmap
 
 ## Features
@@ -13,3 +11,5 @@ testing content
 ## Guidelines 
 
 ## Training 
+
+## UX Requirements/standard 
