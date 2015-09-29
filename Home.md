@@ -10,11 +10,17 @@ the following sections are for each team to share information. for example, the 
 
 ## [[PM/UI/UED Team]]
 
+## [[PM Team]]
+
+## [[UI/UED Team]]
+
 ## [[Engineering Team]] 
 
 ## [[Marketing]]
 
 ## [[Operations]]
+
+## [[Content]]
 
 ## [[HR]]
 
