@@ -5,5 +5,5 @@ This page is for organizing PM information. The following structure is just for 
 ##  Features 
 ##  Guidelines 
 ##  Training 
-##  Non Functional Requirements Check List 
+##  Product Line Specific Standards 
 This section is used to maintain a checklist for PM to consider when writing functional requirements. 
