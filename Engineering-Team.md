@@ -6,6 +6,12 @@
 * Performance 
 * Test coverage
 
+QA Specific 
+
+* External quality 
+* SLA 
+* Browser compatibility
+
 
 #[[Team A]]
 
