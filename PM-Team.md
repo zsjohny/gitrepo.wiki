@@ -3,6 +3,7 @@ This page is for organizing PM information. The following structure is just for 
 # Product Manager 
 ##  Roadmap 
 ##  Features 
-##  External Interfaces 
-## Guidelines 
-## Training 
+##  Guidelines 
+##  Training 
+##  Non Functional Requirements Check List 
+This section is used to maintain a checklist for PM to consider when writing functional requirements. 
