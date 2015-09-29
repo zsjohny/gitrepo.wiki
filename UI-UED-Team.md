@@ -12,4 +12,4 @@ testing content
 
 ## Training 
 
-## UX Requirements/standard 
+## UX/UE Requirements/standard 
