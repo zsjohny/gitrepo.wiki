@@ -8,7 +8,6 @@ Links to the company page to show company wide information.
 
 the following sections are for each team to share information. for example, the QA requirements: External quality / SLA / Browser compatibility, the Dev requirements: Code quality / Performance / Test coverage , UX requirements, and Product lines specific standards
 
-## [[PM/UI/UED Team]]
 
 ## [[PM Team]]
 
