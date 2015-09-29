@@ -2,6 +2,8 @@
 
 ## General Non-Fuctional Requirements 
 
+DEV Specific 
+
 * Code quality 
 * Performance 
 * Test coverage
