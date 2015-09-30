@@ -1,4 +1,5 @@
 
 # Devops requirements
 
-* By default, avoid downtime. If it is cannot be avoided, this shall be discussed beforehand.
+* By default, downtime shall be avoided. 
+* Whenever downtime cannot be avoided, discussion and approval are needed. 
