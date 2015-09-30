@@ -9,4 +9,6 @@
 
 * During code review, reviewers only need to review code and not need to run the test cases.
 
-* The duration of waiting for review shall be within one hour or by the end of the day.
+* The duration of waiting for review shall be within one hour (or by the end of the day to finish the review)
+
+* 
