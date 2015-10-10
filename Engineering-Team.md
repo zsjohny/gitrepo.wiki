@@ -9,7 +9,6 @@ The working hours start from [9:00AM - 10:00AM], to [6:00PM - 7:00PM], one hour 
 Please contact your direct manager once you realize that you cannot make it in the morning. 
 
 
-
 ## General Non-Fuctional Requirements 
 
 DEV Specific 
@@ -25,6 +24,7 @@ QA Specific
 * Browser compatibility
 
 # General Training 
+
 1. Tools training
 * trello
 * github
