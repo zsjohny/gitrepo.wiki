@@ -26,6 +26,7 @@ QA Specific
 # General Training 
 
 1. Tools training
+
 * trello
 * github
 * slack
