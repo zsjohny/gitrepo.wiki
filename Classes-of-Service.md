@@ -55,6 +55,8 @@ The Intangible Class of Service is used for work that goes through the system th
 * Intangible class items will use light blue colored cards.
 * Intangible class items will be prioritized into the input queue based on their intangible business value.
 
-# [TargetProcess Example](https://www.evernote.com/l/AHSv2MULaqRKCrQiMMF6iLh3rhY3SsyD7AMB/image.png)
+# TargetProcess Example
+
+[Feature Progress](https://www.evernote.com/l/AHSv2MULaqRKCrQiMMF6iLh3rhY3SsyD7AMB/image.png) board:
 
 ![](https://www.evernote.com/l/AHSv2MULaqRKCrQiMMF6iLh3rhY3SsyD7AMB/image.png)
