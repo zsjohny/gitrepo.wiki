@@ -10,7 +10,7 @@ testing content
 
 ## Guidelines 
 
-####Providing UI/UX specifications
+**Providing UI/UX specifications**
 
 * UI base template (clean) 
 
@@ -22,7 +22,7 @@ Other Layers:
 * Feedback/output (notifications/tips/) 交互反馈
 
 
-####UX QDL (quality delivery level):
+**UX QDL (quality delivery level):**
 
 * 4 . Great (research, propose, provide smarter solutions/cases)
 * 3 . Accurate/good (precise details, different layers of UX)
