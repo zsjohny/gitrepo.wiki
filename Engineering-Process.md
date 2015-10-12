@@ -26,6 +26,12 @@ Or ask your team lead to assign tasks. Just try to choose tasks that best suit y
 
 But don't start a new item if you still have anything "In Progress", "Fix Code" or "Fix Bugs".
 
+### Classes of Service
+
+In order to satisfy different urgency of requirements we introduce a concept of [Classes of Service](http://www.dennisstevens.com/2010/06/14/kanban-what-are-classes-of-service-and-why-should-you-care/) so that we can deliver more urgent work on time while still maintaining an efficient flow of work.
+
+See [[Classes of Service]]
+
 ## Kanban Board
 
 This is the main board where we track all work for all projects, 
