@@ -8,7 +8,7 @@ Not all work has the same value as it moves through the system. Additionally, th
 
 Using Classes of Service to prioritize pulling and swarming results in an easy to sustain system that self levels risk and value optimization. It inspires flow behavior, empowers the team, increases employee engagement and optimizes the value produced by the system. Classes of Service also create transparency into the promises made to the customers and increases the reliability of promises being kept resulting in higher trust across the organization. So, we care about Classes of Service because, for a minimal investment, they increase value, balance risk, improve reliability, increase employee engagement and increase trust within the organization.
 
-This policy will solve an issue of some features needed to be done ASAP ([Expedite](#expedite)) or delivered before a specific date (Fixed Delivery Date) while keep forking on Roadmap features (Standard) or Engineering features (Intangible) and not disrupt the flow of the team too much.
+This policy will solve an issue of some features needed to be done ASAP ([Expedite](#expedite)) or delivered before a specific date ([Fixed Delivery Date](#fixed-delivery-date)) while keep forking on Roadmap features ([Standard](#standard)) or Engineering features ([Intangible](#intangible)) and not disrupt the flow of the team too much.
 
 # Class of Service Policies
 
@@ -23,7 +23,7 @@ Each Class of Service will have its own policy to reflect prioritization based o
 
 The Expedite Class of Service can be very disruptive to flow. So we have to limit the number of expedites was can have on the board at a time. This allows us to expedite while minimizing the impact on the other Classes of Service. 
 
-* Expedite requests will be shown with white colored cards.
+* Expedite requests will be shown with light green colored cards.
 * Only one Expedite request is allowed on the board at a time
 * The column WIP limit can be exceeded to accommodate the Expedite card.
 * Expedite requests will be pulled immediately by a qualified resource. Other work will be put on-hold to process the expedite request.
@@ -34,7 +34,7 @@ The Fixed Delivery Date Class of Service is used when something has to be delive
 
 There is a significant opportunity to misuse this Class of Service when dealing with an organization that is comfortable with a traditional plan driven approach to managing a project. There is a tendency to want to use the Fixed Delivery Date in the same fashion as the tasks on a Gantt Chart. The problem with this is that it will spawn a destructive behavior (losses accumulate, gains are lost). So only use the Fixed Delivery Date when you have an external due date constraint.
 
-* Fixed delivery date items will use purple colored cards.
+* Fixed delivery date items will use light purple colored cards.
 * The required delivery date will be displayed on the bottom right hand corner of the card.
 * Fixed delivery date items will be pulled in preference to other less risky items. (they will be pulled in preference to everything except expedite requests)
 * Unlike expedite requests, fixed delivery date items will not involve putting other work aside or exceeding the WIP limit.
@@ -44,7 +44,7 @@ There is a significant opportunity to misuse this Class of Service when dealing 
 
 The Standard Class of Service is used for the typical work that goes through the system (Roadmap features). The mechanisms of flow and focus will move the work through the system as fast as it can be done without disrupting the system. Standard Class of Service work should be pulled into each queue on a First in First Out basis.
 
-* Standard class items will use yellow colored cards.
+* Standard class items will use white colored cards (default).
 * Standard class items will be prioritized into the input queue based on their ROI (cost of delay or business value / effort).
 * Standard class items will use First in, First out (FIFO) queuing approach to prioritize their pull through the system.
 
@@ -52,5 +52,5 @@ The Standard Class of Service is used for the typical work that goes through the
 
 The Intangible Class of Service is used for work that goes through the system that doesn’t directly deliver value to the customer. These are items like Engineering features, retiring technical debt, usability improvements, or branding and design changes. This is work that needs to be done – but for which it is hard to show an ROI. It is a good idea to have at least one Intangible item going through the system. It is better to set this aside when an Expedite comes through then work with an associated due date or cycle time expectation.
 
-* Intangible class items will use green colored cards.
+* Intangible class items will use light blue colored cards.
 * Intangible class items will be prioritized into the input queue based on their intangible business value.
