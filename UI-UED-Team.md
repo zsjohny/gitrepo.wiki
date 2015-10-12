@@ -27,7 +27,7 @@ Other Layers:
 * Feedback/output (notifications/tips/) 交互反馈
 
 
-**UX QDL (quality delivery level):**
+**UX QDL (quality delivery level):** (GAO-BU 高不？)
 
 * 4 . Great (research, propose, provide smarter solutions/cases)
 * 3 . Accurate/good (precise details, different layers of UX)
