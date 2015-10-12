@@ -9,26 +9,8 @@ The working hours start from [9:00AM - 10:00AM], to [6:00PM - 7:00PM], one hour 
 Please contact your direct manager once you realize that you cannot make it in the morning. 
 
 
-## General Non-Fuctional Requirements 
+## [[Non-Fuctional Requirements]] 
 
-### PM Non-Functional Requirements 
-* 
-
-### UX Specific 
-* 
-
-
-### DEV Specific 
-
-* Code quality 
-* Performance 
-* Test coverage
-
-### QA Specific 
-
-* External quality 
-* SLA 
-* Browser compatibility
 
 
 # General Training 
