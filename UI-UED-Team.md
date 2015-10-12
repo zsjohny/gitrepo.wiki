@@ -11,9 +11,10 @@ testing content
 ## Guidelines 
 
 ## Training (tools)
-> target process
-> slack
-> github
-> mindmeister
+
+* target process
+* slack
+* github
+* mindmeister
 
 ## UX/UE Requirements/standard 
