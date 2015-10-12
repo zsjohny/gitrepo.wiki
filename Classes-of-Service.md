@@ -8,7 +8,7 @@ Not all work has the same value as it moves through the system. Additionally, th
 
 Using Classes of Service to prioritize pulling and swarming results in an easy to sustain system that self levels risk and value optimization. It inspires flow behavior, empowers the team, increases employee engagement and optimizes the value produced by the system. Classes of Service also create transparency into the promises made to the customers and increases the reliability of promises being kept resulting in higher trust across the organization. So, we care about Classes of Service because, for a minimal investment, they increase value, balance risk, improve reliability, increase employee engagement and increase trust within the organization.
 
-This policy will solve an issue of some features needed to be done ASAP (Expedite) or delivered before a specific date (Fixed Delivery Date) while keep forking on Roadmap features (Standard) or Engineering features (Intangible) and not disrupt the flow of the team too much.
+This policy will solve an issue of some features needed to be done ASAP ([Expedite](#expedite)) or delivered before a specific date (Fixed Delivery Date) while keep forking on Roadmap features (Standard) or Engineering features (Intangible) and not disrupt the flow of the team too much.
 
 # Class of Service Policies
 
