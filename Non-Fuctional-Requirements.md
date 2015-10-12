@@ -35,6 +35,14 @@ For Front-End we should keep page size under 1Mb and not allow pages heavier tha
 * YSlow
 * Sitespeed.io
 
+### Exceptions
+
+Following products don't require specific Performance testing:
+
+* Django Admin
+* ERP (Internal tools)
+* ABE (Agents Booking Engine)
+
 ## Test coverage
 
 See [Test Coverage](https://github.com/360youlun/youlun/wiki/Engineering-Process#test-coverage)...
@@ -44,11 +52,21 @@ But we should still keep the overall codebase "Line Coverage" over 70% and targe
 
 You can see the current test coverage trend in CI: [Unit Tests (develop)](http://ci.ylly.co/view/build/job/origin-develop-unit-tests/)
 
+### Exceptions
+
+Following products don't require Functional and Acceptance tests (but still need Unit tests):
+
+* Django Admin
+* ERP (Internal tools)
+
 # DevOps Specific
 
 ## Security
 
-TBD...
+* No passwords or secure credentials should be saved together with the code (ex: Django Settings)
+* Communication with database only allowed via ORM (to prevent SQL injection)
+* User-input should be always validated
+* Web forms should be protected by tools like CSRF, Honeypot, CAPTCHA
 
 # QA Specific 
 
