@@ -9,7 +9,8 @@ This page is for organizing UI/UED team information. The following structure is 
 testing content
 
 ## Guidelines 
-### Providing UI/UX specifications
+
+Providing UI/UX specifications
 
 ## Training (tools)
 
