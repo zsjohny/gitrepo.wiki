@@ -12,13 +12,13 @@ testing content
 
 ####Providing UI/UX specifications
 
-*UI base template (clean) 
+* UI base template (clean) 
 Other Layers:
-*UX Logic Steps/Flow 逻辑流程
-*Alignments/sizes (Vertical/Horizontal/Edges) 对齐/大小
-*Labels Format (Colors/Text Sizes/Line spacing)
-*Interactive Status (buttons/fields/menus) 交互状态
-*Feedback/output (notifications/tips/) 交互反馈
+* UX Logic Steps/Flow 逻辑流程
+* Alignments/sizes (Vertical/Horizontal/Edges) 对齐/大小
+* Labels Format (Colors/Text Sizes/Line spacing)
+* Interactive Status (buttons/fields/menus) 交互状态
+* Feedback/output (notifications/tips/) 交互反馈
 
 ## Training (tools)
 
