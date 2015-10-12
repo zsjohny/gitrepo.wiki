@@ -43,3 +43,4 @@ Other Layers:
 * mindmeister
 
 ## UX/UE Requirements/standard 
+In order to provide better results on the UX/UI delivery, We need to have a precise User Story
