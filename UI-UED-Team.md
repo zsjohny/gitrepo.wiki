@@ -6,7 +6,13 @@ This page is for organizing UI/UED team information. The following structure is 
 ## Features
 
 ## Work Process
-testing content
+* Step1 (acknowledge/brief)
+* Step2 (Research)
+* Step3 (Scheduled/Planned)
+* Step4 (work Progress/Elaboration)
+* Step5 (UE/UI Review - Round1)
+* Step6 (Technical Review - Round2)
+* Step7 (Approval)
 
 ## Guidelines 
 
