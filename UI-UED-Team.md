@@ -27,7 +27,8 @@ UX QDL (quality delivery level):
 * 4 . great (research, propose, provide smarter solutions/cases)
 * 3 . good/accurate (precise details, different layers of UX)
 * 2 . optimal/adequate (consider UX quality, common standards)
-* 1 . basic (ok, i can use it)  0 . not provide.
+* 1 . basic (ok, i can use it)
+*   0 . not provide.
 
 ## Training (tools)
 
