@@ -7,12 +7,11 @@ This page is for organizing UI/UED team information. The following structure is 
 
 ## Work Process
 * Step1 (acknowledge/brief)
-* Step2 (Research)
-* Step3 (Scheduled/Planned)
-* Step4 (work Progress/Elaboration)
-* Step5 (UE/UI Review - Round1)
-* Step6 (Technical Review - Round2)
-* Step7 (Approval)
+* Step2 (Research during the Scheduled/Planned)
+* Step3 (work Progress/Elaboration)
+* Step4 (UE/UI Review - Round1)
+* Step5 (Technical Review - Round2)
+* Step6 (Approval)
 
 ## Guidelines 
 
