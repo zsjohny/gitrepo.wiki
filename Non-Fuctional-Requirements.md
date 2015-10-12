@@ -1,15 +1,17 @@
+# Background
+
 Non-Functional requirements are the standards that apply to every feature/story that don't need to be explicitly specified as Product requirements but should still be followed and respected by developers and tested by QA.
 
-## PM Non-Functional Requirements
+# PM Non-Functional Requirements
 * 
 
-## UX Specific 
+# UX Specific 
 * 
 
 
-## DEV Specific 
+# DEV Specific 
 
-### Code quality
+## Code quality
 
 Any code that gets merged into the mainline (develop) should pass the following checks:
 
@@ -21,7 +23,7 @@ Any code that gets merged into the mainline (develop) should pass the following 
 * Passes [static code analysis](https://github.com/360youlun/youlun/wiki/Engineering-Process#code-quality) tools like PEP8, Pylint, LessLint, JSLint
 * [Documented](https://github.com/360youlun/youlun/wiki/Engineering-Process#documentation)
 
-### Performance
+## Performance
 
 TBD: Performance requirements strongly depend on SLA (see above)
 
@@ -33,7 +35,7 @@ For Front-End we should keep page size under 1Mb and not allow pages heavier tha
 * YSlow
 * Sitespeed.io
 
-### Test coverage
+## Test coverage
 
 See [Test Coverage](https://github.com/360youlun/youlun/wiki/Engineering-Process#test-coverage)...
 
@@ -42,14 +44,22 @@ But we should still keep the overall codebase "Line Coverage" over 70% and targe
 
 You can see the current test coverage trend in CI: [Unit Tests (develop)](http://ci.ylly.co/view/build/job/origin-develop-unit-tests/)
 
-## DevOps Specific
+# DevOps Specific
 
-### Security
+## Security
 
 TBD...
 
-## QA Specific 
+# QA Specific 
 
-* External quality 
-* SLA 
-* Browser compatibility
+## External quality
+
+TBD...
+
+## SLA 
+
+TBD...
+
+## Browser compatibility
+
+TBD...
