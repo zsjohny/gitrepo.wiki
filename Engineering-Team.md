@@ -11,17 +11,25 @@ Please contact your direct manager once you realize that you cannot make it in t
 
 ## General Non-Fuctional Requirements 
 
-DEV Specific 
+### PM Non-Functional Requirements 
+* 
+
+### UX Specific 
+* 
+
+
+### DEV Specific 
 
 * Code quality 
 * Performance 
 * Test coverage
 
-QA Specific 
+### QA Specific 
 
 * External quality 
 * SLA 
 * Browser compatibility
+
 
 # General Training 
 
