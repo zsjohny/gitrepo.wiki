@@ -1,4 +1,6 @@
-## PM Non-Functional Requirements 
+Non-Functional requirements are the standards that apply to every feature/story that don't need to be explicitly specified as Product requirements but should still be followed and respected by developers and tested by QA.
+
+## PM Non-Functional Requirements
 * 
 
 ## UX Specific 
@@ -7,9 +9,44 @@
 
 ## DEV Specific 
 
-* Code quality 
-* Performance 
-* Test coverage
+### Code quality
+
+Any code that gets merged into the mainline (develop) should pass the following checks:
+
+* Code peer-reviewed (see [Code Review](https://github.com/360youlun/youlun/wiki/Engineering-Process#code-review))
+* New code is covered by automated tests (and they pass)
+* No conscious technical debt added
+* [Clean Code](https://cleancoders.com/) rules followed
+* Our internal [Back-End](https://github.com/360youlun/youlun/wiki/Service-Layer-and-Back-end-Code-Architecture) and [Front-End](https://github.com/360youlun/youlun/wiki#front-end) standards followed
+* Passes [static code analysis](https://github.com/360youlun/youlun/wiki/Engineering-Process#code-quality) tools like PEP8, Pylint, LessLint, JSLint
+* [Documented](https://github.com/360youlun/youlun/wiki/Engineering-Process#documentation)
+
+### Performance
+
+TBD: Performance requirements strongly depend on SLA (see above)
+
+But as a general rule it's safe to say that for Back-End any GET requests should be served under 1000ms, and anything over 2000ms should be unacceptable.
+
+For Front-End we should keep page size under 1Mb and not allow pages heavier than 2Mb and generally follow the standards of:
+
+* Google PageSpeed
+* YSlow
+* Sitespeed.io
+
+### Test coverage
+
+See [Test Coverage](https://github.com/360youlun/youlun/wiki/Engineering-Process#test-coverage)...
+
+In general we don't have a fixed number for test coverage because it's not a straight-forward metric to use and can be dangerous.
+But we should still keep the overall codebase "Line Coverage" over 70% and target towards 85%+, and for new code we should keep it at 85%+ all the time.
+
+You can see the current test coverage trend in CI: [Unit Tests (develop)](http://ci.ylly.co/view/build/job/origin-develop-unit-tests/)
+
+## DevOps Specific
+
+### Security
+
+TBD...
 
 ## QA Specific 
 
