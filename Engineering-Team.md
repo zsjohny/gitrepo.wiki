@@ -8,12 +8,7 @@ The working hours start from [9:00AM - 10:00AM], to [6:00PM - 7:00PM], one hour 
 
 Please contact your direct manager once you realize that you cannot make it in the morning. 
 
-
-## [[Non-Fuctional Requirements]] 
-
-
-
-# General Training 
+# [[Engineering Training]] 
 
 ## Tools training
 
