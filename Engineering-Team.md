@@ -10,15 +10,6 @@ Please contact your direct manager once you realize that you cannot make it in t
 
 # [[Engineering Training]] 
 
-## Tools training
-
-* trello
-* github
-* slack
-* Target process
-* Calendar 
-
-## Organization introduction 组织架构介绍
 
 ## Engineering Culture/values 
 
