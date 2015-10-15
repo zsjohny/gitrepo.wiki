@@ -26,7 +26,7 @@ for example,
 
 Meeting: be on time, end on time and have an agenda.
 
-*[WA 产品团队 Product Team](WA Product Team)
+* [WA: 产品团队 Product Team](WA Product Team)
 
 * [WA:开发团队 Engineering Team](WA: Engineering Department)
 * [WA: 产品<->开发 Product <-> Engineering](WA: Product + Engineering)
