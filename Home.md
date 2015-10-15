@@ -2,28 +2,28 @@
 
 New wiki structure Start 
 
-## [Company Page 公司主页](new page)
+## [Company Page 公司主页](company page)
 
 Links to the company page to show company wide information. 
 
 the following sections are for each team to share information. for example, the QA requirements: External quality / SLA / Browser compatibility, the Dev requirements: Code quality / Performance / Test coverage , UX requirements, and Product lines specific standards
 
 
-## [[PM Team]]
+## [PM Team 产品经理团队](PM Team)
 
-## [[UI/UED Team]]
+## [UI/UED Team 设计团队](UI/UED Team)
 
-## [[Engineering Team]] 
+## [Engineering Team 开发团队](Engineering Team)
 
-## [[Marketing]]
+## [[Marketing 市场团队](Marketing)]
 
-## [[Operations]]
+## [Operations 操作团队](Operations)
 
-## [[Content]]
+## [Content 内容团队](Content)
 
-## [[HR]]
+## [HR 人事](HR)
 
-## Working Agreements (WA)
+## 工作协议 Working Agreements (WA)
 
 Also known as team norms, are guidelines developed by the teams as to how they must work together to create a positive, productive process. WA guide how people interact and what people can expect. It describes things not in the process. 
 
@@ -31,19 +31,18 @@ for example,
 
 Meeting: be on time, end on time and have an agenda.
 
-* [[WA: Product Team]]
-* [[WA: Engineering Department ]]
-* [[WA: Product + Engineering ]]
-* [[WA: Product + Marketing ]]
-* [[WA: Product + Operations ]]
-* [[WA: UED + Development ]]
+* [WA: 产品团队 Product Team](WA: Product Team)
+* [WA:开发团队 Engineering Team](WA: Engineering Department)
+* [WA: 产品<->开发 Product <-> Engineering](WA: Product + Engineering)
+* [WA: 产品<->市场 Product + Marketing](WA: Product + Marketing)
+* [WA: 产品<->操作 Product <-> Operations](WA: Product + Operations)
+* [WA: 设计<->开发 UED <-> Development](WA: UED + Development)
 
-## Processes 
+## 工作流程 Processes  
 
-### [[HR Processes]]
-### [[Engineering Processes]]
-### [[Finance Processes]]
-
+### [HR 流程](HR Processes)
+### [财务流程](Finance Processes)
+### [开发流程](Engineering Processes)
 
 
 New wiki structure End
