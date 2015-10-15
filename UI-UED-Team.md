@@ -17,11 +17,10 @@ This page is for organizing UI/UED team information.
 
 **Providing UI/UX specifications**
 
-* UI base template (clean) 
-
-Other Layers:
-* UX Logic Steps/Flow 逻辑流程
-* Alignments/sizes (Vertical/Horizontal/Edges) 对齐/大小
+* UX mockup(wireframes)
+* UI design(template)
+* UX Logic (Steps/UserFlow) 逻辑流程
+* Measurement Details: (Vertical/Horizontal/Edges) 对齐/大小
 * Labels Format (Colors/Text Sizes/Line spacing)
 * Interactive Status (buttons/fields/menus) 交互状态
 * Feedback/output (notifications/tips/) 交互反馈
