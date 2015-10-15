@@ -11,10 +11,6 @@ Please contact your direct manager once you realize that you cannot make it in t
 # [[Engineering Training]] 
 
 
-## Engineering Culture/values 
-
-
-
 #[[Team A]]
 
 #[[Team B]] 
