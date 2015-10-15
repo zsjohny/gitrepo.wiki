@@ -15,7 +15,7 @@ the following sections are for each team to share information. for example, the 
 
 ## [Engineering Team 开发团队](Engineering Team)
 
-## [Marketing 市场团队](Marketing)]
+## [Marketing 市场团队](Marketing)
 
 ## [Operations 操作团队](Operations)
 
