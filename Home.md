@@ -6,7 +6,7 @@ New wiki structure Start
 
 ## [PM Team 产品经理团队](PM Team)
 
-## [UI/UED Team 设计团队](UI/UED Team)
+## [UI/UED Team 设计团队](UI UED Team)
 
 ## [Engineering Team 开发团队](Engineering Team)
 
