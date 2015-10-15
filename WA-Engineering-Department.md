@@ -9,7 +9,7 @@
 1. In complete stories are not good. It is better to help get an existing story to "done" than to start another story that cannot be finished in the current iteration. 
 1. Contribution: everyone has equal voice and valuable contribution
 1. Show respect: don't interrupt.  Let people finish what they'er saying, it is OK to disagree with each other. No personal attacks. attack issues. we debate the merit of ideas, not people. 
-1. Solve impediments within the team. If the impediment cannot be solved within the team, give it to the scrum master. 
+1. Solve impediments within the team. If the impediment cannot be solved within the team, give it to the team lead. 
 
 
 # Team Specific
