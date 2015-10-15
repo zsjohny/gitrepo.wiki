@@ -4,11 +4,6 @@ New wiki structure Start
 
 ## [Company Page 公司主页](company page)
 
-Links to the company page to show company wide information. 
-
-the following sections are for each team to share information. for example, the QA requirements: External quality / SLA / Browser compatibility, the Dev requirements: Code quality / Performance / Test coverage , UX requirements, and Product lines specific standards
-
-
 ## [PM Team 产品经理团队](PM Team)
 
 ## [UI/UED Team 设计团队](UI/UED Team)
