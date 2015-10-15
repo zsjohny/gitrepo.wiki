@@ -27,12 +27,11 @@ for example,
 Meeting: be on time, end on time and have an agenda.
 
 * [WA: 产品团队 Product Team](WA Product Team)
-
-* [WA:开发团队 Engineering Team](WA: Engineering Department)
-* [WA: 产品<->开发 Product <-> Engineering](WA: Product + Engineering)
-* [WA: 产品<->市场 Product + Marketing](WA: Product + Marketing)
-* [WA: 产品<->操作 Product <-> Operations](WA: Product + Operations)
-* [WA: 设计<->开发 UED <-> Development](WA: UED + Development)
+* [WA:开发团队 Engineering Team](WA Engineering Department)
+* [WA: 产品<->开发 Product <-> Engineering](WA Product + Engineering)
+* [WA: 产品<->市场 Product <-> Marketing](WA Product + Marketing)
+* [WA: 产品<->操作 Product <-> Operations](WA Product + Operations)
+* [WA: 设计<->开发 UED <-> Development](WA UED + Development)
 
 ## 工作流程 Processes  
 
