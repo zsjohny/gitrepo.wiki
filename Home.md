@@ -2,7 +2,7 @@
 
 New wiki structure Start 
 
-## [[Company Page 公司主页]] 
+## [[Company Page 公司主页][new page]] 
 
 Links to the company page to show company wide information. 
 
