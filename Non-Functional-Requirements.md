@@ -2,11 +2,7 @@
 
 Non-Functional requirements are the standards that apply to every feature/story that don't need to be explicitly specified as Product requirements but should still be followed and respected by developers and tested by QA.
 
-# PM Non-Functional Requirements
-* 
 
-# UX Specific 
-* 
 
 
 # DEV Specific 
