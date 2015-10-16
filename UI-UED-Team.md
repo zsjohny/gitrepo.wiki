@@ -18,12 +18,12 @@ This page is for organizing UI/UED team information.
 
 **Providing UI/UX specifications**
 
-* UX mockup(wireframes)
+* UX mockup(or wireframes) 原型(或是线框图)
 * UX Research (alternative solutions)
 * UX Logic (Steps/UserFlow) 逻辑流程
 * UX Interactive Status (Hover: Selected: buttons/fields/menus) 交互状态
 * UX Feedback/output (notifications/tips/) 交互反馈
-* UI design(template)
+* UI design(layout/template)
 * UI Measurement&Formats: (Colors/Text Sizes/spacing,alignments) 对齐/大小
 
 
