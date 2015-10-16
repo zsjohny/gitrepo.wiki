@@ -6,7 +6,7 @@ This page is for organizing UI/UED team information.
 ## Features
 
 ## Work Process
-* Step1 (Acknowledge/brief)
+* Step1 (Acknowledge/Brief)
 * Step2 (Research during the Scheduled/Planned)研究
 * Step3 (work Progress/Elaboration: from Mockup to UI)
 * Step4 (UE/UI Review - Round1)
