@@ -22,9 +22,9 @@ This page is for organizing UI/UED team information.
 * UX Research (alternative solutions) 研究(别的选择)
 * UX Logic (Steps/UserFlow) 逻辑流程
 * UX Interactive Status (Hover: Selected: buttons/fields/menus) 交互状态
-* UX Feedback/output (notifications/tips/) 交互反馈
-* UI design(layout/template)
-* UI Measurement&Formats: (Colors/Text Sizes/spacing,alignments) 对齐/大小
+* UX Feedback/output (notifications/tips/) 交互反馈，提示。
+* UI design(layout/template)视觉设计
+* UI Measurement&Formats: (Colors/Text Sizes/spacing,alignments) 对齐/大小标注
 
 
 **UX QDL (quality delivery level):** 
