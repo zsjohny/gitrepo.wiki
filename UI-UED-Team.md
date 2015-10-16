@@ -24,7 +24,7 @@ This page is for organizing UI/UED team information.
 * UX Interactive Status (Hover: Selected: buttons/fields/menus) 交互状态
 * UX Feedback/output (notifications/tips/) 交互反馈，提示。
 * UI design(layout/template)视觉设计
-* UI Measurement&Formats: (Colors/Text Sizes/spacing,alignments) 对齐/大小标注
+* UI Size&Formats: (Colors/Text Sizes/spacing,alignments) 对齐/大小标注
 
 
 **UX QDL (quality delivery level):** 
