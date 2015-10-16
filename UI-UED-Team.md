@@ -15,6 +15,13 @@ This page is for organizing UI/UED team information.
 * Step7 (Publish it on UED targetProcess system)
 * Step8 (Update/include new UI elements in the web UI guidelines on wiki)
 
+## Research Process
+* Analytics
+* Survey
+* Personas
+* Competitors
+
+
 ## Guidelines 
 
 **Providing UI/UX requirements**
