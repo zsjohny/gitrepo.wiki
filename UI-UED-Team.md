@@ -27,8 +27,6 @@ This page is for organizing UI/UED team information.
 * UI Measurement&Formats: (Colors/Text Sizes/spacing,alignments) 对齐/大小
 
 
-
-
 **UX QDL (quality delivery level):** 
 
 * 4 . Great (research, propose, provide smarter solutions/cases)
@@ -39,13 +37,17 @@ This page is for organizing UI/UED team information.
 
 ## Training (tools)
 
-* target process
-* slack
-* github
-* mindmeister
+* Target process
+* Slack
+* Github
+* Mindmeister
 
 ## UX/UE Requirements/standard 
-In order to provide better results on the UX/UI delivery, We need to have a precise User Story.
+In order to proceed/start a new task & provide better results on the UX/UI delivery, 
+the UED Team needs the following:
+* A precise written User Story translating the user needs.
+* The UX/UI quality delivery level requested by PM department.
+
 
 ## UX/UE Agreements with other Departments
 * We don't consider responsive design solutions for B2C website.
