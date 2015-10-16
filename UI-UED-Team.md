@@ -46,4 +46,6 @@ This page is for organizing UI/UED team information.
 
 ## UX/UE Requirements/standard 
 In order to provide better results on the UX/UI delivery, We need to have a precise User Story.
+
+## UX/UE Agreements 
 We don't consider responsive design solutions for B2C website.
