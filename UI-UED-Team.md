@@ -13,6 +13,7 @@ This page is for organizing UI/UED team information.
 * Step5 (Technical Review - Round2)
 * Step6 (Approval)
 * Step7 (Publish it on UED targetProcess system)
+* Step8 (Update new UI elements to wiki web VI guidelines)
 
 ## Guidelines 
 
