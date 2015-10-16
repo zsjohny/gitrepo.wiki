@@ -51,3 +51,4 @@ In order to provide better results on the UX/UI delivery, We need to have a prec
 * We don't consider responsive design solutions for B2C website.
 * UED Team exchange links for previews with the Development before deliver it .
 * Development exchange links for previews with the UED team before deliver it .
+* Team B directly does the translation just for B2B system.
