@@ -7,7 +7,7 @@ This page is for organizing UI/UED team information.
 
 ## Work Process
 * Step1 (acknowledge/brief)
-* Step2 (Research during the Scheduled/Planned)
+* Step2 (Research during the Scheduled/Planned)研究
 * Step3 (work Progress/Elaboration: from Mockup to UI)
 * Step4 (UE/UI Review - Round1)
 * Step5 (Technical Review - Round2)
@@ -19,7 +19,7 @@ This page is for organizing UI/UED team information.
 **Providing UI/UX specifications**
 
 * UX mockup(or wireframes) 原型(或是线框图)
-* UX Research (alternative solutions)
+* UX Research (alternative solutions) 研究(别的选择)
 * UX Logic (Steps/UserFlow) 逻辑流程
 * UX Interactive Status (Hover: Selected: buttons/fields/menus) 交互状态
 * UX Feedback/output (notifications/tips/) 交互反馈
