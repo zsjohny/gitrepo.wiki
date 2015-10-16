@@ -19,6 +19,7 @@ This page is for organizing UI/UED team information.
 **Providing UI/UX specifications**
 
 * UX mockup(wireframes)
+* UX Research (alternative solutions)
 * UX Logic (Steps/UserFlow) 逻辑流程
 * UX Interactive Status (Hover: Selected: buttons/fields/menus) 交互状态
 * UX Feedback/output (notifications/tips/) 交互反馈
