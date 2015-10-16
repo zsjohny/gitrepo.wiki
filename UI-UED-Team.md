@@ -55,4 +55,4 @@ the UED Team needs the following:
 * UED Team exchange links for previews with the Development before deliver it .
 * Development exchange links for previews with the UED team before deliver it .
 * Team B does directly the translation for B2B system only.
-* A Glossary for the terms/labels used in a feature/US should be initially provided by the responsible PM. Afterwards a 
+* A Glossary for the terms/labels used in a feature/US should be initially provided (english&chinese) by the responsible PM. Afterwards after a UX review if that glossary content needs to be edit UX team needs to ask PM to change/edit it.
