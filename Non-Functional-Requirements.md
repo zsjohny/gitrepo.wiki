@@ -77,3 +77,5 @@ TBD...
 ## Browser compatibility
 
 See WEB Application [Compatibility Testing](https://github.com/360youlun/qa/wiki/QA-Working-Process#5-compatibility-testing)
+
+![Compatibility testing ](http://a2.qpic.cn/psb?/V11RBI7f3wx65q/efY.M2sUdNdafZhArV8YUZDlZb6qRT7VKOCaX18oSU8!/b/dHUBAAAAAAAA&bo=MAXaAQAAAAADAMs!&rf=viewer_4&t=5)
