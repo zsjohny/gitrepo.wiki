@@ -1,6 +1,7 @@
 ## Agile Development
 
 * [Story Mapping](https://www.thoughtworks.com/insights/blog/story-mapping-visual-way-building-product-backlog)
+* [MOSCOW prioritization](http://www.allaboutagile.com/prioritization-using-moscow/)
 
 ## Lean Development 
 
