@@ -27,3 +27,24 @@ IT部门负责为公司办公室的正常运营提供必要的网络服务，软
 * 除非有必要，对于网络的配置，调试，尽量放在非工作时间进行，以便保证工作时间网络的稳定性
 * 网络规划，需要有响应的文档来记录
 * 对于第三方引入的问题，比如本地ISP，需要有专门的记录(时间，事件，要求第三方做的处理，处理结果), 以便后期评估和评定 
+
+
+### Email Group
+
+projects_lead@ylly.com 
+'''
+名称	电子邮件地址
+Belle	belle.ma@bestours.cn
+Cason	cason.wang@ylly.com
+Evgeny	evgeny@ylly.com
+Feng	feng.liu@ylly.com
+Jaycee	jaycee.wang@ylly.com
+Jenny	jenny.zhang@bestours.cn
+Jessica	jessica@ylly.com
+Jill	jill.liu@bestours.cn
+John	john.zhang@bestours.cn
+Kiwi	kiwi.wei@bestours.cn
+Leon	leon.zeng@bestours.cn
+Lisa	lisa.li@bestours.cn
+Mimi	mimi.wu@bestours.cn
+'''
