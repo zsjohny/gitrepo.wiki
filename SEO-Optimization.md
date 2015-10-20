@@ -1,5 +1,4 @@
 
-
 Andy from SEO has the following comments about our website from SEO point of view.
 
 ### Communication Channel 
@@ -39,22 +38,22 @@ This is just for API access, but now it responds with the homepage contents. Nee
 It is been found from baidu and google analytics that some times the load time of certain page is high. Engineering team will do investigation.
 
 The recommended load time shall be within 3 seconds.
-`
 
-20s https://www.ylly.com/packages/#/destination/1/ordering/price/page/1
-15.7s https://www.ylly.com/lines/disney-cruise-line
-13.4s https://www.ylly.com/lines/princess-cruises
-12.5s https://www.ylly.com/deals
-12.5s https://www.ylly.com/destinations/hawaii
-12.2s https://www.ylly.com/lines/costa-cruises
-11.9s https://www.ylly.com/info/first-time-cruisers
-11.5s https://www.ylly.com/lines/star-cruises
-9.6s https://www.ylly.com
-8.5s https://www.ylly.com/lines/celebrity-cruises
-6.3s https://www.ylly.com/destinations
-3.0s https://www.ylly.com/packages
-2.5s https://www.ylly.com/lines
-`
+* 20s https://www.ylly.com/packages/#/destination/1/ordering/price/page/1
+* 15.7s https://www.ylly.com/lines/disney-cruise-line
+* 13.4s https://www.ylly.com/lines/princess-cruises
+* 12.5s https://www.ylly.com/deals
+* 12.5s https://www.ylly.com/destinations/hawaii
+* 12.2s https://www.ylly.com/lines/costa-cruises
+* 11.9s https://www.ylly.com/info/first-time-cruisers
+* 11.5s https://www.ylly.com/lines/star-cruises
+* 9.6s https://www.ylly.com
+* 8.5s https://www.ylly.com/lines/celebrity-cruises
+* 6.3s https://www.ylly.com/destinations
+* 3.0s https://www.ylly.com/packages
+* 2.5s https://www.ylly.com/lines
+
+
 
 ### Things Need PM to work on to create cards to move on:
 
