@@ -9,6 +9,7 @@ Because SEO has some tools installed to monitor the website, when emergent thing
 #### Action Items:
 
 1. Create a new email group(seo@ylly.com) and a wechat group for communication. The group will include:
+
 * Andy
 * Jaycee
 * Jubel
