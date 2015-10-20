@@ -3,11 +3,12 @@
 Andy from SEO has the following comments about our website from SEO point of view.
 
 ### Communication Channel 
-1. Because SEO has some tools installed to monitor the website, when emergent things found, a channel need to ready for informing Engineering team.
+
+Because SEO has some tools installed to monitor the website, when emergent things found, a channel need to ready for informing Engineering team.
 
 #### Action Items:
 
-Create a new email group(seo@ylly.com) and a wechat group for communication. The group will include:
+1. Create a new email group(seo@ylly.com) and a wechat group for communication. The group will include:
 * Andy
 * Jaycee
 * Jubel
