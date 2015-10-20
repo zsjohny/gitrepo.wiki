@@ -31,9 +31,10 @@ SEO has found that the following three domains have been recorded by baidu searc
 * www.worldcruise.cn
 
 ### http://api.ylly.com/
+
 This is just for API access, but now it responds with the homepage contents. Need to correct it.
 
-### the load time of web pages
+### The load time of web pages
 
 It is been found from baidu and google analytics that some times the load time of certain page is high. Engineering team will do investigation.
 
@@ -54,12 +55,6 @@ The recommended load time shall be within 3 seconds.
 3.0s https://www.ylly.com/packages
 2.5s https://www.ylly.com/lines
 `
-
-
-
-
-
-
 
 ### Things Need PM to work on to create cards to move on:
 
