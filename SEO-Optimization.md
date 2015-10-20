@@ -57,19 +57,19 @@ The recommended load time shall be within 3 seconds.
 
 ### Things Need PM to work on to create cards to move on:
 
-1. incoming.ylly.com
+#### incoming.ylly.com
 Because SEO is expected to apply into the static pages in this subdomain and want to use the marketing activities to increase the weight of the main site: ylly.com, PM will research and pitch how to migrate the current configuration (sub-domain, to sub-folder) 
 
 
-### Invalid links 
+#### Invalid links 
 In the main home page, departing city sections, there are cities which do not have corresponding packages data. However, there are still links to those cities and captured by search engine. The problem is the pages linked are invalid. It is recommended to remove the links.
 
-### 404 Error and jump 
+#### 404 Error and jump 
 pages recorded by search engine become in valid, due to various reasons, such as the product page is off-shelf. This 404 Error has negative impact to SEO and shall be reduced as possible as we can. 
 
 When 404 happens, shall we set a timer redirect users to another web page, such as the home page? 
 
-### The level of URL is too deep, 3 levels are recommended. 
+#### The level of URL is too deep, 3 levels are recommended. 
 
 https://www.ylly.com/packages/#/city-3172-ordering-price-page/
 
