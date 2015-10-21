@@ -1,6 +1,6 @@
 #General
 
-## Working Hours Policy
+# Working Hours Policy
 
 Engineering team share the same flexible working-hour policy as other departments. 
 
@@ -10,8 +10,9 @@ Please contact your direct manager once you realize that you cannot make it in t
 
 # [[Non Functional Requirements]]
 
-# [[Engineering Training]] 
+## [[Engineering Training]] 
 
+# [[Software development Metrics]] 
 
 # [[Team A]]
 
