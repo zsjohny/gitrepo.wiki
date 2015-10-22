@@ -24,6 +24,8 @@ This page describes the metrics used in the engineering development. These metri
 
 * 目前燃尽图不能反应在MVI开发过程中，临时增加的US的影响。
 
+
+![inline fill](diagrams/durndown.png)
 ## Metrics -- 指标
 
 ## Flow Efficiency 工作流效率
@@ -51,11 +53,13 @@ This page describes the metrics used in the engineering development. These metri
 
 除了deployed 状态， 以上大部分状态由开发团队来负责。在一个US进入deployed状态以后，为了减少等待时间造成的浪费，开发要及时通知PM来验收，PM 在得到通知以后，也要及时验收。
 
+![inline fill](diagrams/flow_efficiency)
 
 ## Velocity 速度
 
 速度显示了一个MVI所完成的所有US的大小(PT数)和解决的bug的总的大小(PT数的和). 我们的工具目前显示10个迭代的数据，以方便比较和查看趋势。
 
+![inline fill](diagrams/velocity.png)
 
 ## Cycle Time 交付周期
 
@@ -64,6 +68,8 @@ This page describes the metrics used in the engineering development. These metri
 为了衡量一个迭代的交付周期，我们采用了平均US交付周期，即该迭代所有US的交付周期的平均值。
 
 这个值的缺点是抹杀了比较大的US和小的US的区别，无法做进一步的分析。后面会按照不同的US的大小，给出不同的平均交付周期，以便能提供更好的指导。
+
+![inline fill](diagrams/cycle_time.png)
 
 
 ## Quality Scores
@@ -83,8 +89,10 @@ This page describes the metrics used in the engineering development. These metri
 
 一个US的总得质量分数为： `(In Progress) / ( Fix Code + Fix Bugs + In Progress ) * 100%`. 该指标综合考虑了修复bug和修复代码修改建议的影响。 该分数越高，说明该US的时间，花在这两者上的时间所占比例越少。
 
+![inline fill](diagrams/quality_score.png)
 
 ## Story and Bugs Count
 
 这个是一个迭代总得US的绝对数目和总的bug的绝对数目。
 
+![inline fill](diagrams/bug_count.png)
