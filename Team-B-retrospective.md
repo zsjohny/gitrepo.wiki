@@ -37,3 +37,5 @@ Developer was strictly following specs, but unfortunately doing additional work 
 * Check browser console when testing on staging or pre-production
 Especially for front-end developers, turning on  browser console while in development and UT are important to capture issues. 
 * Still need to have the mindset to raise questions/comments whennever you feel not sure (or feel not comfortable about the spec.) 
+* For github pull request, update label on time
+* For github pull request, before merging, make sure check the labels in right status
