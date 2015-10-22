@@ -25,7 +25,7 @@ This page describes the metrics used in the engineering development. These metri
 * 目前燃尽图不能反应在MVI开发过程中，临时增加的US的影响。
 
 
-![inline fill](diagrams/durndown.png)
+![inline fill](diagrams/burndown.png)
 ## Metrics -- 指标
 
 ## Flow Efficiency 工作流效率
