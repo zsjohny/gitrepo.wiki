@@ -54,7 +54,7 @@ This page describes the metrics used in the engineering development. These metri
 
 除了deployed 状态， 以上大部分状态由开发团队来负责。在一个US进入deployed状态以后，为了减少等待时间造成的浪费，开发要及时通知PM来验收，PM 在得到通知以后，也要及时验收。
 
-![inline fill](diagrams/flow_efficiency)
+![inline fill](diagrams/flow_efficiency.png)
 
 ## Velocity 速度
 
