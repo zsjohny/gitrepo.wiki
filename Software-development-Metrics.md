@@ -6,9 +6,9 @@ This page describes the metrics used in the engineering development. These metri
 本文介绍了开发团队在开发过程中所使用的指标。这些指标主要用来跟踪开发团队工作的的有效性，是指导开发(连同产品)持续改进的工具。
 用来计算指标的数据来自于项目管理工具 target process。
 
-[Team](https://www.ylly.com/staff/team/)
-[Team A](https://www.ylly.com/staff/team/A/)
-[Team B](https://www.ylly.com/staff/team/B/)
+* [Team](https://www.ylly.com/staff/team/)
+* [Team A](https://www.ylly.com/staff/team/A/)
+* [Team B](https://www.ylly.com/staff/team/B/)
 
 ## Burn-down chart  燃尽图
 
