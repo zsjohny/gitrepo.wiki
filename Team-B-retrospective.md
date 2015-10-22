@@ -22,7 +22,7 @@ the quality score is not bad, but one fact is in bug fixing state, specs are upd
 
 https://youlun.tpondemand.com/entity/10396 (the last last iteration) 
 This US both low overall quality score and flow efficiency.
-Developer strictly was following specs, doing additional work which is not necessary. 
+Developer was strictly following specs, but unfortunately doing additional work which is not necessary. 
 
 ##  Good Thing:
 * Dylan has really better performance and he is recognized in the retrospective meeting by the whole team. 
