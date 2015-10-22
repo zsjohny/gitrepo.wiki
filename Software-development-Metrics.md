@@ -68,8 +68,23 @@ This page describes the metrics used in the engineering development. These metri
 
 ## Quality Scores
 
+质量分数采用了时间的比值来衡量，而不是根据bug的数目。因为不管bug多少，最终头体现在修复bug要花费时间。
+
+### Quality Score 
+
+一个US的质量分数为： `In Progress Time / (In Progress Time + Fix Bugs Time) * 100%` . 即写代码的时间占写代码和修bug总时长的比例。这个分数越高，说明花费在修bug上的时间所占比例越少，反应了该US的质量越高。
+
+### Code Quality Score 
+
+一个US的代码质量分数为： `(In Progress Time) / (Fix Code + In Progress Time) * 100% ` . 代码在完成以后，会由同事来review，提出修改建议，进而进入fix code状态。这个分数越高，说明花在修复代码建议上的时间所占比例越少。
+
+
+### Overall Quality Score 
+
+一个US的总得质量分数为： `(In Progress) / ( Fix Code + Fix Bugs + In Progress ) * 100%`. 该指标综合考虑了修复bug和修复代码修改建议的影响。 该分数越高，说明该US的时间，花在这两者上的时间所占比例越少。
 
 
 ## Story and Bugs Count
 
- 
+这个是一个迭代总得US的绝对数目和总的bug的绝对数目。
+
