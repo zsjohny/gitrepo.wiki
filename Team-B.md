@@ -18,4 +18,6 @@ This team is on-site in China.
 
 * China:        	UTC+8   	10:30 - 10:45 pm
 
+# [Retrospective](Team B retrospective) 
+
 More info in [[Meetings Schedule]]
