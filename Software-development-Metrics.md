@@ -26,6 +26,7 @@ This page describes the metrics used in the engineering development. These metri
 
 
 ![inline fill](diagrams/burndown.png)
+
 ## Metrics -- 指标
 
 ## Flow Efficiency 工作流效率
