@@ -1,13 +1,13 @@
 
 ## Release 71 
 
-1. Ad Hoc Request:
+## 1. Ad Hoc Request:
 Two Ad Hoc request(4 pts), both are OK. 
 Though from the metrics point of view, the second one has 0 flow efficiency. 
 * https://youlun.tpondemand.com/entity/11991 10/23 data support
 * https://youlun.tpondemand.com/entity/11729 工行专题
 
-2. Low flow efficiency 
+## . Low flow efficiency 
 The major reason is the deployment is blocked by issues in pre-production and cannot deplopy production.
 
 Affected US:
@@ -15,7 +15,7 @@ Affected US:
 * https://youlun.tpondemand.com/entity/10714
 * https://youlun.tpondemand.com/entity/10771
 
-3. Low Quality Analysis  
+## . Low Quality Analysis  
 
 https://youlun.tpondemand.com/entity/10771
 the quality score is not bad, but one fact is in bug fixing state, specs are updated, so actually the fix bug covering the effort to address the new specs. 
@@ -24,14 +24,14 @@ https://youlun.tpondemand.com/entity/10396 (the last last iteration)
 This US both low overall quality score and flow efficiency.
 Developer strictly was following specs, doing additional work which is not necessary. 
 
-4. Good Thing:
+##  Good Thing:
 * Dylan has really better performance and he is recognized in the retrospective meeting by the whole team. 
 * The team finished planned US in time. 
 
-5. Things Need to Improve:
+##  Things Need to Improve:
 * The team will improve to meet the projected project progress in the coming iterations. 
 
-6. Action Items:
+## Action Items:
 
 * Keep attention on #sentry channel in Slack (All) 
 * Check browser console when testing on staging or pre-production
