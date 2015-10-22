@@ -36,4 +36,4 @@ Developer was strictly following specs, but unfortunately doing additional work 
 * Keep attention on #sentry channel in Slack (All) 
 * Check browser console when testing on staging or pre-production
 Especially for front-end developers, turning on  browser console while in development and UT are important to capture issues. 
-* Still need to have the mindset to raise questions/comments when never you feel not sure (or feel not comfortable about the spec.) 
+* Still need to have the mindset to raise questions/comments whennever you feel not sure (or feel not comfortable about the spec.) 
