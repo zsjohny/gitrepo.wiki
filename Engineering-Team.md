@@ -13,17 +13,19 @@ Please contact your direct manager once you realize that you cannot make it in t
 ## [[Engineering Training]] 
 
 ## [[Software development Metrics]] 
+# Teams
+* [Team Structure ](https://drive.google.com/drive/u/1/folders/0B4r2UWlgr0yIQ3dQcHJwUW0yTkk)
 
-# [[Team A]]
+## [[Team A]]
 
-# [[Team B]] 
+## [[Team B]] 
 
-# [[Devops]]
+## [[Devops]]
 
-# [[QA]]
+## [[QA]]
 
-# [[Mobile]]
+## [[Mobile]]
 
-#[[IT]]
+## [[IT]]
 
-# 
+
