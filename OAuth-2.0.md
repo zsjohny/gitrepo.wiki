@@ -87,10 +87,6 @@ what we can have in our project:
   }
   ```
 
-Note: 
-* Client id and client secret can be accessed via admin interface. 
-* Authorization grant type shall be configured as Resource Owner password based.
-
 3. Client saves token somewhere in local storage and start requesting API resource. Token should be used inside `Authorization` header.
 4. To refresh the token client should send request like with `refresh_token` 
 that was retrieved during authorization access:
@@ -109,3 +105,7 @@ that was retrieved during authorization access:
     "scope": "read-protected"
   }
   ```
+
+Note: 
+* Client id and client secret can be accessed via admin interface. 
+* Authorization grant type shall be configured as Resource Owner password based.
