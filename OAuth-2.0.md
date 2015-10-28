@@ -41,7 +41,7 @@ what we can have in our project:
  ```
  curl -X POST \ 
   -d "grant_type=client_credentials&scope=read" \ 
-  -u "<client_id>:<client>" \
+  -u "<client_id>:<Client secret>" \
   http://yl.dev/oauth2/token/
   
  {
@@ -74,7 +74,7 @@ what we can have in our project:
   ```
   curl -X POST \ 
     -d "grant_type=password&scope=read-protected& \
-        client_id=<client_id>& \
+        client_id=<client_id>:<Client secret> & \
         username=<username>&password=<password>" \ 
     http://yl.dev/oauth2/token/
 
@@ -86,6 +86,10 @@ what we can have in our project:
     "scope": "read-protected"
   }
   ```
+
+Note: Client id and client secret can be accessed via admin interface. 
+
+
 3. Client saves token somewhere in local storage and start requesting API resource. Token should be used inside `Authorization` header.
 4. To refresh the token client should send request like with `refresh_token` 
 that was retrieved during authorization access:
