@@ -10,6 +10,8 @@ http://jwt.io
 
 https://auth0.com/blog/2014/01/27/ten-things-you-should-know-about-tokens-and-cookies/
 
+http://oauthlib.readthedocs.org/en/latest/oauth2/grants/password.html
+
 ## Django Packages to integrate OAuth2 into project
 
 http://django-oauth-toolkit.readthedocs.org
