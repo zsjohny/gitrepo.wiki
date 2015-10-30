@@ -72,7 +72,7 @@ This page describes the metrics used in the engineering development. These metri
 
 ## Quality Scores
 
-质量分数采用了时间的比值来衡量，而不是根据bug的数目。因为不管bug多少，最终头体现在修复bug要花费时间。
+质量分数采用了时间的比值来衡量，而不是根据bug的数目。因为不管bug多少，最终都体现在修复bug要花费时间。
 
 ### Quality Score 
 
