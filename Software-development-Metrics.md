@@ -20,9 +20,6 @@ This page describes the metrics used in the engineering development. These metri
 * 每天都打一点，反应每天进度的变化.
 * target process 的变化会实时反映到燃尽图
 
-需要改进的地方：
-
-* 目前燃尽图不能反应在MVI开发过程中，临时增加的US的影响。
 
 
 ![inline fill](diagrams/burndown.png)
